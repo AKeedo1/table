@@ -1,5 +1,5 @@
 {
-  "version": "november-additions-1",
+  "version": "december-dinners-1",
   "recipes": [
     {
       "id": "halal-cart-chicken",
@@ -5108,6 +5108,837 @@
           "components": [],
           "adjustment": "",
           "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 16 g. Contains fish and milk. Brands and cooking yields vary. Not kitchen-tested."
+        }
+      }
+    },
+    {
+      "id": "blackened-hammour-tacos",
+      "checkRevision": "december-dinners-1",
+      "collection": "Recipe collection",
+      "title": "Blackened hammour tacos",
+      "subtitle": "Lime-garlic crema, crunchy slaw and smoky black beans",
+      "category": "Fish",
+      "cuisine": "Mexican-inspired",
+      "serves": "1 Serving",
+      "approved": false,
+      "description": "Lime-garlic crema, crunchy slaw and smoky black beans.",
+      "macro": "≈540 kcal | 55g P | 55g C | 12g F | 13g fibre",
+      "ingredients": [
+        {
+          "group": "Fish and tortillas",
+          "items": [
+            "190 g raw skinless hammour fillet, pin bones removed",
+            "60 g small corn tortillas",
+            "2 g smoked paprika",
+            "1 g ground cumin",
+            "0.3 g ground black pepper",
+            "0.7 g salt TOTAL for fish",
+            "6 g olive oil"
+          ]
+        },
+        {
+          "group": "Slaw and crema",
+          "items": [
+            "60 g cabbage, finely shredded",
+            "8 g lime juice for slaw",
+            "65 g plain lactose-free Greek yogurt, 2% fat",
+            "8 g lime juice for crema",
+            "3 g fresh garlic, finely grated",
+            "4 g fresh coriander, chopped"
+          ]
+        },
+        {
+          "group": "Smoky beans",
+          "items": [
+            "75 g cooked black beans, rinsed and drained",
+            "0.5 g smoked paprika for beans",
+            "30 g water for beans"
+          ]
+        }
+      ],
+      "steps": [
+        "Toss cabbage with its lime juice and half the coriander. Leave crunchy. Stir yogurt, grated garlic, remaining coriander and crema lime juice together. Let stand while the fish cooks.",
+        "Simmer beans with their paprika and water for 5–7 minutes. Mash a spoonful against the pan and stir until the liquid coats the beans. Cover to keep warm.",
+        "Pat fish dry. Coat with cumin, fish paprika, black pepper and salt. Heat oil in a heavy pan over medium-high heat. Sear undisturbed for about 3 minutes until deep rusty brown. Turn, lower heat and cook until the thickest part reaches 63°C. Lift out and break into large flakes.",
+        "Warm tortillas in a dry pan for 20–30 seconds per side and wrap in a clean towel. Fill just before eating with slaw, fish and crema. Serve beans and extra crema alongside."
+      ],
+      "tl": {
+        "description": "Lime-garlic crema, malutong na repolyo at black beans.",
+        "ingredients": [
+          {
+            "group": "Isda at tortillas",
+            "items": [
+              "190 g hilaw na hammour fillet, walang balat at tinik",
+              "60 g maliliit na corn tortilla",
+              "2 g smoked paprika",
+              "1 g giniling na cumin",
+              "0.3 g durog na paminta",
+              "0.7 g asin SA KABUUAN para sa isda",
+              "6 g olive oil"
+            ]
+          },
+          {
+            "group": "Repolyo at crema",
+            "items": [
+              "60 g repolyo, hiniwa nang manipis",
+              "8 g katas ng dayap para sa repolyo",
+              "65 g plain lactose-free Greek yogurt, 2% fat",
+              "8 g katas ng dayap para sa crema",
+              "3 g sariwang bawang, pinong kinayod",
+              "4 g sariwang wansoy, tinadtad"
+            ]
+          },
+          {
+            "group": "Black beans",
+            "items": [
+              "75 g lutong black beans, binanlawan at pinatulo",
+              "0.5 g smoked paprika para sa beans",
+              "30 g tubig para sa beans"
+            ]
+          }
+        ],
+        "steps": [
+          "Ihalo ang repolyo sa katas ng dayap nito at kalahati ng wansoy. Panatilihing malutong. Haluin ang yogurt, bawang, natitirang wansoy at katas ng dayap para sa crema. Itabi habang niluluto ang isda.",
+          "Pakuluin nang mahina ang beans, paprika nito at tubig nang 5–7 minuto. Durugin ang isang kutsarang beans sa gilid ng kawali at haluin hanggang kumapit ang sarsa. Takpan.",
+          "Patuyuin ang isda. Pahiran ng cumin, paprika para sa isda, paminta at asin. Painitin ang mantika sa makapal na kawali sa katamtamang lakas ng apoy. I-sear nang mga 3 minuto nang hindi ginagalaw hanggang matingkad na kayumanggi. Baligtarin, hinaan ang apoy at lutuin hanggang 63°C ang pinakamakapal na bahagi. Hanguin at hatiin sa malalaking piraso.",
+          "Painitin ang tortillas sa tuyong kawali nang 20–30 segundo bawat panig at balutin sa malinis na tuwalya. Lagyan ng repolyo, isda at crema bago kainin. Ihain sa tabi ang beans at natitirang crema."
+        ]
+      },
+      "visual": {
+        "number": "21",
+        "time": "30–35",
+        "subtitle": "Lime-garlic crema, crunchy slaw and smoky black beans",
+        "nutrients": [
+          {
+            "value": "≈540",
+            "label": "kcal"
+          },
+          {
+            "value": "55g",
+            "label": "protein"
+          },
+          {
+            "value": "55g",
+            "label": "carbs"
+          },
+          {
+            "value": "13g",
+            "label": "fibre"
+          }
+        ],
+        "steps": [
+          {
+            "title": "Mix the cold toppings",
+            "bullets": [
+              "Toss cabbage with its lime juice and half the coriander. Leave crunchy.",
+              "Stir yogurt, grated garlic, remaining coriander and crema lime juice together. Let stand while the fish cooks."
+            ],
+            "cue": ""
+          },
+          {
+            "title": "Simmer the beans",
+            "bullets": [
+              "Simmer beans with their paprika and water for 5–7 minutes. Mash a spoonful against the pan and stir until the liquid coats the beans. Cover to keep warm."
+            ],
+            "cue": ""
+          },
+          {
+            "title": "Blacken the hammour",
+            "bullets": [
+              "Pat fish dry. Coat with cumin, fish paprika, black pepper and salt. Heat oil in a heavy pan over medium-high heat.",
+              "Sear undisturbed for about 3 minutes until deep rusty brown. Turn, lower heat and cook until the thickest part reaches 63°C. Lift out and break into large flakes."
+            ],
+            "cue": ""
+          },
+          {
+            "title": "Warm and serve",
+            "bullets": [
+              "Warm tortillas in a dry pan for 20–30 seconds per side and wrap in a clean towel. Fill just before eating with slaw, fish and crema. Serve beans and extra crema alongside."
+            ],
+            "cue": ""
+          }
+        ],
+        "components": [],
+        "adjustment": "",
+        "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 12 g. Contains fish and milk. Brands and cooking yields vary. Not kitchen-tested.",
+        "nutritionCalculation": {
+          "units": "Generic estimates per100g: kcal, protein, carbohydrate, fat, fibre. All listed ingredients included; salt/water zero for these five metrics.",
+          "rows": [
+            [
+              "190 g raw skinless hammour fillet, pin bones removed",
+              190,
+              [
+                92,
+                19.38,
+                0,
+                1.02,
+                0
+              ]
+            ],
+            [
+              "60 g small corn tortillas",
+              60,
+              [
+                218,
+                5.7,
+                44.6,
+                2.85,
+                6.3
+              ]
+            ],
+            [
+              "2 g smoked paprika",
+              2,
+              [
+                300,
+                12,
+                50,
+                12,
+                30
+              ]
+            ],
+            [
+              "1 g ground cumin",
+              1,
+              [
+                300,
+                12,
+                50,
+                12,
+                30
+              ]
+            ],
+            [
+              "0.3 g ground black pepper",
+              0.3,
+              [
+                300,
+                12,
+                50,
+                12,
+                30
+              ]
+            ],
+            [
+              "0.7 g salt TOTAL for fish",
+              0.7,
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              "6 g olive oil",
+              6,
+              [
+                884,
+                0,
+                0,
+                100,
+                0
+              ]
+            ],
+            [
+              "60 g cabbage, finely shredded",
+              60,
+              [
+                25,
+                1.28,
+                5.8,
+                0.1,
+                2.5
+              ]
+            ],
+            [
+              "8 g lime juice for slaw",
+              8,
+              [
+                25,
+                0.42,
+                8.42,
+                0.07,
+                0.4
+              ]
+            ],
+            [
+              "65 g plain lactose-free Greek yogurt, 2% fat",
+              65,
+              [
+                73,
+                9.95,
+                3.94,
+                1.92,
+                0
+              ]
+            ],
+            [
+              "8 g lime juice for crema",
+              8,
+              [
+                25,
+                0.42,
+                8.42,
+                0.07,
+                0.4
+              ]
+            ],
+            [
+              "3 g fresh garlic, finely grated",
+              3,
+              [
+                149,
+                6.36,
+                33.06,
+                0.5,
+                2.1
+              ]
+            ],
+            [
+              "4 g fresh coriander, chopped",
+              4,
+              [
+                23,
+                2.13,
+                3.67,
+                0.52,
+                2.8
+              ]
+            ],
+            [
+              "75 g cooked black beans, rinsed and drained",
+              75,
+              [
+                132,
+                8.86,
+                23.71,
+                0.54,
+                8.7
+              ]
+            ],
+            [
+              "0.5 g smoked paprika for beans",
+              0.5,
+              [
+                300,
+                12,
+                50,
+                12,
+                30
+              ]
+            ],
+            [
+              "30 g water for beans",
+              30,
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "totals": [
+            540.88,
+            54.921699999999994,
+            54.969300000000004,
+            11.864,
+            13.184
+          ]
+        },
+        "tl": {
+          "subtitle": "Lime-garlic crema, malutong na repolyo at black beans",
+          "nutrients": [
+            {
+              "value": "≈540",
+              "label": "kcal"
+            },
+            {
+              "value": "55g",
+              "label": "protein"
+            },
+            {
+              "value": "55g",
+              "label": "carbs"
+            },
+            {
+              "value": "13g",
+              "label": "fibre"
+            }
+          ],
+          "steps": [
+            {
+              "title": "Ihanda ang mga topping",
+              "bullets": [
+                "Ihalo ang repolyo sa katas ng dayap nito at kalahati ng wansoy. Panatilihing malutong.",
+                "Haluin ang yogurt, bawang, natitirang wansoy at katas ng dayap para sa crema. Itabi habang niluluto ang isda."
+              ],
+              "cue": ""
+            },
+            {
+              "title": "Lutuin ang beans",
+              "bullets": [
+                "Pakuluin nang mahina ang beans, paprika nito at tubig nang 5–7 minuto. Durugin ang isang kutsarang beans sa gilid ng kawali at haluin hanggang kumapit ang sarsa. Takpan."
+              ],
+              "cue": ""
+            },
+            {
+              "title": "I-sear ang hammour",
+              "bullets": [
+                "Patuyuin ang isda. Pahiran ng cumin, paprika para sa isda, paminta at asin. Painitin ang mantika sa makapal na kawali sa katamtamang lakas ng apoy.",
+                "I-sear nang mga 3 minuto nang hindi ginagalaw hanggang matingkad na kayumanggi. Baligtarin, hinaan ang apoy at lutuin hanggang 63°C ang pinakamakapal na bahagi. Hanguin at hatiin sa malalaking piraso."
+              ],
+              "cue": ""
+            },
+            {
+              "title": "Painitin at ihain",
+              "bullets": [
+                "Painitin ang tortillas sa tuyong kawali nang 20–30 segundo bawat panig at balutin sa malinis na tuwalya. Lagyan ng repolyo, isda at crema bago kainin. Ihain sa tabi ang beans at natitirang crema."
+              ],
+              "cue": ""
+            }
+          ],
+          "components": [],
+          "adjustment": "",
+          "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 12 g. Contains fish and milk. Brands and cooking yields vary. Not kitchen-tested."
+        }
+      }
+    },
+    {
+      "id": "chicken-dhansak",
+      "checkRevision": "december-dinners-1",
+      "collection": "Recipe collection",
+      "title": "Chicken dhansak with basmati",
+      "subtitle": "Red lentil and pumpkin gravy with browned onions",
+      "category": "Chicken",
+      "cuisine": "Parsi-inspired",
+      "serves": "1 Serving",
+      "approved": false,
+      "description": "Red lentil and pumpkin gravy with browned onions.",
+      "macro": "≈680 kcal | 58g P | 78g C | 15g F | 10g fibre",
+      "ingredients": [
+        {
+          "group": "Lentil gravy",
+          "items": [
+            "45 g dry split red lentils, rinsed",
+            "75 g peeled pumpkin, finely diced",
+            "260 g water for lentils",
+            "35 g spinach, chopped",
+            "90 g tomato, finely diced"
+          ]
+        },
+        {
+          "group": "Chicken and aromatics",
+          "items": [
+            "180 g raw halal chicken breast, cut in 2 cm cubes",
+            "70 g onion, thinly sliced",
+            "9 g olive oil",
+            "5 g garlic, minced",
+            "5 g ginger, grated",
+            "1.5 g ground cumin",
+            "1 g ground coriander",
+            "0.5 g turmeric",
+            "0.3 g ground dried chilli",
+            "1 g garam masala",
+            "1 g salt TOTAL for curry",
+            "10 g lemon juice"
+          ]
+        },
+        {
+          "group": "Rice",
+          "items": [
+            "35 g dry basmati rice",
+            "70 g water for rice, or packet ratio"
+          ]
+        }
+      ],
+      "steps": [
+        "Bring lentils, pumpkin and lentil water to a boil. Partly cover and simmer gently for 15–20 minutes until both crush easily. Whisk or mash into a loose gravy.",
+        "Meanwhile rinse rice and drain. Bring to a simmer with its water in a small covered pan. Cook on low for 10–12 minutes, then rest off heat, covered, for 10 minutes. Follow packet directions if different.",
+        "Heat oil in a wide pan. Cook onions over medium heat for 10–12 minutes, stirring occasionally until deep gold. Lift out a spoonful for the topping. Add garlic, ginger, cumin, ground coriander, turmeric and chilli. Stir for 30 seconds, add tomato and salt, then cook for 3–4 minutes until the tomato softens.",
+        "Fold diced chicken and lentil gravy into the tomato mixture. Add a splash of water if needed so the sauce flows off a spoon. Simmer gently for about 7–10 minutes, stirring the bottom, until the thickest cube reaches 74°C. Fold in spinach and garam masala for the final minute. Finish off heat with lemon juice. Spoon into a deep dish, scatter reserved onions over the top and serve basmati separately."
+      ],
+      "tl": {
+        "description": "Sarsa ng pulang lentil at kalabasa na may piniritong sibuyas.",
+        "ingredients": [
+          {
+            "group": "Sarsa ng lentil",
+            "items": [
+              "45 g tuyong split red lentils, binanlawan",
+              "75 g binalatang kalabasa, hiniwa sa maliliit na kubo",
+              "260 g tubig para sa lentils",
+              "35 g spinach, tinadtad",
+              "90 g kamatis, hiniwa sa maliliit na kubo"
+            ]
+          },
+          {
+            "group": "Manok at pampalasa",
+            "items": [
+              "180 g hilaw na halal chicken breast, hiniwa sa 2 cm na kubo",
+              "70 g sibuyas, hiniwa nang manipis",
+              "9 g olive oil",
+              "5 g bawang, tinadtad",
+              "5 g luya, kinayod",
+              "1.5 g giniling na cumin",
+              "1 g giniling na coriander",
+              "0.5 g luyang dilaw",
+              "0.3 g giniling na tuyong sili",
+              "1 g garam masala",
+              "1 g asin SA KABUUAN para sa curry",
+              "10 g katas ng lemon"
+            ]
+          },
+          {
+            "group": "Kanin",
+            "items": [
+              "35 g tuyong basmati rice",
+              "70 g tubig para sa kanin, o sundin ang ratio sa pakete"
+            ]
+          }
+        ],
+        "steps": [
+          "Pakuluan ang lentils, kalabasa at tubig para sa lentils. Takpan nang bahagya at pakuluin sa mahinang apoy nang 15–20 minuto hanggang madaling durugin. Batihin o durugin para maging malabnaw na sarsa.",
+          "Samantala, banlawan at patuluin ang bigas. Pakuluin kasama ang tubig nito sa maliit na kalderong may takip. Lutuin sa mahinang apoy nang 10–12 minuto at ipahinga nang may takip nang 10 minuto. Sundin ang pakete kung iba ang tagubilin.",
+          "Painitin ang mantika sa malapad na kawali. Lutuin ang sibuyas sa katamtamang apoy nang 10–12 minuto, hinahalo paminsan-minsan hanggang maging matingkad na ginto. Magtabi ng isang kutsara para sa ibabaw. Idagdag ang bawang, luya, cumin, coriander, luyang dilaw at sili. Haluin nang 30 segundo. Idagdag ang kamatis at asin at lutuin nang 3–4 minuto hanggang lumambot ang kamatis.",
+          "Ihalo sa kamatis ang manok at sarsa ng lentils. Dagdagan ng kaunting tubig kung kailangan para madaling ibuhos. Pakuluin nang marahan nang mga 7–10 minuto habang hinahalo hanggang ilalim, hanggang 74°C ang gitna ng pinakamakapal na piraso. Idagdag ang spinach at garam masala sa huling minuto. Patayin ang apoy at idagdag ang lemon. Ilagay sa malalim na plato, budburan ng itinabing sibuyas at ihain nang hiwalay ang basmati."
+        ]
+      },
+      "visual": {
+        "number": "22",
+        "time": "40–45",
+        "subtitle": "Red lentil and pumpkin gravy with browned onions",
+        "nutrients": [
+          {
+            "value": "≈680",
+            "label": "kcal"
+          },
+          {
+            "value": "58g",
+            "label": "protein"
+          },
+          {
+            "value": "78g",
+            "label": "carbs"
+          },
+          {
+            "value": "10g",
+            "label": "fibre"
+          }
+        ],
+        "steps": [
+          {
+            "title": "Soften the lentils",
+            "bullets": [
+              "Bring lentils, pumpkin and lentil water to a boil. Partly cover and simmer gently for 15–20 minutes until both crush easily. Whisk or mash into a loose gravy."
+            ],
+            "cue": ""
+          },
+          {
+            "title": "Steam the basmati",
+            "bullets": [
+              "Meanwhile rinse rice and drain. Bring to a simmer with its water in a small covered pan. Cook on low for 10–12 minutes, then rest off heat, covered, for 10 minutes. Follow packet directions if different."
+            ],
+            "cue": ""
+          },
+          {
+            "title": "Brown the onions",
+            "bullets": [
+              "Heat oil in a wide pan. Cook onions over medium heat for 10–12 minutes, stirring occasionally until deep gold. Lift out a spoonful for the topping.",
+              "Add garlic, ginger, cumin, ground coriander, turmeric and chilli. Stir for 30 seconds, add tomato and salt, then cook for 3–4 minutes until the tomato softens."
+            ],
+            "cue": ""
+          },
+          {
+            "title": "Poach the chicken in the gravy",
+            "bullets": [
+              "Fold diced chicken and lentil gravy into the tomato mixture. Add a splash of water if needed so the sauce flows off a spoon. Simmer gently for about 7–10 minutes, stirring the bottom, until the thickest cube reaches 74°C.",
+              "Fold in spinach and garam masala for the final minute. Finish off heat with lemon juice. Spoon into a deep dish, scatter reserved onions over the top and serve basmati separately."
+            ],
+            "cue": ""
+          }
+        ],
+        "components": [],
+        "adjustment": "",
+        "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 15 g. Contains no added dairy or wheat. Brands and cooking yields vary. Not kitchen-tested.",
+        "nutritionCalculation": {
+          "units": "Generic estimates per100g: kcal, protein, carbohydrate, fat, fibre. All listed ingredients included; salt/water zero for these five metrics.",
+          "rows": [
+            [
+              "45 g dry split red lentils, rinsed",
+              45,
+              [
+                352,
+                24.63,
+                63.35,
+                1.06,
+                10.7
+              ]
+            ],
+            [
+              "75 g peeled pumpkin, finely diced",
+              75,
+              [
+                26,
+                1,
+                6.5,
+                0.1,
+                0.5
+              ]
+            ],
+            [
+              "260 g water for lentils",
+              260,
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              "35 g spinach, chopped",
+              35,
+              [
+                23,
+                2.86,
+                3.63,
+                0.39,
+                2.2
+              ]
+            ],
+            [
+              "90 g tomato, finely diced",
+              90,
+              [
+                18,
+                0.88,
+                3.89,
+                0.2,
+                1.2
+              ]
+            ],
+            [
+              "180 g raw halal chicken breast, cut in 2 cm cubes",
+              180,
+              [
+                120,
+                22.5,
+                0,
+                2.62,
+                0
+              ]
+            ],
+            [
+              "70 g onion, thinly sliced",
+              70,
+              [
+                40,
+                1.1,
+                9.34,
+                0.1,
+                1.7
+              ]
+            ],
+            [
+              "9 g olive oil",
+              9,
+              [
+                884,
+                0,
+                0,
+                100,
+                0
+              ]
+            ],
+            [
+              "5 g garlic, minced",
+              5,
+              [
+                149,
+                6.36,
+                33.06,
+                0.5,
+                2.1
+              ]
+            ],
+            [
+              "5 g ginger, grated",
+              5,
+              [
+                80,
+                1.82,
+                17.77,
+                0.75,
+                2
+              ]
+            ],
+            [
+              "1.5 g ground cumin",
+              1.5,
+              [
+                300,
+                12,
+                50,
+                12,
+                30
+              ]
+            ],
+            [
+              "1 g ground coriander",
+              1,
+              [
+                300,
+                12,
+                50,
+                12,
+                30
+              ]
+            ],
+            [
+              "0.5 g turmeric",
+              0.5,
+              [
+                300,
+                12,
+                50,
+                12,
+                30
+              ]
+            ],
+            [
+              "0.3 g ground dried chilli",
+              0.3,
+              [
+                300,
+                12,
+                50,
+                12,
+                30
+              ]
+            ],
+            [
+              "1 g garam masala",
+              1,
+              [
+                300,
+                12,
+                50,
+                12,
+                30
+              ]
+            ],
+            [
+              "1 g salt TOTAL for curry",
+              1,
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              "10 g lemon juice",
+              10,
+              [
+                22,
+                0.35,
+                6.9,
+                0.24,
+                0.3
+              ]
+            ],
+            [
+              "35 g dry basmati rice",
+              35,
+              [
+                365,
+                7.13,
+                80,
+                0.66,
+                1.3
+              ]
+            ],
+            [
+              "70 g water for rice, or packet ratio",
+              70,
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "totals": [
+            680.01,
+            58.352,
+            78.0735,
+            15.488,
+            10.209999999999999
+          ]
+        },
+        "tl": {
+          "subtitle": "Sarsa ng pulang lentil at kalabasa na may piniritong sibuyas",
+          "nutrients": [
+            {
+              "value": "≈680",
+              "label": "kcal"
+            },
+            {
+              "value": "58g",
+              "label": "protein"
+            },
+            {
+              "value": "78g",
+              "label": "carbs"
+            },
+            {
+              "value": "10g",
+              "label": "fibre"
+            }
+          ],
+          "steps": [
+            {
+              "title": "Palambutin ang lentils",
+              "bullets": [
+                "Pakuluan ang lentils, kalabasa at tubig para sa lentils. Takpan nang bahagya at pakuluin sa mahinang apoy nang 15–20 minuto hanggang madaling durugin. Batihin o durugin para maging malabnaw na sarsa."
+              ],
+              "cue": ""
+            },
+            {
+              "title": "Lutuin ang basmati",
+              "bullets": [
+                "Samantala, banlawan at patuluin ang bigas. Pakuluin kasama ang tubig nito sa maliit na kalderong may takip. Lutuin sa mahinang apoy nang 10–12 minuto at ipahinga nang may takip nang 10 minuto. Sundin ang pakete kung iba ang tagubilin."
+              ],
+              "cue": ""
+            },
+            {
+              "title": "Papulahin ang sibuyas",
+              "bullets": [
+                "Painitin ang mantika sa malapad na kawali. Lutuin ang sibuyas sa katamtamang apoy nang 10–12 minuto, hinahalo paminsan-minsan hanggang maging matingkad na ginto. Magtabi ng isang kutsara para sa ibabaw.",
+                "Idagdag ang bawang, luya, cumin, coriander, luyang dilaw at sili. Haluin nang 30 segundo. Idagdag ang kamatis at asin at lutuin nang 3–4 minuto hanggang lumambot ang kamatis."
+              ],
+              "cue": ""
+            },
+            {
+              "title": "Lutuin ang manok sa sarsa",
+              "bullets": [
+                "Ihalo sa kamatis ang manok at sarsa ng lentils. Dagdagan ng kaunting tubig kung kailangan para madaling ibuhos. Pakuluin nang marahan nang mga 7–10 minuto habang hinahalo hanggang ilalim, hanggang 74°C ang gitna ng pinakamakapal na piraso.",
+                "Idagdag ang spinach at garam masala sa huling minuto. Patayin ang apoy at idagdag ang lemon. Ilagay sa malalim na plato, budburan ng itinabing sibuyas at ihain nang hiwalay ang basmati."
+              ],
+              "cue": ""
+            }
+          ],
+          "components": [],
+          "adjustment": "",
+          "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 15 g. Contains no added dairy or wheat. Brands and cooking yields vary. Not kitchen-tested."
         }
       }
     }
