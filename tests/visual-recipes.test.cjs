@@ -67,7 +67,6 @@ test('current dinners have matching translated shopping rows and complete visual
   assert.deepEqual(en.map(x=>x.key),tl.map(x=>x.key));
   assert.equal(new Set(en.map(x=>x.recipeId)).size,12);
   for(const r of [...trials,...legacy]){
-    if(['blackened-hammour-tacos','chicken-dhansak'].includes(r.id) && !r.visual.hero) continue;
     const photos=new Set([r.visual.hero.src,...r.visual.steps.filter(s=>s.photo).map(s=>s.photo.src)]);
     assert.equal(photos.size,r.id==='halal-cart-chicken'?4:3,r.id);
     assert.deepEqual(r.visual.steps.filter(s=>s.photo).map(s=>s.photo.src),r.visual.tl.steps.filter(s=>s.photo).map(s=>s.photo.src));

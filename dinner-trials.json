@@ -5208,6 +5208,11 @@
         "number": "21",
         "time": "30–35",
         "subtitle": "Lime-garlic crema, crunchy slaw and smoky black beans",
+        "hero": {
+          "src": "assets/dinners/blackened-hammour-tacos-plate-v1.webp",
+          "alt": "Fill the warm tortillas and serve beans and extra crema alongside.",
+          "caption": "Fill the warm tortillas and serve beans and extra crema alongside."
+        },
         "nutrients": [
           {
             "value": "≈540",
@@ -5233,7 +5238,12 @@
               "Toss cabbage with its lime juice and half the coriander. Leave crunchy.",
               "Stir yogurt, grated garlic, remaining coriander and crema lime juice together. Let stand while the fish cooks."
             ],
-            "cue": ""
+            "cue": "",
+            "photo": {
+              "src": "assets/dinners/blackened-hammour-tacos-prep-v1.webp",
+              "alt": "Finely shredded cabbage beside the crema ingredients.",
+              "caption": "Finely shredded cabbage beside the crema ingredients."
+            }
           },
           {
             "title": "Simmer the beans",
@@ -5248,14 +5258,24 @@
               "Pat fish dry. Coat with cumin, fish paprika, black pepper and salt. Heat oil in a heavy pan over medium-high heat.",
               "Sear undisturbed for about 3 minutes until deep rusty brown. Turn, lower heat and cook until the thickest part reaches 63°C. Lift out and break into large flakes."
             ],
-            "cue": ""
+            "cue": "",
+            "photo": {
+              "src": "assets/dinners/blackened-hammour-tacos-cook-v1.webp",
+              "alt": "Deep rusty-brown spice crust on the hammour.",
+              "caption": "Deep rusty-brown spice crust on the hammour."
+            }
           },
           {
             "title": "Warm and serve",
             "bullets": [
               "Warm tortillas in a dry pan for 20–30 seconds per side and wrap in a clean towel. Fill just before eating with slaw, fish and crema. Serve beans and extra crema alongside."
             ],
-            "cue": ""
+            "cue": "",
+            "photo": {
+              "src": "assets/dinners/blackened-hammour-tacos-plate-v1.webp",
+              "alt": "Fill the warm tortillas and serve beans and extra crema alongside.",
+              "caption": "Fill the warm tortillas and serve beans and extra crema alongside."
+            }
           }
         ],
         "components": [],
@@ -5451,6 +5471,11 @@
         },
         "tl": {
           "subtitle": "Lime-garlic crema, malutong na repolyo at black beans",
+          "hero": {
+            "src": "assets/dinners/blackened-hammour-tacos-plate-v1.webp",
+            "alt": "Lagyan ng palaman ang mainit na tortillas at ihain sa tabi ang beans at dagdag na crema.",
+            "caption": "Lagyan ng palaman ang mainit na tortillas at ihain sa tabi ang beans at dagdag na crema."
+          },
           "nutrients": [
             {
               "value": "≈540",
@@ -5476,7 +5501,12 @@
                 "Ihalo ang repolyo sa katas ng dayap nito at kalahati ng wansoy. Panatilihing malutong.",
                 "Haluin ang yogurt, bawang, natitirang wansoy at katas ng dayap para sa crema. Itabi habang niluluto ang isda."
               ],
-              "cue": ""
+              "cue": "",
+              "photo": {
+                "src": "assets/dinners/blackened-hammour-tacos-prep-v1.webp",
+                "alt": "Pinong hiniwang repolyo at mga sangkap ng crema.",
+                "caption": "Pinong hiniwang repolyo at mga sangkap ng crema."
+              }
             },
             {
               "title": "Lutuin ang beans",
@@ -5491,14 +5521,24 @@
                 "Patuyuin ang isda. Pahiran ng cumin, paprika para sa isda, paminta at asin. Painitin ang mantika sa makapal na kawali sa katamtamang lakas ng apoy.",
                 "I-sear nang mga 3 minuto nang hindi ginagalaw hanggang matingkad na kayumanggi. Baligtarin, hinaan ang apoy at lutuin hanggang 63°C ang pinakamakapal na bahagi. Hanguin at hatiin sa malalaking piraso."
               ],
-              "cue": ""
+              "cue": "",
+              "photo": {
+                "src": "assets/dinners/blackened-hammour-tacos-cook-v1.webp",
+                "alt": "Mapulang kayumangging crust ng pampalasa sa hammour.",
+                "caption": "Mapulang kayumangging crust ng pampalasa sa hammour."
+              }
             },
             {
               "title": "Painitin at ihain",
               "bullets": [
                 "Painitin ang tortillas sa tuyong kawali nang 20–30 segundo bawat panig at balutin sa malinis na tuwalya. Lagyan ng repolyo, isda at crema bago kainin. Ihain sa tabi ang beans at natitirang crema."
               ],
-              "cue": ""
+              "cue": "",
+              "photo": {
+                "src": "assets/dinners/blackened-hammour-tacos-plate-v1.webp",
+                "alt": "Lagyan ng palaman ang mainit na tortillas at ihain sa tabi ang beans at dagdag na crema.",
+                "caption": "Lagyan ng palaman ang mainit na tortillas at ihain sa tabi ang beans at dagdag na crema."
+              }
             }
           ],
           "components": [],
@@ -5610,6 +5650,11 @@
         "number": "22",
         "time": "40–45",
         "subtitle": "Red lentil and pumpkin gravy with browned onions",
+        "hero": {
+          "src": "assets/dinners/chicken-dhansak-plate-v1.webp",
+          "alt": "Top with browned onions and serve the basmati separately.",
+          "caption": "Top with browned onions and serve the basmati separately."
+        },
         "nutrients": [
           {
             "value": "≈680",
@@ -5634,7 +5679,12 @@
             "bullets": [
               "Bring lentils, pumpkin and lentil water to a boil. Partly cover and simmer gently for 15–20 minutes until both crush easily. Whisk or mash into a loose gravy."
             ],
-            "cue": ""
+            "cue": "",
+            "photo": {
+              "src": "assets/dinners/chicken-dhansak-prep-v1.webp",
+              "alt": "Dice the pumpkin smaller than the chicken so it softens into the lentils.",
+              "caption": "Dice the pumpkin smaller than the chicken so it softens into the lentils."
+            }
           },
           {
             "title": "Steam the basmati",
@@ -5657,7 +5707,12 @@
               "Fold diced chicken and lentil gravy into the tomato mixture. Add a splash of water if needed so the sauce flows off a spoon. Simmer gently for about 7–10 minutes, stirring the bottom, until the thickest cube reaches 74°C.",
               "Fold in spinach and garam masala for the final minute. Finish off heat with lemon juice. Spoon into a deep dish, scatter reserved onions over the top and serve basmati separately."
             ],
-            "cue": ""
+            "cue": "",
+            "photo": {
+              "src": "assets/dinners/chicken-dhansak-cook-v1.webp",
+              "alt": "The lentil gravy should pour off a spoon.",
+              "caption": "The lentil gravy should pour off a spoon."
+            }
           }
         ],
         "components": [],
@@ -5886,6 +5941,11 @@
         },
         "tl": {
           "subtitle": "Sarsa ng pulang lentil at kalabasa na may piniritong sibuyas",
+          "hero": {
+            "src": "assets/dinners/chicken-dhansak-plate-v1.webp",
+            "alt": "Ipatong ang piniritong sibuyas at ihain nang hiwalay ang basmati.",
+            "caption": "Ipatong ang piniritong sibuyas at ihain nang hiwalay ang basmati."
+          },
           "nutrients": [
             {
               "value": "≈680",
@@ -5910,7 +5970,12 @@
               "bullets": [
                 "Pakuluan ang lentils, kalabasa at tubig para sa lentils. Takpan nang bahagya at pakuluin sa mahinang apoy nang 15–20 minuto hanggang madaling durugin. Batihin o durugin para maging malabnaw na sarsa."
               ],
-              "cue": ""
+              "cue": "",
+              "photo": {
+                "src": "assets/dinners/chicken-dhansak-prep-v1.webp",
+                "alt": "Hiwain ang kalabasa nang mas maliit kaysa manok para madaling madurog kasama ng lentils.",
+                "caption": "Hiwain ang kalabasa nang mas maliit kaysa manok para madaling madurog kasama ng lentils."
+              }
             },
             {
               "title": "Lutuin ang basmati",
@@ -5933,7 +5998,12 @@
                 "Ihalo sa kamatis ang manok at sarsa ng lentils. Dagdagan ng kaunting tubig kung kailangan para madaling ibuhos. Pakuluin nang marahan nang mga 7–10 minuto habang hinahalo hanggang ilalim, hanggang 74°C ang gitna ng pinakamakapal na piraso.",
                 "Idagdag ang spinach at garam masala sa huling minuto. Patayin ang apoy at idagdag ang lemon. Ilagay sa malalim na plato, budburan ng itinabing sibuyas at ihain nang hiwalay ang basmati."
               ],
-              "cue": ""
+              "cue": "",
+              "photo": {
+                "src": "assets/dinners/chicken-dhansak-cook-v1.webp",
+                "alt": "Dapat madaling bumuhos mula sa kutsara ang sarsa ng lentils.",
+                "caption": "Dapat madaling bumuhos mula sa kutsara ang sarsa ng lentils."
+              }
             }
           ],
           "components": [],
