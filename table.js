@@ -149,6 +149,7 @@ function route(){
   document.querySelectorAll('.cook').forEach(el=>el.remove());   // 3.3 — kill any stranded cook overlay first
   document.body.classList.remove('cook-open');                  // Batch 5 — release body-scroll lock
   const h = location.hash.replace(/^#/,'');
+  if(h==='/week' || (!h && TableHousehold.enabled)){ WeekScreen.open(); return; }
   if(h==='/shop'){ renderShop(); return; }                       // 3.7
   const m = h.match(/^\/(r|cook)\/(.+)$/);
   if(m){ const rec = DATA.find(x=>x.id===m[2]);
