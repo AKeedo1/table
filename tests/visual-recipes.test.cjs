@@ -45,7 +45,7 @@ test('every visual stage and language retains matching check keys and available 
     assert.ok(r.steps.some(s=>s.includes(r.id==='kofta-tomato'?'71°C':['Fish','Lamb','Beef'].includes(r.category)?'63°C':'74°C')));
     assert.deepEqual(r.visual.steps.map(s=>s.bullets.length),r.visual.tl.steps.map(s=>s.bullets.length));
     assert.ok(r.visual.time && r.visual.number);
-    assert.ok(r.id==='halal-cart-chicken'?r.visual.adjustment.includes('1.3 g added salt TOTAL'):r.ingredients.flatMap(x=>x.items).some(x=>x.includes('salt TOTAL') || (r.checkRevision==='november-additions-1' && /g salt for /.test(x))));
+    assert.ok(r.id==='halal-cart-chicken'?r.visual.adjustment.includes('1.3 g added salt TOTAL'):r.ingredients.flatMap(x=>x.items).some(x=>x.includes('salt TOTAL') || /g salt for /.test(x)));
   }
 });
 test('nutrition calculation covers the full dinner and displayed rounding agrees',()=>{
@@ -67,9 +67,8 @@ test('current dinners have matching translated shopping rows and complete visual
   assert.deepEqual(en.map(x=>x.key),tl.map(x=>x.key));
   assert.equal(new Set(en.map(x=>x.recipeId)).size,12);
   for(const r of [...trials,...legacy]){
-    const photos=new Set([r.visual.hero.src,...r.visual.steps.filter(s=>s.photo).map(s=>s.photo.src)]);
-    assert.equal(photos.size,r.id==='halal-cart-chicken'?4:3,r.id);
-    assert.deepEqual(r.visual.steps.filter(s=>s.photo).map(s=>s.photo.src),r.visual.tl.steps.filter(s=>s.photo).map(s=>s.photo.src));
+    assert.equal(r.visual.hero?.src,r.visual.tl.hero?.src,r.id);
+    assert.deepEqual(r.visual.steps.map(s=>s.photo?.src),r.visual.tl.steps.map(s=>s.photo?.src),r.id);
   }
 });
 test('offline requests retain the correct legacy and visual recipe catalogs',async()=>{

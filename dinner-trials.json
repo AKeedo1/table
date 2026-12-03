@@ -4049,16 +4049,16 @@
     },
     {
       "id": "chicken-piccata",
-      "checkRevision": "november-additions-1",
+      "checkRevision": "piccata-december-1",
       "collection": "Recipe collection",
       "title": "Chicken piccata",
-      "subtitle": "Lemon-caper sauce · creamy mash · charred garlic-lemon broccoli",
+      "subtitle": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli",
       "category": "Chicken",
       "cuisine": "Italian-inspired",
       "serves": "1 Serving",
       "approved": false,
-      "description": "Lemon-caper sauce · creamy mash · charred garlic-lemon broccoli.",
-      "macro": "≈600 kcal | 50g P | 58g C | 19g F | 9g fibre",
+      "description": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli.",
+      "macro": "≈600 kcal | 48g P | 60g C | 19g F | 6g fibre",
       "ingredients": [
         {
           "group": "Piccata & sauce",
@@ -4070,21 +4070,20 @@
             "1 g olive oil for late garlic",
             "4 g unsalted butter for sauce",
             "100 ml low-sodium halal chicken stock",
-            "8 g capers, drained and well rinsed",
+            "8 g capers, drained and rinsed",
             "20 g lemon juice for sauce",
             "5 g parsley, chopped",
             "0.3 g black pepper",
             "0.3 g salt for chicken",
-            "0.2 g salt for mash",
+            "0.2 g salt for pasta seasoning",
             "0.2 g salt for broccoli",
             "0.1 g salt for sauce"
           ]
         },
         {
-          "group": "Mash",
+          "group": "Spaghetti",
           "items": [
-            "200 g potato, peeled weight, 2 cm chunks",
-            "50 ml low-fat milk, warmed"
+            "50 g dry gluten-free corn and rice spaghetti"
           ]
         },
         {
@@ -4097,15 +4096,15 @@
         }
       ],
       "steps": [
-        "Heat oven to 230°C conventional / 210°C fan with a metal tray inside. Wash broccoli; dry thoroughly. Cut broccoli into small florets with flat faces. Peel and cut potato into 2 cm chunks; mince garlic. On a separate board, slice chicken horizontally into thin cutlets; flatten thick areas to about 1 cm.",
+        "Heat oven to 230°C conventional / 210°C fan with a metal tray inside. Wash broccoli; dry thoroughly. Cut broccoli into small florets with flat faces. Mince garlic. On a separate board, slice chicken horizontally into thin cutlets; flatten thick areas to about 1 cm.",
         "Toss broccoli with the broccoli-roasting oil and broccoli salt. Spread cut-side down on the hot tray, with space between pieces. Roast 15–20 minutes, turning once, until deeply browned with charred tips and tender stems. Mix garlic with the reserved garlic oil. Toss through for the final 2 minutes only. Finish with broccoli lemon juice after roasting.",
-        "Meanwhile, cover potatoes with water; simmer 12–15 minutes until very tender. Drain and steam-dry 1 minute. Mash with warm milk and mash salt. Cover to keep warm.",
+        "While the broccoli roasts, bring a pot of water to a boil. Cook spaghetti to the packet’s al dente time, stirring early to separate the strands. Reserve a cup of cooking water before draining.",
         "Season chicken with protein salt and pepper. Lightly dust with cornflour. Heat the pan oil over medium-high heat. Sear cutlets 3–4 minutes per side until golden and 74°C inside. Transfer to a warm plate.",
         "Lower heat; add stock and rinsed capers. Scrape up golden pan juices and simmer 2–3 minutes. Add sauce lemon juice and sauce salt. Turn off heat; swirl in butter and parsley. Keep sauce loose and pourable.",
-        "Plate mash and chicken. Spoon sauce over the chicken and around the mash. Keep charred broccoli alongside, out of the sauce, so its edges stay crisp."
+        "Reserve a few spoonfuls of sauce for the chicken. Toss spaghetti in the remaining sauce with the pasta seasoning salt, adding reserved cooking water a spoonful at a time until glossy. Plate with chicken and the reserved sauce. Keep charred broccoli alongside, out of the sauce, so its edges stay crisp."
       ],
       "tl": {
-        "description": "Lemon-caper sauce · creamy mash · charred garlic-lemon broccoli.",
+        "description": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon.",
         "ingredients": [
           {
             "group": "Piccata at sarsa",
@@ -4117,21 +4116,20 @@
               "1 g olive oil para sa bawang sa huli",
               "4 g unsalted butter para sa sarsa",
               "100 ml low-sodium halal chicken stock",
-              "8 g capers, pinatulo at binanlawan nang mabuti",
+              "8 g capers, pinatulo at binanlawan",
               "20 g lemon juice para sa sarsa",
               "5 g parsley, tinadtad",
               "0.3 g paminta",
               "0.3 g asin para sa manok",
-              "0.2 g asin para sa mash",
+              "0.2 g asin para sa pasta",
               "0.2 g asin para sa broccoli",
               "0.1 g asin para sa sarsa"
             ]
           },
           {
-            "group": "Mashed potato",
+            "group": "Spaghetti",
             "items": [
-              "200 g patatas, timbang na binalatan, 2 cm na piraso",
-              "50 ml low-fat milk, pinainit"
+              "50 g tuyong gluten-free spaghetti na gawa sa mais at bigas"
             ]
           },
           {
@@ -4144,22 +4142,22 @@
           }
         ],
         "steps": [
-          "Painitin ang oven sa 230°C conventional / 210°C fan na may metal tray sa loob. Hugasan ang broccoli; patuyuin nang mabuti. Hiwain ang broccoli sa maliliit na florets na may patag na hiwa. Balatan at hiwain ang patatas sa 2 cm na piraso; tadtarin ang bawang. Sa hiwalay na sangkalan, hatiin pahalang ang manok sa maninipis na cutlet; pantayin ang makakapal na bahagi sa mga 1 cm.",
+          "Painitin ang oven sa 230°C conventional / 210°C fan na may metal tray sa loob. Hugasan ang broccoli; patuyuin nang mabuti. Hiwain ang broccoli sa maliliit na florets na may patag na hiwa. Tadtarin ang bawang. Sa hiwalay na sangkalan, hatiin pahalang ang manok sa maninipis na cutlet; pantayin ang makakapal na bahagi sa mga 1 cm.",
           "Ihalo ang broccoli sa mantika para sa pag-roast ng broccoli at asin nito. Ikalat sa mainit na tray, patag na hiwa sa ilalim, na may pagitan. I-roast nang 15–20 minuto, baligtarin minsan, hanggang browned na may charred na dulo at malambot na tangkay. Ihalo ang bawang sa nakalaang mantika para sa bawang. Idagdag sa huling 2 minuto lamang. Lagyan ng lemon juice pagkatapos i-roast.",
-          "Habang nagro-roast, lagyan ng tubig ang patatas hanggang matakpan; pakuluin nang marahan nang 12–15 minuto hanggang malambot. Salain at patuyuin sa singaw nang 1 minuto. I-mash kasama ang mainit na gatas at asin para sa mash. Takpan upang manatiling mainit.",
+          "Habang nasa oven ang broccoli, magpakulo ng tubig. Lutuin ang spaghetti ayon sa oras na al dente sa pakete. Haluin sa simula. Magtabi ng isang tasa ng tubig na pinaglutuan bago salain.",
           "Timplahan ang manok ng asin para sa protina at paminta. Balutan nang manipis ng cornflour. Painitin ang mantika para sa kawali sa katamtaman hanggang malakas na apoy. I-sear ang cutlet nang 3–4 minuto bawat panig hanggang golden at 74°C sa loob. Ilipat sa mainit na plato.",
           "Hinaan ang apoy; idagdag ang stock at binanlawang capers. Kaskasin ang golden na latak at pakuluin nang marahan nang 2–3 minuto. Idagdag ang lemon juice at asin para sa sarsa. Patayin ang apoy; ihalo ang butter at parsley. Panatilihing madaling ibuhos ang sarsa.",
-          "Ilagay sa plato ang mash at manok. Isandok ang sarsa sa manok at paligid ng mash. Ilagay ang charred broccoli sa tabi, hiwalay sa sarsa, upang manatiling malutong ang mga gilid."
+          "Magtabi ng ilang kutsarang sarsa para sa manok. Ihalo ang spaghetti sa natitirang sarsa at asin para sa pasta. Magdagdag ng tubig na pinaglutuan nang pakutsara hanggang makintab. Ihain kasama ang manok at itinabing sarsa. Ilagay ang charred broccoli sa tabi, hiwalay sa sarsa, upang manatiling malutong ang mga gilid."
         ]
       },
       "visual": {
         "number": "19",
         "time": "40–45",
-        "subtitle": "Lemon-caper sauce · creamy mash · charred garlic-lemon broccoli",
+        "subtitle": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli",
         "hero": {
-          "src": "assets/dinners/chicken-piccata-plate-v1.webp",
-          "alt": "Chicken with lemon-caper sauce, mash and charred broccoli alongside.",
-          "caption": "Chicken with lemon-caper sauce, mash and charred broccoli alongside."
+          "src": "assets/dinners/chicken-piccata-plate-v2.webp",
+          "alt": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli",
+          "caption": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli"
         },
         "nutrients": [
           {
@@ -4167,15 +4165,15 @@
             "label": "kcal"
           },
           {
-            "value": "50g",
+            "value": "48g",
             "label": "protein"
           },
           {
-            "value": "58g",
+            "value": "60g",
             "label": "carbs"
           },
           {
-            "value": "9g",
+            "value": "6g",
             "label": "fibre"
           }
         ],
@@ -4184,15 +4182,10 @@
             "title": "Prep & preheat",
             "bullets": [
               "Heat oven to 230°C conventional / 210°C fan with a metal tray inside. Wash broccoli; dry thoroughly.",
-              "Cut broccoli into small florets with flat faces. Peel and cut potato into 2 cm chunks; mince garlic.",
+              "Cut broccoli into small florets with flat faces. Mince garlic.",
               "On a separate board, slice chicken horizontally into thin cutlets; flatten thick areas to about 1 cm."
             ],
-            "cue": "",
-            "photo": {
-              "src": "assets/dinners/chicken-piccata-prep-v1.webp",
-              "alt": "Small flat-faced broccoli florets, potato chunks and thin chicken cutlets.",
-              "caption": "Small flat-faced broccoli florets, potato chunks and thin chicken cutlets."
-            }
+            "cue": ""
           },
           {
             "title": "Roast the broccoli",
@@ -4209,10 +4202,9 @@
             }
           },
           {
-            "title": "Make the mash",
+            "title": "Boil the spaghetti",
             "bullets": [
-              "Meanwhile, cover potatoes with water; simmer 12–15 minutes until very tender. Drain and steam-dry 1 minute.",
-              "Mash with warm milk and mash salt. Cover to keep warm."
+              "While the broccoli roasts, bring a pot of water to a boil. Cook spaghetti to the packet’s al dente time, stirring early to separate the strands. Reserve a cup of cooking water before draining."
             ],
             "cue": ""
           },
@@ -4235,14 +4227,14 @@
           {
             "title": "Plate & serve",
             "bullets": [
-              "Plate mash and chicken. Spoon sauce over the chicken and around the mash.",
+              "Reserve a few spoonfuls of sauce for the chicken. Toss spaghetti in the remaining sauce with the pasta seasoning salt, adding reserved cooking water a spoonful at a time until glossy. Plate with chicken and the reserved sauce.",
               "Keep charred broccoli alongside, out of the sauce, so its edges stay crisp."
             ],
             "cue": "",
             "photo": {
-              "src": "assets/dinners/chicken-piccata-plate-v1.webp",
-              "alt": "Chicken with lemon-caper sauce, mash and charred broccoli alongside.",
-              "caption": "Chicken with lemon-caper sauce, mash and charred broccoli alongside."
+              "src": "assets/dinners/chicken-piccata-plate-v2.webp",
+              "alt": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli",
+              "caption": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli"
             }
           }
         ],
@@ -4330,7 +4322,7 @@
               ]
             ],
             [
-              "8 g capers, drained and well rinsed",
+              "8 g capers, drained and rinsed",
               8,
               [
                 23,
@@ -4385,7 +4377,7 @@
               ]
             ],
             [
-              "0.2 g salt for mash",
+              "0.2 g salt for pasta seasoning",
               0.2,
               [
                 0,
@@ -4418,25 +4410,14 @@
               ]
             ],
             [
-              "200 g potato, peeled weight, 2 cm chunks",
-              200,
-              [
-                77,
-                2.05,
-                17.49,
-                0.09,
-                2.1
-              ]
-            ],
-            [
-              "50 ml low-fat milk, warmed",
+              "50 g dry gluten-free corn and rice spaghetti",
               50,
               [
-                42,
-                3.37,
-                4.99,
-                0.97,
-                0
+                355,
+                7,
+                78,
+                1.5,
+                2
               ]
             ],
             [
@@ -4474,19 +4455,19 @@
             ]
           ],
           "totals": [
-            596.93,
-            49.8929,
-            58.458299999999994,
-            19.3997,
-            9.120000000000001
+            599.43,
+            47.6079,
+            59.9833,
+            19.4847,
+            5.92
           ]
         },
         "tl": {
-          "subtitle": "Lemon-caper sauce · creamy mash · charred garlic-lemon broccoli",
+          "subtitle": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon",
           "hero": {
-            "src": "assets/dinners/chicken-piccata-plate-v1.webp",
-            "alt": "Manok na may lemon-caper sauce, mash at charred broccoli sa tabi.",
-            "caption": "Manok na may lemon-caper sauce, mash at charred broccoli sa tabi."
+            "src": "assets/dinners/chicken-piccata-plate-v2.webp",
+            "alt": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon",
+            "caption": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon"
           },
           "nutrients": [
             {
@@ -4494,15 +4475,15 @@
               "label": "kcal"
             },
             {
-              "value": "50g",
+              "value": "48g",
               "label": "protein"
             },
             {
-              "value": "58g",
+              "value": "60g",
               "label": "carbs"
             },
             {
-              "value": "9g",
+              "value": "6g",
               "label": "fibre"
             }
           ],
@@ -4511,15 +4492,10 @@
               "title": "Ihanda at painitin ang oven",
               "bullets": [
                 "Painitin ang oven sa 230°C conventional / 210°C fan na may metal tray sa loob. Hugasan ang broccoli; patuyuin nang mabuti.",
-                "Hiwain ang broccoli sa maliliit na florets na may patag na hiwa. Balatan at hiwain ang patatas sa 2 cm na piraso; tadtarin ang bawang.",
+                "Hiwain ang broccoli sa maliliit na florets na may patag na hiwa. Tadtarin ang bawang.",
                 "Sa hiwalay na sangkalan, hatiin pahalang ang manok sa maninipis na cutlet; pantayin ang makakapal na bahagi sa mga 1 cm."
               ],
-              "cue": "",
-              "photo": {
-                "src": "assets/dinners/chicken-piccata-prep-v1.webp",
-                "alt": "Maliliit na broccoli florets, piraso ng patatas at maninipis na chicken cutlet.",
-                "caption": "Maliliit na broccoli florets, piraso ng patatas at maninipis na chicken cutlet."
-              }
+              "cue": ""
             },
             {
               "title": "I-roast ang broccoli",
@@ -4536,10 +4512,9 @@
               }
             },
             {
-              "title": "Gawin ang mash",
+              "title": "Lutuin ang spaghetti",
               "bullets": [
-                "Habang nagro-roast, lagyan ng tubig ang patatas hanggang matakpan; pakuluin nang marahan nang 12–15 minuto hanggang malambot. Salain at patuyuin sa singaw nang 1 minuto.",
-                "I-mash kasama ang mainit na gatas at asin para sa mash. Takpan upang manatiling mainit."
+                "Habang nasa oven ang broccoli, magpakulo ng tubig. Lutuin ang spaghetti ayon sa oras na al dente sa pakete. Haluin sa simula. Magtabi ng isang tasa ng tubig na pinaglutuan bago salain."
               ],
               "cue": ""
             },
@@ -4562,14 +4537,14 @@
             {
               "title": "Ihain",
               "bullets": [
-                "Ilagay sa plato ang mash at manok. Isandok ang sarsa sa manok at paligid ng mash.",
+                "Magtabi ng ilang kutsarang sarsa para sa manok. Ihalo ang spaghetti sa natitirang sarsa at asin para sa pasta. Magdagdag ng tubig na pinaglutuan nang pakutsara hanggang makintab. Ihain kasama ang manok at itinabing sarsa.",
                 "Ilagay ang charred broccoli sa tabi, hiwalay sa sarsa, upang manatiling malutong ang mga gilid."
               ],
               "cue": "",
               "photo": {
-                "src": "assets/dinners/chicken-piccata-plate-v1.webp",
-                "alt": "Manok na may lemon-caper sauce, mash at charred broccoli sa tabi.",
-                "caption": "Manok na may lemon-caper sauce, mash at charred broccoli sa tabi."
+                "src": "assets/dinners/chicken-piccata-plate-v2.webp",
+                "alt": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon",
+                "caption": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon"
               }
             }
           ],
@@ -4581,16 +4556,16 @@
     },
     {
       "id": "cod-piccata",
-      "checkRevision": "november-additions-1",
+      "checkRevision": "piccata-december-1",
       "collection": "Recipe collection",
       "title": "Cod piccata",
-      "subtitle": "Lemon-caper sauce · creamy mash · charred garlic-lemon broccoli",
+      "subtitle": "Lemon-garlic caper sauce · a small scoop of mash · charred garlic-lemon broccoli",
       "category": "Fish",
       "cuisine": "Italian-inspired",
       "serves": "1 Serving",
       "approved": false,
-      "description": "Lemon-caper sauce · creamy mash · charred garlic-lemon broccoli.",
-      "macro": "≈560 kcal | 47g P | 58g C | 16g F | 9g fibre",
+      "description": "Lemon-garlic caper sauce · a small scoop of mash · charred garlic-lemon broccoli.",
+      "macro": "≈480 kcal | 45g P | 41g C | 16g F | 7g fibre",
       "ingredients": [
         {
           "group": "Piccata & sauce",
@@ -4602,10 +4577,12 @@
             "1 g olive oil for late garlic",
             "4 g unsalted butter for sauce",
             "100 ml low-sodium vegetable stock",
-            "8 g capers, drained and well rinsed",
+            "12 g capers, drained and rinsed",
             "20 g lemon juice for sauce",
             "5 g parsley, chopped",
             "0.3 g black pepper",
+            "3 g garlic, minced for sauce",
+            "1 g finely grated lemon zest, yellow part only",
             "0.3 g salt for fish",
             "0.2 g salt for mash",
             "0.2 g salt for broccoli",
@@ -4615,8 +4592,8 @@
         {
           "group": "Mash",
           "items": [
-            "200 g potato, peeled weight, 2 cm chunks",
-            "50 ml low-fat milk, warmed"
+            "100 g peeled potato, cut into 2 cm chunks",
+            "25 ml low-fat milk, warmed"
           ]
         },
         {
@@ -4629,15 +4606,15 @@
         }
       ],
       "steps": [
-        "Heat oven to 230°C conventional / 210°C fan with a metal tray inside. Wash broccoli; dry thoroughly. Cut broccoli into small florets with flat faces. Peel and cut potato into 2 cm chunks; mince garlic. Pat cod very dry and check for pin bones on a separate board.",
+        "Heat oven to 230°C conventional / 210°C fan with a metal tray inside. Wash broccoli; dry thoroughly. Cut broccoli into small florets with flat faces. Mince garlic. Peel and cut potato into 2 cm chunks. Pat cod very dry and check for pin bones on a separate board.",
         "Toss broccoli with the broccoli-roasting oil and broccoli salt. Spread cut-side down on the hot tray, with space between pieces. Roast 15–20 minutes, turning once, until deeply browned with charred tips and tender stems. Mix garlic with the reserved garlic oil. Toss through for the final 2 minutes only. Finish with broccoli lemon juice after roasting.",
         "Meanwhile, cover potatoes with water; simmer 12–15 minutes until very tender. Drain and steam-dry 1 minute. Mash with warm milk and mash salt. Cover to keep warm.",
         "Season cod with protein salt and pepper. Lightly dust with cornflour. Heat the pan oil in a nonstick pan over medium-high heat. Sear cod 3–4 minutes per side; lower heat for a thick fillet. Cook until the centre reaches 63°C, then transfer gently to a warm plate.",
-        "Lower heat; add stock and rinsed capers. Scrape up golden pan juices and simmer 2–3 minutes. Add sauce lemon juice and sauce salt. Turn off heat; swirl in butter and parsley. Keep sauce loose and pourable.",
-        "Plate mash and cod. Spoon sauce over the cod and around the mash. Keep charred broccoli alongside, out of the sauce, so its edges stay crisp."
+        "Lower heat. Crush half the capers. Stir sauce garlic and all capers into the pan juices for 20 seconds. Add stock, scrape up browned bits and simmer uncovered until reduced by half. A spoon drawn through the tilted pan should leave a brief trail. Turn off the heat. Swirl in butter, lemon zest, sauce lemon juice, sauce salt and parsley. Spoon immediately over the fish.",
+        "Plate the sauced cod with one small scoop of mash. Keep charred broccoli alongside, out of the sauce, so its edges stay crisp."
       ],
       "tl": {
-        "description": "Lemon-caper sauce · creamy mash · charred garlic-lemon broccoli.",
+        "description": "Lemon-garlic caper sauce · kaunting mashed potato · roasted broccoli na may bawang at lemon.",
         "ingredients": [
           {
             "group": "Piccata at sarsa",
@@ -4649,10 +4626,12 @@
               "1 g olive oil para sa bawang sa huli",
               "4 g unsalted butter para sa sarsa",
               "100 ml low-sodium vegetable stock",
-              "8 g capers, pinatulo at binanlawan nang mabuti",
+              "12 g capers, pinatulo at binanlawan",
               "20 g lemon juice para sa sarsa",
               "5 g parsley, tinadtad",
               "0.3 g paminta",
+              "3 g bawang, tinadtad para sa sarsa",
+              "1 g pinong kinayod na dilaw na balat ng lemon",
               "0.3 g asin para sa isda",
               "0.2 g asin para sa mash",
               "0.2 g asin para sa broccoli",
@@ -4662,8 +4641,8 @@
           {
             "group": "Mashed potato",
             "items": [
-              "200 g patatas, timbang na binalatan, 2 cm na piraso",
-              "50 ml low-fat milk, pinainit"
+              "100 g binalatang patatas, hiniwa sa 2 cm na piraso",
+              "25 ml low-fat milk, pinainit"
             ]
           },
           {
@@ -4676,38 +4655,38 @@
           }
         ],
         "steps": [
-          "Painitin ang oven sa 230°C conventional / 210°C fan na may metal tray sa loob. Hugasan ang broccoli; patuyuin nang mabuti. Hiwain ang broccoli sa maliliit na florets na may patag na hiwa. Balatan at hiwain ang patatas sa 2 cm na piraso; tadtarin ang bawang. Patuyuin nang mabuti ang cod at alisin ang maliliit na tinik sa hiwalay na sangkalan.",
+          "Painitin ang oven sa 230°C conventional / 210°C fan na may metal tray sa loob. Hugasan ang broccoli; patuyuin nang mabuti. Hiwain ang broccoli sa maliliit na florets na may patag na hiwa. Tadtarin ang bawang. Balatan at hiwain ang patatas sa 2 cm na piraso. Patuyuin nang mabuti ang cod at alisin ang maliliit na tinik sa hiwalay na sangkalan.",
           "Ihalo ang broccoli sa mantika para sa pag-roast ng broccoli at asin nito. Ikalat sa mainit na tray, patag na hiwa sa ilalim, na may pagitan. I-roast nang 15–20 minuto, baligtarin minsan, hanggang browned na may charred na dulo at malambot na tangkay. Ihalo ang bawang sa nakalaang mantika para sa bawang. Idagdag sa huling 2 minuto lamang. Lagyan ng lemon juice pagkatapos i-roast.",
           "Habang nagro-roast, lagyan ng tubig ang patatas hanggang matakpan; pakuluin nang marahan nang 12–15 minuto hanggang malambot. Salain at patuyuin sa singaw nang 1 minuto. I-mash kasama ang mainit na gatas at asin para sa mash. Takpan upang manatiling mainit.",
           "Timplahan ang cod ng asin para sa protina at paminta. Balutan nang manipis ng cornflour. Painitin ang mantika para sa kawali sa nonstick na kawali sa katamtaman hanggang malakas na apoy. I-sear ang cod nang 3–4 minuto bawat panig; hinaan ang apoy kung makapal. Lutuin hanggang 63°C ang gitna, saka maingat na ilipat sa mainit na plato.",
-          "Hinaan ang apoy; idagdag ang stock at binanlawang capers. Kaskasin ang golden na latak at pakuluin nang marahan nang 2–3 minuto. Idagdag ang lemon juice at asin para sa sarsa. Patayin ang apoy; ihalo ang butter at parsley. Panatilihing madaling ibuhos ang sarsa.",
-          "Ilagay sa plato ang mash at cod. Isandok ang sarsa sa cod at paligid ng mash. Ilagay ang charred broccoli sa tabi, hiwalay sa sarsa, upang manatiling malutong ang mga gilid."
+          "Hinaan ang apoy. Durugin ang kalahati ng capers. Haluin sa kawali ang bawang para sa sarsa at lahat ng capers nang 20 segundo. Idagdag ang stock at kaskasin ang browned na latak. Pakuluin nang walang takip hanggang kalahati na lang. Dapat sandaling makita ang bakas ng kutsara sa nakahilig na kawali. Patayin ang apoy. Ihalo ang butter, balat ng lemon, katas ng lemon at asin para sa sarsa, at parsley. Isandok agad sa isda.",
+          "Ihain ang cod na may sarsa at isang maliit na sandok ng mash. Ilagay ang charred broccoli sa tabi, hiwalay sa sarsa, upang manatiling malutong ang mga gilid."
         ]
       },
       "visual": {
         "number": "20",
         "time": "40–45",
-        "subtitle": "Lemon-caper sauce · creamy mash · charred garlic-lemon broccoli",
+        "subtitle": "Lemon-garlic caper sauce · a small scoop of mash · charred garlic-lemon broccoli",
         "hero": {
-          "src": "assets/dinners/cod-piccata-plate-v1.webp",
-          "alt": "Cod with lemon-caper sauce, mash and charred broccoli alongside.",
-          "caption": "Cod with lemon-caper sauce, mash and charred broccoli alongside."
+          "src": "assets/dinners/cod-piccata-plate-v2.webp",
+          "alt": "Lemon-garlic caper sauce · a small scoop of mash · charred garlic-lemon broccoli",
+          "caption": "Lemon-garlic caper sauce · a small scoop of mash · charred garlic-lemon broccoli"
         },
         "nutrients": [
           {
-            "value": "≈560",
+            "value": "≈480",
             "label": "kcal"
           },
           {
-            "value": "47g",
+            "value": "45g",
             "label": "protein"
           },
           {
-            "value": "58g",
+            "value": "41g",
             "label": "carbs"
           },
           {
-            "value": "9g",
+            "value": "7g",
             "label": "fibre"
           }
         ],
@@ -4716,15 +4695,10 @@
             "title": "Prep & preheat",
             "bullets": [
               "Heat oven to 230°C conventional / 210°C fan with a metal tray inside. Wash broccoli; dry thoroughly.",
-              "Cut broccoli into small florets with flat faces. Peel and cut potato into 2 cm chunks; mince garlic.",
+              "Cut broccoli into small florets with flat faces. Mince garlic. Peel and cut potato into 2 cm chunks.",
               "Pat cod very dry and check for pin bones on a separate board."
             ],
-            "cue": "",
-            "photo": {
-              "src": "assets/dinners/cod-piccata-prep-v1.webp",
-              "alt": "Small flat-faced broccoli florets, potato chunks and a thick cod fillet.",
-              "caption": "Small flat-faced broccoli florets, potato chunks and a thick cod fillet."
-            }
+            "cue": ""
           },
           {
             "title": "Roast the broccoli",
@@ -4759,22 +4733,27 @@
           {
             "title": "Make the lemon-caper sauce",
             "bullets": [
-              "Lower heat; add stock and rinsed capers. Scrape up golden pan juices and simmer 2–3 minutes.",
-              "Add sauce lemon juice and sauce salt. Turn off heat; swirl in butter and parsley. Keep sauce loose and pourable."
+              "Lower heat. Crush half the capers. Stir sauce garlic and all capers into the pan juices for 20 seconds. Add stock, scrape up browned bits and simmer uncovered until reduced by half. A spoon drawn through the tilted pan should leave a brief trail.",
+              "Turn off the heat. Swirl in butter, lemon zest, sauce lemon juice, sauce salt and parsley. Spoon immediately over the fish."
             ],
-            "cue": ""
+            "cue": "",
+            "photo": {
+              "src": "assets/dinners/cod-piccata-reduction-v1.webp",
+              "alt": "Reduced stock leaves a brief spoon trail before the butter goes in.",
+              "caption": "Reduced stock leaves a brief spoon trail before the butter goes in."
+            }
           },
           {
             "title": "Plate & serve",
             "bullets": [
-              "Plate mash and cod. Spoon sauce over the cod and around the mash.",
+              "Plate the sauced cod with one small scoop of mash.",
               "Keep charred broccoli alongside, out of the sauce, so its edges stay crisp."
             ],
             "cue": "",
             "photo": {
-              "src": "assets/dinners/cod-piccata-plate-v1.webp",
-              "alt": "Cod with lemon-caper sauce, mash and charred broccoli alongside.",
-              "caption": "Cod with lemon-caper sauce, mash and charred broccoli alongside."
+              "src": "assets/dinners/cod-piccata-plate-v2.webp",
+              "alt": "Lemon-garlic caper sauce · a small scoop of mash · charred garlic-lemon broccoli",
+              "caption": "Lemon-garlic caper sauce · a small scoop of mash · charred garlic-lemon broccoli"
             }
           }
         ],
@@ -4862,8 +4841,8 @@
               ]
             ],
             [
-              "8 g capers, drained and well rinsed",
-              8,
+              "12 g capers, drained and rinsed",
+              12,
               [
                 23,
                 2.36,
@@ -4903,6 +4882,28 @@
                 50,
                 12,
                 30
+              ]
+            ],
+            [
+              "3 g garlic, minced for sauce",
+              3,
+              [
+                149,
+                6.36,
+                33.06,
+                0.5,
+                2.1
+              ]
+            ],
+            [
+              "1 g finely grated lemon zest, yellow part only",
+              1,
+              [
+                47,
+                1.5,
+                16,
+                0.3,
+                10.6
               ]
             ],
             [
@@ -4950,8 +4951,8 @@
               ]
             ],
             [
-              "200 g potato, peeled weight, 2 cm chunks",
-              200,
+              "100 g peeled potato, cut into 2 cm chunks",
+              100,
               [
                 77,
                 2.05,
@@ -4961,8 +4962,8 @@
               ]
             ],
             [
-              "50 ml low-fat milk, warmed",
-              50,
+              "25 ml low-fat milk, warmed",
+              25,
               [
                 42,
                 3.37,
@@ -5006,35 +5007,35 @@
             ]
           ],
           "totals": [
-            556.93,
-            47.2429,
-            58.458299999999994,
-            16.285700000000002,
-            9.120000000000001
+            475.29,
+            44.650600000000004,
+            41.0682,
+            16.0056,
+            7.317
           ]
         },
         "tl": {
-          "subtitle": "Lemon-caper sauce · creamy mash · charred garlic-lemon broccoli",
+          "subtitle": "Lemon-garlic caper sauce · kaunting mashed potato · roasted broccoli na may bawang at lemon",
           "hero": {
-            "src": "assets/dinners/cod-piccata-plate-v1.webp",
-            "alt": "Cod na may lemon-caper sauce, mash at charred broccoli sa tabi.",
-            "caption": "Cod na may lemon-caper sauce, mash at charred broccoli sa tabi."
+            "src": "assets/dinners/cod-piccata-plate-v2.webp",
+            "alt": "Lemon-garlic caper sauce · kaunting mashed potato · roasted broccoli na may bawang at lemon",
+            "caption": "Lemon-garlic caper sauce · kaunting mashed potato · roasted broccoli na may bawang at lemon"
           },
           "nutrients": [
             {
-              "value": "≈560",
+              "value": "≈480",
               "label": "kcal"
             },
             {
-              "value": "47g",
+              "value": "45g",
               "label": "protein"
             },
             {
-              "value": "58g",
+              "value": "41g",
               "label": "carbs"
             },
             {
-              "value": "9g",
+              "value": "7g",
               "label": "fibre"
             }
           ],
@@ -5043,15 +5044,10 @@
               "title": "Ihanda at painitin ang oven",
               "bullets": [
                 "Painitin ang oven sa 230°C conventional / 210°C fan na may metal tray sa loob. Hugasan ang broccoli; patuyuin nang mabuti.",
-                "Hiwain ang broccoli sa maliliit na florets na may patag na hiwa. Balatan at hiwain ang patatas sa 2 cm na piraso; tadtarin ang bawang.",
+                "Hiwain ang broccoli sa maliliit na florets na may patag na hiwa. Tadtarin ang bawang. Balatan at hiwain ang patatas sa 2 cm na piraso.",
                 "Patuyuin nang mabuti ang cod at alisin ang maliliit na tinik sa hiwalay na sangkalan."
               ],
-              "cue": "",
-              "photo": {
-                "src": "assets/dinners/cod-piccata-prep-v1.webp",
-                "alt": "Maliliit na broccoli florets, piraso ng patatas at makapal na cod fillet.",
-                "caption": "Maliliit na broccoli florets, piraso ng patatas at makapal na cod fillet."
-              }
+              "cue": ""
             },
             {
               "title": "I-roast ang broccoli",
@@ -5086,22 +5082,27 @@
             {
               "title": "Gawin ang lemon-caper sauce",
               "bullets": [
-                "Hinaan ang apoy; idagdag ang stock at binanlawang capers. Kaskasin ang golden na latak at pakuluin nang marahan nang 2–3 minuto.",
-                "Idagdag ang lemon juice at asin para sa sarsa. Patayin ang apoy; ihalo ang butter at parsley. Panatilihing madaling ibuhos ang sarsa."
+                "Hinaan ang apoy. Durugin ang kalahati ng capers. Haluin sa kawali ang bawang para sa sarsa at lahat ng capers nang 20 segundo. Idagdag ang stock at kaskasin ang browned na latak. Pakuluin nang walang takip hanggang kalahati na lang. Dapat sandaling makita ang bakas ng kutsara sa nakahilig na kawali.",
+                "Patayin ang apoy. Ihalo ang butter, balat ng lemon, katas ng lemon at asin para sa sarsa, at parsley. Isandok agad sa isda."
               ],
-              "cue": ""
+              "cue": "",
+              "photo": {
+                "src": "assets/dinners/cod-piccata-reduction-v1.webp",
+                "alt": "Sandaling makikita ang bakas ng kutsara sa pinakuluang stock bago idagdag ang butter.",
+                "caption": "Sandaling makikita ang bakas ng kutsara sa pinakuluang stock bago idagdag ang butter."
+              }
             },
             {
               "title": "Ihain",
               "bullets": [
-                "Ilagay sa plato ang mash at cod. Isandok ang sarsa sa cod at paligid ng mash.",
+                "Ihain ang cod na may sarsa at isang maliit na sandok ng mash.",
                 "Ilagay ang charred broccoli sa tabi, hiwalay sa sarsa, upang manatiling malutong ang mga gilid."
               ],
               "cue": "",
               "photo": {
-                "src": "assets/dinners/cod-piccata-plate-v1.webp",
-                "alt": "Cod na may lemon-caper sauce, mash at charred broccoli sa tabi.",
-                "caption": "Cod na may lemon-caper sauce, mash at charred broccoli sa tabi."
+                "src": "assets/dinners/cod-piccata-plate-v2.webp",
+                "alt": "Lemon-garlic caper sauce · kaunting mashed potato · roasted broccoli na may bawang at lemon",
+                "caption": "Lemon-garlic caper sauce · kaunting mashed potato · roasted broccoli na may bawang at lemon"
               }
             }
           ],
