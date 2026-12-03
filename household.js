@@ -56,8 +56,8 @@ const TableHousehold = (() => {
   }
   return {
     enabled, get user() { return session?.user_id; },
-    async login(email, password) {
-      const value = await post('/auth/v1/token?grant_type=password', {email,password});
+    async pair(tokenHash) {
+      const value = await post('/auth/v1/verify', {type:'magiclink', token_hash:tokenHash});
       generation++;
       storeSession(value);
     },
@@ -164,8 +164,16 @@ const WeekScreen = (() => {
       (feedback?'<ul class="week-comments">'+feedback+'</ul>':'')+
       (editNote?'<form id="week-note"><label>'+tr('Meal feedback','Puna tungkol sa hapunan')+'<textarea maxlength="2000" required '+blocked()+'>'+esc(feedbackDraft.text)+'</textarea></label><button class="primary-action" '+blocked()+'>'+tr('Save feedback','I-save ang puna')+'</button> <button type="button" data-cancel-note '+blocked()+'>'+tr('Cancel','Kanselahin')+'</button></form>':'')+'</section>';
   }
+  let setupToken = '';
+  function captureSetupLink() {
+    const match = /^#\/setup\/([a-zA-Z0-9_-]{32,160})$/.exec(location.hash);
+    if (!match) return;
+    setupToken = match[1];
+    history.replaceState(null, '', location.pathname + location.search + '#/week');
+  }
   function loginHTML() {
-    return '<form id="week-login"><label>'+tr('Email','Email')+'<input type="email" name="email" autocomplete="username" required></label><label>'+tr('Password','Password')+'<input type="password" name="password" autocomplete="current-password" required></label><button class="primary-action" '+blocked()+'>'+tr('Sign in','Mag-sign in')+'</button></form>';
+    if (setupToken) return '<button id="week-connect" class="primary-action" '+blocked()+'>'+tr('Connect this device','Ikonekta ang device na ito')+'</button>';
+    return '<p id="week-invite-help">'+tr('Open your private setup link on this device to see the household week.','Buksan ang pribadong setup link sa device na ito para makita ang plano ng linggo.')+'</p>';
   }
   function weekHTML() {
     const inEdit=!!editor, disabled=busy||inEdit||!!feedbackDraft?'disabled':'';
@@ -179,7 +187,7 @@ const WeekScreen = (() => {
     const title=tr('This Week','Ngayong Linggo');
     let content='';
     if (!TableHousehold.enabled) content='<p>'+tr('Household sync hasn’t been connected yet.','Hindi pa nakakonekta ang sambahayan.')+'</p><a href="#/recipes">'+tr('Browse recipes','Tingnan ang mga recipe')+'</a>';
-    else if (!TableHousehold.user) content=loginHTML();
+    else if (setupToken || !TableHousehold.user) content=loginHTML();
     else content=(week?weekHTML():busy?'<p>'+tr('Loading your week…','Kinukuha ang linggo…')+'</p>':'<button id="week-retry">'+tr('Refresh week','I-refresh ang linggo')+'</button>')+
       '<button id="week-logout" class="text-action" '+blocked()+'>'+tr('Sign out','Mag-sign out')+'</button>';
     app.innerHTML=header()+'<main id="householdWeek" class="week-page"><div class="browse-heading"><h1>'+title+'</h1></div><p class="week-status" role="status">'+esc(banner)+'</p>'+content+'</main>'+bottomNav('week');
@@ -188,7 +196,7 @@ const WeekScreen = (() => {
   function redraw() {if (isHere()) draw();}
   // Ignore stale loads when browsing another week, changing users, or submitting an edit.
   async function load(quiet=false) {
-    if (!TableHousehold.user || busy || editor || feedbackDraft) return;
+    if (setupToken || !TableHousehold.user || busy || editor || feedbackDraft) return;
     const seq=++requestId, user=TableHousehold.user;
     if (!quiet) {busy=true;redraw();}
     try {
@@ -216,8 +224,8 @@ const WeekScreen = (() => {
     } finally {if (seq===requestId && !quiet) {busy=false;redraw();}}
   }
   function open() {
-    wantWake=false;releaseWake();draw();
-    if (!changingLanguage && TableHousehold.enabled && TableHousehold.user) load(!!week);
+    captureSetupLink();wantWake=false;releaseWake();draw();
+    if (!setupToken && !changingLanguage && TableHousehold.enabled && TableHousehold.user) load(!!week);
   }
   async function mutate(name,args) {
     if (busy) return;
@@ -255,17 +263,17 @@ const WeekScreen = (() => {
   function wire() {
     const find=sel=>app.querySelector(sel);
     const on=(sel,type,fn)=>find(sel)?.addEventListener(type,fn);
-    on('#week-login','submit',async e=>{
-      e.preventDefault();if(busy)return;
-      const data=new FormData(e.currentTarget), seq=++requestId;
-      busy=true;e.currentTarget.querySelector('button').disabled=true;
+    on('#week-connect','click',async ()=>{
+      if(busy || !setupToken)return;
+      busy=true;draw();
       try {
-        await TableHousehold.login(data.get('email').trim(),data.get('password'));
-        if(seq!==requestId)return;
-        busy=false;banner='';if(isHere()) await load();
+        await TableHousehold.pair(setupToken);
+        setupToken='';clearPrivate();draw();await load();
       } catch(error) {
-        if(seq!==requestId)return;
-        busy=false;banner=error.status===400?tr('Check your email and password.','Suriin ang email at password.'):status(error);
+        busy=false;
+        banner=[400,401,403,422].includes(error.status)
+          ? tr('This link has expired or was already used. Request a fresh setup link.','Paso na o nagamit na ang link. Humingi ng bagong setup link.')
+          : status(error);
         redraw();
       }
     });
