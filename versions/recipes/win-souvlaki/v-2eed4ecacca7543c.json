@@ -1,0 +1,616 @@
+{
+ "id": "win-souvlaki",
+ "collection": "Recipe collection",
+ "title": "Tender Greek Lamb Souvlaki",
+ "subtitle": "Lamb loin · lemon freekeh · chopped Greek salad · generous tzatziki",
+ "category": "Lamb",
+ "cuisine": "Greek",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Lamb loin · lemon freekeh · chopped Greek salad · generous tzatziki.",
+ "macro": "≈900 kcal | 77g P | 70g C | 34g F | 10g fibre",
+ "ingredients": [
+  {
+   "group": "Tender lamb",
+   "items": [
+    "220 g halal boneless lamb loin, visible fat and silverskin removed; no shoulder/stewing cubes",
+    "30 g plain 2% Greek yogurt for marinade",
+    "5 g olive oil for lamb",
+    "5 g garlic, crushed",
+    "1 g dried oregano (about 1 tsp per serving)",
+    "0.3 g black pepper",
+    "1 g salt TOTAL; divide across lamb, grain, salad and tzatziki"
+   ]
+  },
+  {
+   "group": "Freekeh & crunch",
+   "items": [
+    "50 g cracked freekeh, dry",
+    "150 ml water",
+    "10 g lemon juice for grain and lamb finish",
+    "5 g parsley, chopped",
+    "20 g pita, torn into small triangles"
+   ]
+  },
+  {
+   "group": "Chopped Greek salad",
+   "items": [
+    "150 g tomato, finely diced",
+    "100 g cucumber, finely diced",
+    "25 g red onion, finely diced",
+    "25 g pitted Kalamata olives, halved",
+    "20 g halal or microbial-rennet feta, crumbled",
+    "5 g rice vinegar",
+    "3 g olive oil for salad"
+   ]
+  },
+  {
+   "group": "Tzatziki",
+   "items": [
+    "120 g plain 2% Greek yogurt",
+    "40 g grated cucumber, weighed after squeezing dry",
+    "3 g garlic, crushed",
+    "5 g lemon juice",
+    "3 g dill, finely chopped",
+    "3 g mint, finely chopped",
+    "20 ml cold water to loosen tzatziki"
+   ]
+  }
+ ],
+ "steps": [
+  "Trim lamb well; cut across the grain into even cubes as pictured. Mix lamb with marinade yogurt, olive oil, garlic, oregano, pepper and some salt. Refrigerate for 1–4 hours. Finely dice salad vegetables. Grate and squeeze tzatziki cucumber; chop herbs.",
+  "Rinse freekeh. Simmer in its water with some salt, covered, for 20–25 minutes; follow packet if different. Rest for 5 minutes. Fluff with parsley and half the grain-and-lamb lemon juice. Toast pita in a dry pan for 3–5 minutes, turning until crisp.",
+  "Mix all tzatziki ingredients and a little salt. Add water gradually until spoonable. Toss diced vegetables with olives, feta, salad vinegar and oil. Use a little remaining salt if needed.",
+  "Lift lamb from marinade; wipe off excess yogurt. Discard used marinade. Heat a heavy pan over medium-high. Sear lamb in an uncrowded layer, turning every 1–2 minutes. Start checking at 5 minutes. Remove once the centre reaches 63°C; rest for at least 3 minutes. Finish with the remaining grain-and-lamb lemon juice and any resting juices.",
+  "Plate freekeh, lamb and all its resting juices. Serve the substantial salad and all tzatziki alongside, with crisp pita."
+ ],
+ "tl": {
+  "description": "Lamb loin · lemon freekeh · chopped Greek salad · masaganang tzatziki.",
+  "ingredients": [
+   {
+    "group": "Malambot na lamb",
+    "items": [
+     "220 g halal boneless lamb loin, inalis ang nakikitang taba at silverskin; hindi shoulder o stewing cubes",
+     "30 g plain 2% Greek yogurt para sa marinade",
+     "5 g olive oil para sa lamb",
+     "5 g bawang, dinurog",
+     "1 g dried oregano (mga 1 tsp bawat serving)",
+     "0.3 g black pepper",
+     "1 g asin SA KABUUAN; paghatiin sa lamb, grain, salad at tzatziki"
+    ]
+   },
+   {
+    "group": "Freekeh at crunch",
+    "items": [
+     "50 g cracked freekeh, tuyong timbang",
+     "150 ml tubig",
+     "10 g lemon juice para sa grain at panghuli sa lamb",
+     "5 g parsley, tinadtad",
+     "20 g pita, maliliit na triangle"
+    ]
+   },
+   {
+    "group": "Chopped Greek salad",
+    "items": [
+     "150 g kamatis, pinong diced",
+     "100 g pipino, pinong diced",
+     "25 g pulang sibuyas, pinong diced",
+     "25 g Kalamata olives na walang buto, hinati",
+     "20 g halal o microbial-rennet feta, dinurog",
+     "5 g rice vinegar",
+     "3 g olive oil para sa salad"
+    ]
+   },
+   {
+    "group": "Tzatziki",
+    "items": [
+     "120 g plain 2% Greek yogurt",
+     "40 g gadgad na pipino, tinimbang matapos pigain",
+     "3 g bawang, dinurog",
+     "5 g lemon juice",
+     "3 g dill, pinong tinadtad",
+     "3 g mint, pinong tinadtad",
+     "20 ml malamig na tubig para lumabnaw ang tzatziki"
+    ]
+   }
+  ],
+  "steps": [
+   "Alisin ang litid at sobrang taba ng lamb; hiwain pahalang sa hibla sa magkakapantay na cubes gaya ng larawan. Ihalo ang lamb sa yogurt para sa marinade, olive oil, bawang, oregano, pepper at kaunting asin. Ilagay sa refrigerator nang 1–4 oras. Pinong i-dice ang gulay para sa salad. Gadgarin at pigain ang pipino para sa tzatziki; tadtarin ang herbs.",
+   "Hugasan ang freekeh. Pakuluin nang marahan sa tubig nito at kaunting asin, may takip, nang 20–25 minuto; sundin ang pakete kung iba. Ipahinga nang 5 minuto. Ihalo ang parsley at kalahati ng lemon juice para sa grain at lamb. I-toast ang pita sa tuyong kawali nang 3–5 minuto, binabaligtad hanggang crispy.",
+   "Paghaluin lahat ng sangkap ng tzatziki at kaunting asin. Dahan-dahang idagdag ang tubig hanggang madaling sandukin. Ihalo ang diced na gulay sa olives, feta, suka at mantika para sa salad. Lagyan ng kaunting natitirang asin kung kailangan.",
+   "Iahon ang lamb mula sa marinade; punasan ang sobrang yogurt. Itapon ang nagamit na marinade. Painitin ang makapal na kawali sa katamtaman hanggang malakas na apoy. I-sear ang lamb nang hindi siksikan, baligtarin bawat 1–2 minuto. Simulang sukatin sa 5 minuto. Iahon kapag 63°C na ang gitna; ipahinga nang hindi bababa sa 3 minuto. Tapusin gamit ang natitirang lemon juice para sa grain at lamb at katas mula sa pagpapahinga.",
+   "Ihain ang freekeh, lamb at buong katas nito. Ilagay sa tabi ang masaganang salad, buong tzatziki at crispy pita."
+  ]
+ },
+ "visual": {
+  "subtitle": "Lamb loin · lemon freekeh · chopped Greek salad · generous tzatziki",
+  "number": "12",
+  "time": "40–45",
+  "hero": {
+   "src": "versions/media/9ddb86cc51d163710d3c2466.webp",
+   "alt": "Tender loin, plenty of fresh salad and a full bowl of tzatziki.",
+   "caption": "Tender loin, plenty of fresh salad and a full bowl of tzatziki."
+  },
+  "nutrients": [
+   {
+    "value": "≈900",
+    "label": "kcal"
+   },
+   {
+    "value": "77g",
+    "label": "protein"
+   },
+   {
+    "value": "70g",
+    "label": "carbs"
+   },
+   {
+    "value": "10g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep & marinate",
+    "bullets": [
+     "Trim lamb well; cut across the grain into even cubes as pictured.",
+     "Mix lamb with marinade yogurt, olive oil, garlic, oregano, pepper and some salt. Refrigerate for 1–4 hours.",
+     "Finely dice salad vegetables. Grate and squeeze tzatziki cucumber; chop herbs."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/92004c3470252f989ad9a965.webp",
+     "alt": "Trimmed loin cubes; finely diced salad and grated cucumber.",
+     "caption": "Trimmed loin cubes; finely diced salad and grated cucumber."
+    }
+   },
+   {
+    "title": "Grain & crunch",
+    "bullets": [
+     "Rinse freekeh. Simmer in its water with some salt, covered, for 20–25 minutes; follow packet if different.",
+     "Rest for 5 minutes. Fluff with parsley and half the grain-and-lamb lemon juice.",
+     "Toast pita in a dry pan for 3–5 minutes, turning until crisp."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Tzatziki & salad",
+    "bullets": [
+     "Mix all tzatziki ingredients and a little salt. Add water gradually until spoonable.",
+     "Toss diced vegetables with olives, feta, salad vinegar and oil. Use a little remaining salt if needed."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Sear & rest",
+    "bullets": [
+     "Lift lamb from marinade; wipe off excess yogurt. Discard used marinade.",
+     "Heat a heavy pan over medium-high. Sear lamb in an uncrowded layer, turning every 1–2 minutes.",
+     "Start checking at 5 minutes. Remove once the centre reaches 63°C; rest for at least 3 minutes.",
+     "Finish with the remaining grain-and-lamb lemon juice and any resting juices."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/2d2a3c2d1d9ad8df9b7d9d7f.webp",
+     "alt": "Browned outside, moist inside; use the thermometer for doneness.",
+     "caption": "Browned outside, moist inside; use the thermometer for doneness."
+    }
+   },
+   {
+    "title": "Serve",
+    "bullets": [
+     "Plate freekeh, lamb and all its resting juices. Serve the substantial salad and all tzatziki alongside, with crisp pita."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/9ddb86cc51d163710d3c2466.webp",
+     "alt": "Tender loin, plenty of fresh salad and a full bowl of tzatziki.",
+     "caption": "Tender loin, plenty of fresh salad and a full bowl of tzatziki."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "The whole dinner",
+    "body": "Lamb loin · lemon freekeh · chopped Greek salad · generous tzatziki"
+   }
+  ],
+  "adjustment": "Tenderness starts with trimmed loin. Shoulder and stewing cubes need a different, slow cooking method; do not swap them into this quick-sear recipe.",
+  "basis": "Rounded estimates for the whole dinner: all sauce, oil, sides and toppings included. Raw meat and vegetable weights; grains weighed dry unless stated. Generic USDA food data and labelled estimates for brand-dependent ingredients; actual brands and yields vary. About 34 g fat. Contains milk, wheat. Not yet kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Per 100 g: kcal, protein, carbohydrate, fat, fibre. Liquid estimates use 1 ml ≈ 1 g.",
+   "rows": [
+    [
+     "Lamb loin",
+     220,
+     [
+      146,
+      21,
+      0,
+      6.24,
+      0
+     ]
+    ],
+    [
+     "Plain Greek yogurt 2%",
+     30,
+     [
+      73,
+      9.95,
+      3.94,
+      1.92,
+      0
+     ]
+    ],
+    [
+     "Olive oil",
+     5,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Garlic",
+     5,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Dried herbs estimate",
+     1,
+     [
+      265,
+      9,
+      69,
+      4,
+      40
+     ]
+    ],
+    [
+     "Mixed spices estimate",
+     0.3,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "Salt",
+     1,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Freekeh estimate",
+     50,
+     [
+      350,
+      14,
+      65,
+      3,
+      10
+     ]
+    ],
+    [
+     "Water",
+     150,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Lemon juice",
+     10,
+     [
+      22,
+      0.35,
+      6.9,
+      0.24,
+      0.3
+     ]
+    ],
+    [
+     "Parsley",
+     5,
+     [
+      36,
+      2.97,
+      6.33,
+      0.79,
+      3.3
+     ]
+    ],
+    [
+     "Pita",
+     20,
+     [
+      275,
+      9.1,
+      55.7,
+      1.2,
+      2.2
+     ]
+    ],
+    [
+     "Tomato",
+     150,
+     [
+      18,
+      0.88,
+      3.89,
+      0.2,
+      1.2
+     ]
+    ],
+    [
+     "Cucumber",
+     100,
+     [
+      15,
+      0.65,
+      3.63,
+      0.11,
+      0.5
+     ]
+    ],
+    [
+     "Onion",
+     25,
+     [
+      40,
+      1.1,
+      9.34,
+      0.1,
+      1.7
+     ]
+    ],
+    [
+     "Black olives",
+     25,
+     [
+      116,
+      0.84,
+      6.04,
+      10.9,
+      1.6
+     ]
+    ],
+    [
+     "Feta",
+     20,
+     [
+      265,
+      14.2,
+      3.88,
+      21.5,
+      0
+     ]
+    ],
+    [
+     "Rice vinegar",
+     5,
+     [
+      18,
+      0,
+      0.04,
+      0,
+      0
+     ]
+    ],
+    [
+     "Olive oil",
+     3,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Plain Greek yogurt 2%",
+     120,
+     [
+      73,
+      9.95,
+      3.94,
+      1.92,
+      0
+     ]
+    ],
+    [
+     "Cucumber",
+     40,
+     [
+      15,
+      0.65,
+      3.63,
+      0.11,
+      0.5
+     ]
+    ],
+    [
+     "Garlic",
+     3,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Lemon juice",
+     5,
+     [
+      22,
+      0.35,
+      6.9,
+      0.24,
+      0.3
+     ]
+    ],
+    [
+     "Dill",
+     3,
+     [
+      43,
+      3.46,
+      7.02,
+      1.12,
+      2.1
+     ]
+    ],
+    [
+     "Mint",
+     3,
+     [
+      44,
+      3.29,
+      8.41,
+      0.73,
+      6.8
+     ]
+    ],
+    [
+     "Water",
+     20,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "totals": [
+    895.5,
+    76.5383,
+    70.3892,
+    34.099,
+    9.9
+   ]
+  },
+  "tl": {
+   "subtitle": "Lamb loin · lemon freekeh · chopped Greek salad · masaganang tzatziki",
+   "hero": {
+    "src": "versions/media/9ddb86cc51d163710d3c2466.webp",
+    "alt": "Malambot na loin, maraming sariwang salad at buong mangkok ng tzatziki.",
+    "caption": "Malambot na loin, maraming sariwang salad at buong mangkok ng tzatziki."
+   },
+   "nutrients": [
+    {
+     "value": "≈900",
+     "label": "kcal"
+    },
+    {
+     "value": "77g",
+     "label": "protein"
+    },
+    {
+     "value": "70g",
+     "label": "carbs"
+    },
+    {
+     "value": "10g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda at i-marinate",
+     "bullets": [
+      "Alisin ang litid at sobrang taba ng lamb; hiwain pahalang sa hibla sa magkakapantay na cubes gaya ng larawan.",
+      "Ihalo ang lamb sa yogurt para sa marinade, olive oil, bawang, oregano, pepper at kaunting asin. Ilagay sa refrigerator nang 1–4 oras.",
+      "Pinong i-dice ang gulay para sa salad. Gadgarin at pigain ang pipino para sa tzatziki; tadtarin ang herbs."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/92004c3470252f989ad9a965.webp",
+      "alt": "Trimmed loin cubes; pinong salad at gadgad na pipino.",
+      "caption": "Trimmed loin cubes; pinong salad at gadgad na pipino."
+     }
+    },
+    {
+     "title": "Grain at crunch",
+     "bullets": [
+      "Hugasan ang freekeh. Pakuluin nang marahan sa tubig nito at kaunting asin, may takip, nang 20–25 minuto; sundin ang pakete kung iba.",
+      "Ipahinga nang 5 minuto. Ihalo ang parsley at kalahati ng lemon juice para sa grain at lamb.",
+      "I-toast ang pita sa tuyong kawali nang 3–5 minuto, binabaligtad hanggang crispy."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Tzatziki at salad",
+     "bullets": [
+      "Paghaluin lahat ng sangkap ng tzatziki at kaunting asin. Dahan-dahang idagdag ang tubig hanggang madaling sandukin.",
+      "Ihalo ang diced na gulay sa olives, feta, suka at mantika para sa salad. Lagyan ng kaunting natitirang asin kung kailangan."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-sear at ipahinga",
+     "bullets": [
+      "Iahon ang lamb mula sa marinade; punasan ang sobrang yogurt. Itapon ang nagamit na marinade.",
+      "Painitin ang makapal na kawali sa katamtaman hanggang malakas na apoy. I-sear ang lamb nang hindi siksikan, baligtarin bawat 1–2 minuto.",
+      "Simulang sukatin sa 5 minuto. Iahon kapag 63°C na ang gitna; ipahinga nang hindi bababa sa 3 minuto.",
+      "Tapusin gamit ang natitirang lemon juice para sa grain at lamb at katas mula sa pagpapahinga."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/2d2a3c2d1d9ad8df9b7d9d7f.webp",
+      "alt": "Browned sa labas, juicy sa loob; thermometer ang basehan ng pagkaluto.",
+      "caption": "Browned sa labas, juicy sa loob; thermometer ang basehan ng pagkaluto."
+     }
+    },
+    {
+     "title": "Ihain",
+     "bullets": [
+      "Ihain ang freekeh, lamb at buong katas nito. Ilagay sa tabi ang masaganang salad, buong tzatziki at crispy pita."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/9ddb86cc51d163710d3c2466.webp",
+      "alt": "Malambot na loin, maraming sariwang salad at buong mangkok ng tzatziki.",
+      "caption": "Malambot na loin, maraming sariwang salad at buong mangkok ng tzatziki."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Buong hapunan",
+     "body": "Lamb loin · lemon freekeh · chopped Greek salad · masaganang tzatziki"
+    }
+   ],
+   "adjustment": "Trimmed loin ang susi sa lamb na ito. Ibang mabagal na pagluluto ang kailangan ng shoulder at stewing cubes; huwag ipalit sa mabilis na pag-sear.",
+   "basis": "Tantiyang nutrisyon ng buong hapunan: kasama lahat ng sarsa, mantika, side at toppings. Hilaw ang timbang ng karne at gulay; tuyong timbang ng grains maliban kung may ibang nakasulat. Generic USDA data at tantiya para sa mga sangkap na depende sa brand; nag-iiba ang aktuwal na resulta. Mga 34 g fat. May milk, wheat. Hindi pa nasubukang lutuin at tikman.",
+   "timeNote": "Dagdag na 1–4 hr pag-marinate"
+  },
+  "timeNote": "Plus 1–4 hr marinating"
+ },
+ "revision": "v-2eed4ecacca7543c"
+}

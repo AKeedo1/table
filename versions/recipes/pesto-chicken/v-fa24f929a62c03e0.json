@@ -1,0 +1,467 @@
+{
+ "id": "pesto-chicken",
+ "collection": "Dinner trials",
+ "category": "Chicken",
+ "cuisine": "Italian inspired",
+ "title": "Basil pesto chicken pasta",
+ "subtitle": "Sun-dried tomatoes · basil, garlic & parmesan",
+ "serves": "1 Serving",
+ "macro": "≈700 kcal | 61g P | 64g C | 24g F | 9g fibre",
+ "description": "Glossy basil pesto pasta with golden chicken, seared courgette, spinach and sun-dried tomato strips. Fresh diced tomato finishes the bowl.",
+ "approved": false,
+ "ingredients": [
+  {
+   "group": "Pasta & chicken",
+   "items": [
+    "180 g halal chicken breast, raw, skinless",
+    "55 g regular fusilli pasta, dry weight",
+    "150 g courgette, small half-moons",
+    "80 g spinach",
+    "100 g tomato, finely diced",
+    "3 g olive oil for the pan",
+    "⅛ tsp black pepper",
+    "1 g salt TOTAL, divided across chicken, vegetables and pesto",
+    "25 g sun-dried tomatoes packed in oil, drained, sliced into short strips"
+   ]
+  },
+  {
+   "group": "Pesto — use all of it",
+   "items": [
+    "20 g basil leaves",
+    "10 g unsalted flaked almonds",
+    "10 g parmesan-style hard cheese, halal-certified or microbial/vegetarian rennet",
+    "4 g garlic",
+    "10 g lemon juice",
+    "3 g olive oil for pesto",
+    "90–120 ml reserved pasta water"
+   ]
+  }
+ ],
+ "steps": [
+  "Wash vegetables. Finely dice tomato; cut courgette into small half-moons. Drain the sun-dried tomatoes; slice into short strips. Grate cheese. Peel garlic. Pick basil leaves. Cut chicken into bite-sized chunks on a separate board.",
+  "Toast almonds in a dry pan over medium-low for 3–4 minutes; cool. Finely blend almonds, basil, garlic, half the cheese, lemon, pesto oil and a little salt. Add a splash of water if needed to blend. Set aside.",
+  "Boil pasta in unsalted water until just tender, following packet timing. Reserve the listed pasta water before draining.",
+  "Season chicken with pepper and some salt. Heat pan oil over medium-high. Sear chicken for 2–3 minutes; turn and cook another 5–7 minutes, to 74°C. Lift chicken out. Pat courgette dry; sear in one layer for 4–5 minutes, turning once. Add spinach; wilt for 1 minute.",
+  "Turn heat off. Add pasta, chicken, sun-dried tomatoes and all the pesto. Toss with pasta water a splash at a time until loose and glossy. Keep the sauce loose and glossy; do not boil the pesto. Taste before adding any remaining measured salt.",
+  "Spoon into a warm bowl. Top with all the fresh tomato and remaining cheese. Serve immediately, while the sauce is glossy."
+ ],
+ "tl": {
+  "description": "Glossy basil pesto pasta na may golden na manok, seared courgette, spinach at sun-dried tomato strips. May sariwang diced na kamatis sa ibabaw.",
+  "ingredients": [
+   {
+    "group": "Pasta at manok",
+    "items": [
+     "180 g halal chicken breast, hilaw at walang balat",
+     "55 g regular fusilli pasta, timbang bago lutuin",
+     "150 g courgette, maliliit na half-moon",
+     "80 g spinach",
+     "100 g kamatis, pinong diced",
+     "3 g olive oil para sa kawali",
+     "⅛ tsp black pepper",
+     "1 g asin SA KABUUAN, paghatiin sa manok, gulay at pesto",
+     "25 g sun-dried tomatoes na nasa mantika, pinatulo, hiniwa sa maiikling strips"
+    ]
+   },
+   {
+    "group": "Pesto — gamitin lahat",
+    "items": [
+     "20 g dahon ng basil",
+     "10 g unsalted flaked almonds",
+     "10 g parmesan-style hard cheese, halal-certified o microbial/vegetarian rennet",
+     "4 g bawang",
+     "10 g lemon juice",
+     "3 g olive oil para sa pesto",
+     "90–120 ml itinabing tubig ng pasta"
+    ]
+   }
+  ],
+  "steps": [
+   "Hugasan ang gulay. Pinong i-dice ang kamatis; hiwain ang courgette sa maliliit na half-moon. Patuluin ang sun-dried tomatoes; hiwain sa maiikling strips. Gadgarin ang keso. Balatan ang bawang. Pitasin ang dahon ng basil. Hiwain ang manok sa maliliit na chunks sa hiwalay na sangkalan.",
+   "I-toast ang almonds sa tuyong kawali sa katamtaman hanggang mahinang apoy nang 3–4 minuto; palamigin. Pinong i-blend ang almonds, basil, bawang, kalahati ng keso, lemon, mantika para sa pesto at kaunting asin. Dagdagan ng kaunting tubig kung kailangan sa pag-blend. Itabi.",
+   "Pakuluan ang pasta sa tubig na walang asin hanggang lumambot, ayon sa oras sa pakete. Itabi ang nakalistang dami ng tubig ng pasta bago salain.",
+   "Timplahan ang manok ng pepper at kaunting asin. Painitin ang mantika sa katamtaman hanggang malakas na apoy. I-sear ang manok nang 2–3 minuto; baligtarin at lutuin pa nang 5–7 minuto, hanggang 74°C. Iahon ang manok. Patuyuin ang courgette; i-sear nang hindi nagsasapawan sa loob ng 4–5 minuto, baligtarin nang isang beses. Idagdag ang spinach; palantahin nang 1 minuto.",
+   "Patayin ang apoy. Idagdag ang pasta, manok, sun-dried tomatoes at lahat ng pesto. Dagdagan ng pasta water nang paunti-unti hanggang malabnaw at glossy. Panatilihing malabnaw at glossy ang sarsa; huwag pakuluan ang pesto. Tikman bago idagdag ang natitirang nakasukat na asin.",
+   "Ilagay sa mainit na mangkok. Ilagay sa ibabaw ang lahat ng sariwang kamatis at natitirang keso. Ihain agad habang glossy pa ang sarsa."
+  ]
+ },
+ "visual": {
+  "subtitle": "Sun-dried tomatoes · basil, garlic & parmesan",
+  "time": "30–35",
+  "hero": {
+   "src": "versions/media/fda081bbea171032a3080db7.webp",
+   "alt": "A generous pesto bowl with sun-dried tomato strips and fresh diced tomato.",
+   "caption": "A generous pesto bowl with sun-dried tomato strips and fresh diced tomato."
+  },
+  "nutrients": [
+   {
+    "value": "≈700",
+    "label": "kcal"
+   },
+   {
+    "value": "61g",
+    "label": "protein"
+   },
+   {
+    "value": "64g",
+    "label": "carbs"
+   },
+   {
+    "value": "9g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep",
+    "bullets": [
+     "Wash vegetables. Finely dice tomato; cut courgette into small half-moons.",
+     "Drain the sun-dried tomatoes; slice into short strips.",
+     "Grate cheese. Peel garlic. Pick basil leaves.",
+     "Cut chicken into bite-sized chunks on a separate board."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/8167c6bc30245d56f7c5a721.webp",
+     "alt": "Short sun-dried tomato strips, fresh tomato dice and small courgette half-moons.",
+     "caption": "Short sun-dried tomato strips, fresh tomato dice and small courgette half-moons."
+    }
+   },
+   {
+    "title": "Toast & blend",
+    "bullets": [
+     "Toast almonds in a dry pan over medium-low for 3–4 minutes; cool.",
+     "Finely blend almonds, basil, garlic, half the cheese, lemon, pesto oil and a little salt.",
+     "Add a splash of water if needed to blend. Set aside."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Cook the pasta",
+    "bullets": [
+     "Boil pasta in unsalted water until just tender, following packet timing.",
+     "Reserve the listed pasta water before draining."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Brown the chicken & vegetables",
+    "bullets": [
+     "Season chicken with pepper and some salt. Heat pan oil over medium-high.",
+     "Sear chicken for 2–3 minutes; turn and cook another 5–7 minutes, to 74°C.",
+     "Lift chicken out. Pat courgette dry; sear in one layer for 4–5 minutes, turning once.",
+     "Add spinach; wilt for 1 minute."
+    ],
+    "cue": "Browned courgette edges, with a little bite."
+   },
+   {
+    "title": "Make it glossy",
+    "bullets": [
+     "Turn heat off. Add pasta, chicken, sun-dried tomatoes and all the pesto.",
+     "Toss with pasta water a splash at a time until loose and glossy.",
+     "Keep the sauce loose and glossy; do not boil the pesto.",
+     "Taste before adding any remaining measured salt."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/3e2d8cb90d4ccab0d437c658.webp",
+     "alt": "Sun-dried tomato strips through glossy green pesto, chicken and browned courgette.",
+     "caption": "Sun-dried tomato strips through glossy green pesto, chicken and browned courgette."
+    }
+   },
+   {
+    "title": "Serve",
+    "bullets": [
+     "Spoon into a warm bowl. Top with all the fresh tomato and remaining cheese.",
+     "Serve immediately, while the sauce is glossy."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/fda081bbea171032a3080db7.webp",
+     "alt": "A generous pesto bowl with sun-dried tomato strips and fresh diced tomato.",
+     "caption": "A generous pesto bowl with sun-dried tomato strips and fresh diced tomato."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "Full-flavoured pesto",
+    "body": "Basil, toasted almonds, garlic, lemon and parmesan."
+   },
+   {
+    "title": "One generous bowl",
+    "body": "Chicken, seared courgette, spinach and sun-dried tomato strips; fresh tomato on top."
+   }
+  ],
+  "adjustment": "",
+  "basis": "Rounded estimates for the complete serving, including every sauce, oil and side. Raw weights unless stated; rice and pasta weighed dry. Generic USDA food data, with estimated spice blends; brands and cooking yields vary. About 24 g fat. Photos guide cuts and plating; weigh ingredients for portions. Not yet kitchen-tested. Contains wheat, milk and almonds. Includes drained oil-packed sun-dried tomatoes; retained oil is included. Salt content varies by brand.",
+  "nutritionCalculation": {
+   "units": "Generic estimates per 100 g; kcal, protein, carbohydrate, fat, fibre",
+   "rows": [
+    [
+     "Chicken breast raw",
+     180,
+     [
+      120,
+      22.5,
+      0,
+      2.62,
+      0
+     ]
+    ],
+    [
+     "Dry regular pasta",
+     55,
+     [
+      371,
+      13.04,
+      74.67,
+      1.51,
+      3.2
+     ]
+    ],
+    [
+     "Courgette",
+     150,
+     [
+      17,
+      1.21,
+      3.11,
+      0.32,
+      1
+     ]
+    ],
+    [
+     "Spinach",
+     80,
+     [
+      23,
+      2.86,
+      3.63,
+      0.39,
+      2.2
+     ]
+    ],
+    [
+     "Tomato",
+     100,
+     [
+      18,
+      0.88,
+      3.89,
+      0.2,
+      1.2
+     ]
+    ],
+    [
+     "Olive oil",
+     6,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Basil",
+     20,
+     [
+      23,
+      3.15,
+      2.65,
+      0.64,
+      1.6
+     ]
+    ],
+    [
+     "Almonds",
+     10,
+     [
+      579,
+      21.15,
+      21.55,
+      49.93,
+      12.5
+     ]
+    ],
+    [
+     "Parmesan",
+     10,
+     [
+      392,
+      35.8,
+      3.22,
+      25,
+      0
+     ]
+    ],
+    [
+     "Garlic",
+     4,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Lemon juice",
+     10,
+     [
+      22,
+      0.35,
+      6.9,
+      0.24,
+      0.3
+     ]
+    ],
+    [
+     "Mixed spices estimate",
+     0.3,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "Sun-dried tomatoes oil-packed drained",
+     25,
+     [
+      213,
+      5.06,
+      23.3,
+      14.1,
+      5.8
+     ]
+    ]
+   ],
+   "totals": [
+    699,
+    60.5704,
+    63.5219,
+    23.7645,
+    9.443999999999999
+   ]
+  },
+  "tl": {
+   "subtitle": "Sun-dried tomatoes · basil, bawang at parmesan",
+   "hero": {
+    "src": "versions/media/fda081bbea171032a3080db7.webp",
+    "alt": "Saganang pesto bowl na may sun-dried tomato strips at sariwang diced na kamatis.",
+    "caption": "Saganang pesto bowl na may sun-dried tomato strips at sariwang diced na kamatis."
+   },
+   "nutrients": [
+    {
+     "value": "≈700",
+     "label": "kcal"
+    },
+    {
+     "value": "61g",
+     "label": "protein"
+    },
+    {
+     "value": "64g",
+     "label": "carbs"
+    },
+    {
+     "value": "9g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda",
+     "bullets": [
+      "Hugasan ang gulay. Pinong i-dice ang kamatis; hiwain ang courgette sa maliliit na half-moon.",
+      "Patuluin ang sun-dried tomatoes; hiwain sa maiikling strips.",
+      "Gadgarin ang keso. Balatan ang bawang. Pitasin ang dahon ng basil.",
+      "Hiwain ang manok sa maliliit na chunks sa hiwalay na sangkalan."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/8167c6bc30245d56f7c5a721.webp",
+      "alt": "Maiikling sun-dried tomato strips, diced na sariwang kamatis at maliliit na courgette half-moons.",
+      "caption": "Maiikling sun-dried tomato strips, diced na sariwang kamatis at maliliit na courgette half-moons."
+     }
+    },
+    {
+     "title": "I-toast at i-blend",
+     "bullets": [
+      "I-toast ang almonds sa tuyong kawali sa katamtaman hanggang mahinang apoy nang 3–4 minuto; palamigin.",
+      "Pinong i-blend ang almonds, basil, bawang, kalahati ng keso, lemon, mantika para sa pesto at kaunting asin.",
+      "Dagdagan ng kaunting tubig kung kailangan sa pag-blend. Itabi."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Lutuin ang pasta",
+     "bullets": [
+      "Pakuluan ang pasta sa tubig na walang asin hanggang lumambot, ayon sa oras sa pakete.",
+      "Itabi ang nakalistang dami ng tubig ng pasta bago salain."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-brown ang manok at gulay",
+     "bullets": [
+      "Timplahan ang manok ng pepper at kaunting asin. Painitin ang mantika sa katamtaman hanggang malakas na apoy.",
+      "I-sear ang manok nang 2–3 minuto; baligtarin at lutuin pa nang 5–7 minuto, hanggang 74°C.",
+      "Iahon ang manok. Patuyuin ang courgette; i-sear nang hindi nagsasapawan sa loob ng 4–5 minuto, baligtarin nang isang beses.",
+      "Idagdag ang spinach; palantahin nang 1 minuto."
+     ],
+     "cue": "Browned na gilid ng courgette, may kaunting bite."
+    },
+    {
+     "title": "Gawing glossy",
+     "bullets": [
+      "Patayin ang apoy. Idagdag ang pasta, manok, sun-dried tomatoes at lahat ng pesto.",
+      "Dagdagan ng pasta water nang paunti-unti hanggang malabnaw at glossy.",
+      "Panatilihing malabnaw at glossy ang sarsa; huwag pakuluan ang pesto.",
+      "Tikman bago idagdag ang natitirang nakasukat na asin."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/3e2d8cb90d4ccab0d437c658.webp",
+      "alt": "Sun-dried tomato strips sa glossy green pesto, manok at browned courgette.",
+      "caption": "Sun-dried tomato strips sa glossy green pesto, manok at browned courgette."
+     }
+    },
+    {
+     "title": "Ihain",
+     "bullets": [
+      "Ilagay sa mainit na mangkok. Ilagay sa ibabaw ang lahat ng sariwang kamatis at natitirang keso.",
+      "Ihain agad habang glossy pa ang sarsa."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/fda081bbea171032a3080db7.webp",
+      "alt": "Saganang pesto bowl na may sun-dried tomato strips at sariwang diced na kamatis.",
+      "caption": "Saganang pesto bowl na may sun-dried tomato strips at sariwang diced na kamatis."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Malasang pesto",
+     "body": "Basil, toasted almonds, bawang, lemon at parmesan."
+    },
+    {
+     "title": "Isang saganang mangkok",
+     "body": "Manok, seared courgette, spinach at sun-dried tomato strips; sariwang kamatis sa ibabaw."
+    }
+   ],
+   "adjustment": "",
+   "basis": "Tantiyang nutrisyon sa buong serving, kasama lahat ng sarsa, mantika at side. Hilaw ang timbang maliban kung may ibang nakasulat; tuyo ang bigas at pasta. Generic USDA data at tantiyang spice mix; nag-iiba ayon sa brand at pagluluto. Mga 24 g fat. Gabay ang larawan; timbangin ang sangkap para sa tamang dami. Hindi pa nasubukang lutuin at tikman. May wheat, gatas at almonds. Kasama ang pinatulong sun-dried tomatoes na nasa mantika; kasama ang natirang mantika sa tantiya. Nag-iiba ang asin ayon sa brand."
+  },
+  "number": "04"
+ },
+ "pestoRevision": "sundried-1",
+ "portionRevision": "main-meal-portions-1",
+ "revision": "v-fa24f929a62c03e0"
+}

@@ -1,0 +1,562 @@
+{
+ "id": "week9-thu",
+ "collection": "Recipe collection",
+ "title": "Black Pepper Chicken & Greens",
+ "subtitle": "Glossy pepper sauce · seared broccoli & beans · smashed cucumber",
+ "category": "Chicken",
+ "cuisine": "Chinese",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Glossy pepper sauce · seared broccoli & beans · smashed cucumber.",
+ "macro": "≈710 kcal | 58g P | 82g C | 17g F | 8g fibre",
+ "ingredients": [
+  {
+   "group": "Chicken & wok",
+   "items": [
+    "200 g halal chicken breast, bite-sized cubes",
+    "4 g cornflour",
+    "5 g low-sodium soy sauce for chicken",
+    "8 g neutral oil, divided",
+    "100 g broccoli, small florets",
+    "80 g green beans, cut short",
+    "10 g garlic, thinly sliced",
+    "10 g ginger, fine matchsticks",
+    "15 g spring onion, sliced"
+   ]
+  },
+  {
+   "group": "Pepper sauce",
+   "items": [
+    "15 g low-sodium soy sauce",
+    "6 g halal oyster sauce",
+    "5 g rice vinegar",
+    "2 g sugar",
+    "3 g coarsely cracked black pepper",
+    "60 ml water"
+   ]
+  },
+  {
+   "group": "Rice",
+   "items": [
+    "60 g jasmine rice, dry",
+    "108 ml water for rice; use packet ratio if different"
+   ]
+  },
+  {
+   "group": "Smashed cucumber",
+   "items": [
+    "150 g cucumber, smashed into small chunks",
+    "2 g toasted sesame oil",
+    "5 g rice vinegar",
+    "3 g garlic, crushed",
+    "0.5 g salt TOTAL; for cucumber"
+   ]
+  }
+ ],
+ "steps": [
+  "Wash and dry vegetables. Cut broccoli small; shorten beans. Slice garlic and scallion; shred ginger. Cube chicken on a separate board. Toss with its soy and cornflour; chill for 15 minutes.",
+  "Rinse rice. Add its water; bring to a boil. Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes. Use the packet water ratio and time if different.",
+  "Mix all pepper-sauce ingredients and water. Toss smashed cucumber with its salt; leave 10 minutes and drain. Dress cucumber with its vinegar, sesame oil and crushed garlic.",
+  "Heat half the wok oil over medium-high. Sear chicken for 3–4 minutes; lift out. Add remaining oil. Sear broccoli and beans for 6–8 minutes until browned and tender with bite. Add sliced garlic and ginger for 30 seconds. Return chicken; add sauce. Toss for 2–3 minutes; check chicken reaches 74°C. Add scallion; loosen with water if needed.",
+  "Serve all chicken, vegetables and sauce beside the rice. Cucumber goes in a separate bowl."
+ ],
+ "tl": {
+  "description": "Makintab na pepper sauce · seared broccoli at beans · smashed cucumber.",
+  "ingredients": [
+   {
+    "group": "Manok at wok",
+    "items": [
+     "200 g halal chicken breast, maliliit na cubes",
+     "4 g cornflour",
+     "5 g low-sodium soy sauce para sa manok",
+     "8 g neutral oil, paghatiin",
+     "100 g broccoli, maliliit na florets",
+     "80 g green beans, maiikling hiwa",
+     "10 g bawang, maninipis na hiwa",
+     "10 g luya, pinong matchsticks",
+     "15 g spring onion, hiniwa"
+    ]
+   },
+   {
+    "group": "Pepper sauce",
+    "items": [
+     "15 g low-sodium soy sauce",
+     "6 g halal oyster sauce",
+     "5 g rice vinegar",
+     "2 g asukal",
+     "3 g magaspang na dinurog na black pepper",
+     "60 ml tubig"
+    ]
+   },
+   {
+    "group": "Kanin",
+    "items": [
+     "60 g jasmine rice, timbang bago lutuin",
+     "108 ml tubig para sa kanin; sundin ang ratio sa pakete kung iba"
+    ]
+   },
+   {
+    "group": "Smashed cucumber",
+    "items": [
+     "150 g pipino, dinurog sa maliliit na chunks",
+     "2 g toasted sesame oil",
+     "5 g rice vinegar",
+     "3 g bawang, dinurog",
+     "0.5 g asin SA KABUUAN; para sa pipino"
+    ]
+   }
+  ],
+  "steps": [
+   "Hugasan at patuyuin ang gulay. Hiwain nang maliit ang broccoli; paikliin ang beans. Hiwain ang bawang at scallion; i-shred ang luya. I-cube ang manok sa hiwalay na sangkalan. Ihalo sa soy nito at cornflour; palamigin nang 15 minuto.",
+   "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan. Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto. Sundin ang ratio ng tubig at oras sa pakete kung iba.",
+   "Paghaluin ang lahat ng sangkap ng pepper sauce at tubig. Ihalo ang pipino sa asin nito; ibabad nang 10 minuto at patuluin. Ihalo sa pipino ang suka, sesame oil at dinurog na bawang nito.",
+   "Painitin ang kalahati ng mantika sa katamtaman hanggang malakas na apoy. I-sear ang manok nang 3–4 minuto; iahon. Idagdag ang natitirang mantika. I-sear ang broccoli at beans nang 6–8 minuto hanggang browned at malambot na may konting lutong. Idagdag ang hiniwang bawang at luya nang 30 segundo. Ibalik ang manok; idagdag ang sarsa. Haluin nang 2–3 minuto; tiyaking 74°C ang manok. Idagdag ang scallion; dagdagan ng tubig kung kailangan.",
+   "Ihain ang buong manok, gulay at sarsa sa tabi ng kanin. Ihiwalay ang pipino sa mangkok."
+  ]
+ },
+ "visual": {
+  "subtitle": "Glossy pepper sauce · seared broccoli & beans · smashed cucumber",
+  "number": "06",
+  "time": "35–40",
+  "hero": {
+   "src": "versions/media/82217af03a8ac12e85d51f3f.webp",
+   "alt": "Rice, saucy chicken and a fresh cucumber side.",
+   "caption": "Rice, saucy chicken and a fresh cucumber side."
+  },
+  "nutrients": [
+   {
+    "value": "≈710",
+    "label": "kcal"
+   },
+   {
+    "value": "58g",
+    "label": "protein"
+   },
+   {
+    "value": "82g",
+    "label": "carbs"
+   },
+   {
+    "value": "8g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep",
+    "bullets": [
+     "Wash and dry vegetables. Cut broccoli small; shorten beans. Slice garlic and scallion; shred ginger.",
+     "Cube chicken on a separate board. Toss with its soy and cornflour; chill for 15 minutes."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/afa08e9613a50a817b5b17aa.webp",
+     "alt": "Small florets, short beans; chicken on a separate board.",
+     "caption": "Small florets, short beans; chicken on a separate board."
+    }
+   },
+   {
+    "title": "Cook the rice",
+    "bullets": [
+     "Rinse rice. Add its water; bring to a boil.",
+     "Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes.",
+     "Use the packet water ratio and time if different."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Mix sauce & cucumber",
+    "bullets": [
+     "Mix all pepper-sauce ingredients and water.",
+     "Toss smashed cucumber with its salt; leave 10 minutes and drain.",
+     "Dress cucumber with its vinegar, sesame oil and crushed garlic."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Sear & sauce",
+    "bullets": [
+     "Heat half the wok oil over medium-high. Sear chicken for 3–4 minutes; lift out.",
+     "Add remaining oil. Sear broccoli and beans for 6–8 minutes until browned and tender with bite.",
+     "Add sliced garlic and ginger for 30 seconds. Return chicken; add sauce.",
+     "Toss for 2–3 minutes; check chicken reaches 74°C. Add scallion; loosen with water if needed."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/9cb5e2cb047666880b3e2e6f.webp",
+     "alt": "Browned vegetables, glossy sauce—not a dry stir-fry.",
+     "caption": "Browned vegetables, glossy sauce—not a dry stir-fry."
+    }
+   },
+   {
+    "title": "Serve",
+    "bullets": [
+     "Serve all chicken, vegetables and sauce beside the rice. Cucumber goes in a separate bowl."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/82217af03a8ac12e85d51f3f.webp",
+     "alt": "Rice, saucy chicken and a fresh cucumber side.",
+     "caption": "Rice, saucy chicken and a fresh cucumber side."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "The whole dinner",
+    "body": "Glossy pepper sauce · seared broccoli & beans · smashed cucumber"
+   }
+  ],
+  "adjustment": "",
+  "basis": "Rounded estimates for the whole dinner: all sauce, oil, sides and toppings included. Raw meat and vegetable weights; grains weighed dry unless stated. Generic USDA food data and labelled estimates for brand-dependent ingredients; actual brands and yields vary. About 17 g fat. Contains soy, wheat, molluscs, sesame. Not yet kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Per 100 g: kcal, protein, carbohydrate, fat, fibre. Liquid estimates use 1 ml ≈ 1 g.",
+   "rows": [
+    [
+     "Chicken breast raw",
+     200,
+     [
+      120,
+      22.5,
+      0,
+      2.62,
+      0
+     ]
+    ],
+    [
+     "Cornflour",
+     4,
+     [
+      381,
+      0.26,
+      91.3,
+      0.05,
+      0.9
+     ]
+    ],
+    [
+     "Soy sauce",
+     5,
+     [
+      57,
+      9.05,
+      5.59,
+      0.3,
+      0.7
+     ]
+    ],
+    [
+     "Neutral oil",
+     8,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Broccoli",
+     100,
+     [
+      34,
+      2.82,
+      6.64,
+      0.37,
+      2.6
+     ]
+    ],
+    [
+     "Green beans",
+     80,
+     [
+      31,
+      1.83,
+      6.97,
+      0.22,
+      2.7
+     ]
+    ],
+    [
+     "Garlic",
+     10,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Ginger",
+     10,
+     [
+      80,
+      1.82,
+      17.77,
+      0.75,
+      2
+     ]
+    ],
+    [
+     "Scallion",
+     15,
+     [
+      32,
+      1.83,
+      7.34,
+      0.19,
+      2.6
+     ]
+    ],
+    [
+     "Soy sauce",
+     15,
+     [
+      57,
+      9.05,
+      5.59,
+      0.3,
+      0.7
+     ]
+    ],
+    [
+     "Oyster sauce",
+     6,
+     [
+      51,
+      1.35,
+      10.9,
+      0.25,
+      0.3
+     ]
+    ],
+    [
+     "Rice vinegar",
+     5,
+     [
+      18,
+      0,
+      0.04,
+      0,
+      0
+     ]
+    ],
+    [
+     "Sugar",
+     2,
+     [
+      387,
+      0,
+      100,
+      0,
+      0
+     ]
+    ],
+    [
+     "Mixed spices estimate",
+     3,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "Water",
+     60,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Dry white rice",
+     60,
+     [
+      365,
+      7.13,
+      80,
+      0.66,
+      1.3
+     ]
+    ],
+    [
+     "Water",
+     108,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Cucumber",
+     150,
+     [
+      15,
+      0.65,
+      3.63,
+      0.11,
+      0.5
+     ]
+    ],
+    [
+     "Sesame oil",
+     2,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Rice vinegar",
+     5,
+     [
+      18,
+      0,
+      0.04,
+      0,
+      0
+     ]
+    ],
+    [
+     "Garlic",
+     3,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Salt",
+     0.5,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "totals": [
+    709.11,
+    58.0817,
+    81.7648,
+    16.9525,
+    8.247
+   ]
+  },
+  "tl": {
+   "subtitle": "Makintab na pepper sauce · seared broccoli at beans · smashed cucumber",
+   "hero": {
+    "src": "versions/media/82217af03a8ac12e85d51f3f.webp",
+    "alt": "Kanin, masarsang manok at sariwang pipino.",
+    "caption": "Kanin, masarsang manok at sariwang pipino."
+   },
+   "nutrients": [
+    {
+     "value": "≈710",
+     "label": "kcal"
+    },
+    {
+     "value": "58g",
+     "label": "protein"
+    },
+    {
+     "value": "82g",
+     "label": "carbs"
+    },
+    {
+     "value": "8g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda",
+     "bullets": [
+      "Hugasan at patuyuin ang gulay. Hiwain nang maliit ang broccoli; paikliin ang beans. Hiwain ang bawang at scallion; i-shred ang luya.",
+      "I-cube ang manok sa hiwalay na sangkalan. Ihalo sa soy nito at cornflour; palamigin nang 15 minuto."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/afa08e9613a50a817b5b17aa.webp",
+      "alt": "Maliliit na florets at maiikling beans; hiwalay ang manok.",
+      "caption": "Maliliit na florets at maiikling beans; hiwalay ang manok."
+     }
+    },
+    {
+     "title": "Lutuin ang kanin",
+     "bullets": [
+      "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan.",
+      "Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto.",
+      "Sundin ang ratio ng tubig at oras sa pakete kung iba."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Gawin ang sarsa at pipino",
+     "bullets": [
+      "Paghaluin ang lahat ng sangkap ng pepper sauce at tubig.",
+      "Ihalo ang pipino sa asin nito; ibabad nang 10 minuto at patuluin.",
+      "Ihalo sa pipino ang suka, sesame oil at dinurog na bawang nito."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-sear at lagyan ng sarsa",
+     "bullets": [
+      "Painitin ang kalahati ng mantika sa katamtaman hanggang malakas na apoy. I-sear ang manok nang 3–4 minuto; iahon.",
+      "Idagdag ang natitirang mantika. I-sear ang broccoli at beans nang 6–8 minuto hanggang browned at malambot na may konting lutong.",
+      "Idagdag ang hiniwang bawang at luya nang 30 segundo. Ibalik ang manok; idagdag ang sarsa.",
+      "Haluin nang 2–3 minuto; tiyaking 74°C ang manok. Idagdag ang scallion; dagdagan ng tubig kung kailangan."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/9cb5e2cb047666880b3e2e6f.webp",
+      "alt": "Browned na gulay at makintab na sarsa; hindi tuyong stir-fry.",
+      "caption": "Browned na gulay at makintab na sarsa; hindi tuyong stir-fry."
+     }
+    },
+    {
+     "title": "Ihain",
+     "bullets": [
+      "Ihain ang buong manok, gulay at sarsa sa tabi ng kanin. Ihiwalay ang pipino sa mangkok."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/82217af03a8ac12e85d51f3f.webp",
+      "alt": "Kanin, masarsang manok at sariwang pipino.",
+      "caption": "Kanin, masarsang manok at sariwang pipino."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Buong hapunan",
+     "body": "Makintab na pepper sauce · seared broccoli at beans · smashed cucumber"
+    }
+   ],
+   "adjustment": "",
+   "basis": "Tantiyang nutrisyon ng buong hapunan: kasama lahat ng sarsa, mantika, side at toppings. Hilaw ang timbang ng karne at gulay; tuyong timbang ng grains maliban kung may ibang nakasulat. Generic USDA data at tantiya para sa mga sangkap na depende sa brand; nag-iiba ang aktuwal na resulta. Mga 17 g fat. May soy, wheat, molluscs, sesame. Hindi pa nasubukang lutuin at tikman."
+  }
+ },
+ "revision": "v-a332d3d34e32bad7"
+}

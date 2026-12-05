@@ -1,0 +1,489 @@
+{
+ "id": "chicken-tortilla-soup",
+ "collection": "Recipe collection",
+ "title": "Chicken tortilla soup",
+ "subtitle": "Tomato-chilli broth · black beans · avocado · crisp corn tortilla",
+ "category": "Chicken",
+ "cuisine": "Mexican-inspired",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Tomato-chilli broth · black beans · avocado · crisp corn tortilla.",
+ "macro": "≈600 kcal | 52g P | 55g C | 20g F | 15g fibre",
+ "ingredients": [
+  {
+   "group": "Soup",
+   "items": [
+    "170 g halal chicken breast, raw, whole piece",
+    "150 g ripe tomatoes, finely chopped",
+    "40 g onion, finely diced",
+    "5 g garlic, minced",
+    "70 g cooked black beans, drained and rinsed",
+    "50 g sweetcorn kernels",
+    "300 ml low-sodium halal chicken stock",
+    "5 g olive oil for soup",
+    "2 g olive oil for tortilla",
+    "1 g ground cumin",
+    "1 g smoked paprika",
+    "0.3 g mild chilli powder",
+    "0.3 g dried oregano",
+    "0.7 g salt for soup",
+    "0.1 g salt for tortilla"
+   ]
+  },
+  {
+   "group": "Toppings",
+   "items": [
+    "25 g corn tortilla, cut into small triangles",
+    "40 g avocado flesh, diced",
+    "15 g lime juice",
+    "5 g coriander leaves, chopped"
+   ]
+  }
+ ],
+ "steps": [
+  "Heat oven to 200°C conventional / 180°C fan. Wash vegetables and herbs. Dice onion and tomato; mince garlic. Cut tortilla into small triangles. Keep raw chicken separate.",
+  "Toss tortilla pieces with tortilla oil and tortilla salt; spread on a tray. Bake 7–10 minutes, turning once, until crisp and golden. Watch closely near the end.",
+  "Heat soup oil in a saucepan. Soften onion 5 minutes. Add garlic, cumin, paprika, chilli and oregano; stir 30 seconds. Add tomato and soup salt; cook 5 minutes until jammy. Pour in stock.",
+  "Add chicken; keep at a gentle simmer, partly covered, 12–18 minutes until the centre reaches 74°C. Lift chicken onto a clean board; shred with two forks. Return with beans and corn; simmer 3 minutes. Add a splash of water if needed to keep the soup brothy.",
+  "Turn off heat; stir in lime juice and coriander. Ladle into a bowl. Add diced avocado; serve crisp tortilla pieces alongside to add as you eat."
+ ],
+ "tl": {
+  "description": "Tomato-chilli broth · black beans · avocado · malutong na corn tortilla.",
+  "ingredients": [
+   {
+    "group": "Sopas",
+    "items": [
+     "170 g halal chicken breast, hilaw, buong piraso",
+     "150 g hinog na kamatis, pinong tinadtad",
+     "40 g sibuyas, pinong diced",
+     "5 g bawang, tinadtad",
+     "70 g lutong black beans, pinatulo at binanlawan",
+     "50 g butil ng mais",
+     "300 ml low-sodium halal chicken stock",
+     "5 g olive oil para sa sopas",
+     "2 g olive oil para sa tortilla",
+     "1 g ground cumin",
+     "1 g smoked paprika",
+     "0.3 g mild chilli powder",
+     "0.3 g dried oregano",
+     "0.7 g asin para sa sopas",
+     "0.1 g asin para sa tortilla"
+    ]
+   },
+   {
+    "group": "Pang-ibabaw",
+    "items": [
+     "25 g corn tortilla, hiniwa sa maliliit na tatsulok",
+     "40 g laman ng avocado, diced",
+     "15 g katas ng dayap",
+     "5 g dahon ng coriander, tinadtad"
+    ]
+   }
+  ],
+  "steps": [
+   "Painitin ang oven sa 200°C conventional / 180°C fan. Hugasan ang gulay at herbs. I-dice ang sibuyas at kamatis; tadtarin ang bawang. Hiwain ang tortilla sa maliliit na tatsulok. Ihiwalay ang hilaw na manok.",
+   "Ihalo ang mga piraso ng tortilla sa mantika para sa tortilla at asin nito; ikalat sa tray. I-bake nang 7–10 minuto, baligtarin minsan, hanggang malutong at golden. Bantayan sa huling minuto.",
+   "Painitin ang mantika para sa sopas sa kaserola. Palambutin ang sibuyas nang 5 minuto. Idagdag ang bawang, cumin, paprika, chilli at oregano; haluin nang 30 segundo. Idagdag ang kamatis at asin para sa sopas; lutuin nang 5 minuto hanggang lumapot. Ibuhos ang stock.",
+   "Idagdag ang manok; pakuluin nang marahan, bahagyang may takip, nang 12–18 minuto hanggang 74°C ang gitna. Ilipat ang manok sa malinis na sangkalan; himayin gamit ang dalawang tinidor. Ibalik kasama ang beans at mais; pakuluin nang marahan nang 3 minuto. Dagdagan ng kaunting tubig kung kailangan upang manatiling masabaw.",
+   "Patayin ang apoy; ihalo ang katas ng dayap at coriander. Isalin sa mangkok. Lagyan ng diced na avocado; ihain sa tabi ang malutong na tortilla para idagdag habang kumakain."
+  ]
+ },
+ "visual": {
+  "number": "18",
+  "time": "35–40",
+  "subtitle": "Tomato-chilli broth · black beans · avocado · crisp corn tortilla",
+  "hero": {
+   "src": "versions/media/986ad20d9fa993b656116b35.webp",
+   "alt": "Tomato broth with chicken, beans and avocado; crisp tortilla pieces on the side.",
+   "caption": "Tomato broth with chicken, beans and avocado; crisp tortilla pieces on the side."
+  },
+  "nutrients": [
+   {
+    "value": "≈600",
+    "label": "kcal"
+   },
+   {
+    "value": "52g",
+    "label": "protein"
+   },
+   {
+    "value": "55g",
+    "label": "carbs"
+   },
+   {
+    "value": "15g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep & heat oven",
+    "bullets": [
+     "Heat oven to 200°C conventional / 180°C fan. Wash vegetables and herbs.",
+     "Dice onion and tomato; mince garlic. Cut tortilla into small triangles. Keep raw chicken separate."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/63d238f36a60616670aeac5b.webp",
+     "alt": "Fine tomato and onion, rinsed beans and small corn-tortilla triangles.",
+     "caption": "Fine tomato and onion, rinsed beans and small corn-tortilla triangles."
+    }
+   },
+   {
+    "title": "Crisp the tortilla",
+    "bullets": [
+     "Toss tortilla pieces with tortilla oil and tortilla salt; spread on a tray.",
+     "Bake 7–10 minutes, turning once, until crisp and golden. Watch closely near the end."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Build the broth",
+    "bullets": [
+     "Heat soup oil in a saucepan. Soften onion 5 minutes. Add garlic, cumin, paprika, chilli and oregano; stir 30 seconds.",
+     "Add tomato and soup salt; cook 5 minutes until jammy. Pour in stock."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Poach & shred chicken",
+    "bullets": [
+     "Add chicken; keep at a gentle simmer, partly covered, 12–18 minutes until the centre reaches 74°C.",
+     "Lift chicken onto a clean board; shred with two forks. Return with beans and corn; simmer 3 minutes.",
+     "Add a splash of water if needed to keep the soup brothy."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/dae996b31b435f43fe53b22e.webp",
+     "alt": "Shredded chicken, black beans and corn in a loose red tomato broth.",
+     "caption": "Shredded chicken, black beans and corn in a loose red tomato broth."
+    }
+   },
+   {
+    "title": "Finish & serve",
+    "bullets": [
+     "Turn off heat; stir in lime juice and coriander.",
+     "Ladle into a bowl. Add diced avocado; serve crisp tortilla pieces alongside to add as you eat."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/986ad20d9fa993b656116b35.webp",
+     "alt": "Tomato broth with chicken, beans and avocado; crisp tortilla pieces on the side.",
+     "caption": "Tomato broth with chicken, beans and avocado; crisp tortilla pieces on the side."
+    }
+   }
+  ],
+  "components": [],
+  "adjustment": "",
+  "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 20 g. Contains check stock and tortilla labels for allergens. Brands and cooking yields vary. Not kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Generic estimates per100g: kcal, protein, carbohydrate, fat, fibre. All listed ingredients included; salt/water zero for these five metrics.",
+   "rows": [
+    [
+     "170 g halal chicken breast, raw, whole piece",
+     170,
+     [
+      120,
+      22.5,
+      0,
+      2.62,
+      0
+     ]
+    ],
+    [
+     "150 g ripe tomatoes, finely chopped",
+     150,
+     [
+      18,
+      0.88,
+      3.89,
+      0.2,
+      1.2
+     ]
+    ],
+    [
+     "40 g onion, finely diced",
+     40,
+     [
+      40,
+      1.1,
+      9.34,
+      0.1,
+      1.7
+     ]
+    ],
+    [
+     "5 g garlic, minced",
+     5,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "70 g cooked black beans, drained and rinsed",
+     70,
+     [
+      132,
+      8.86,
+      23.71,
+      0.54,
+      8.7
+     ]
+    ],
+    [
+     "50 g sweetcorn kernels",
+     50,
+     [
+      86,
+      3.27,
+      18.7,
+      1.35,
+      2
+     ]
+    ],
+    [
+     "300 ml low-sodium halal chicken stock",
+     300,
+     [
+      5,
+      0.5,
+      0.3,
+      0.2,
+      0
+     ]
+    ],
+    [
+     "5 g olive oil for soup",
+     5,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "2 g olive oil for tortilla",
+     2,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "1 g ground cumin",
+     1,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "1 g smoked paprika",
+     1,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "0.3 g mild chilli powder",
+     0.3,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "0.3 g dried oregano",
+     0.3,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "0.7 g salt for soup",
+     0.7,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "0.1 g salt for tortilla",
+     0.1,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "25 g corn tortilla, cut into small triangles",
+     25,
+     [
+      218,
+      5.7,
+      44.6,
+      2.85,
+      6.3
+     ]
+    ],
+    [
+     "40 g avocado flesh, diced",
+     40,
+     [
+      160,
+      2,
+      8.53,
+      14.66,
+      6.7
+     ]
+    ],
+    [
+     "15 g lime juice",
+     15,
+     [
+      25,
+      0.42,
+      8.42,
+      0.07,
+      0.4
+     ]
+    ],
+    [
+     "5 g coriander leaves, chopped",
+     5,
+     [
+      23,
+      2.13,
+      3.67,
+      0.52,
+      2.8
+     ]
+    ]
+   ],
+   "totals": [
+    597.9300000000001,
+    52.3715,
+    55.3795,
+    20.397000000000002,
+    14.91
+   ]
+  },
+  "tl": {
+   "subtitle": "Tomato-chilli broth · black beans · avocado · malutong na corn tortilla",
+   "hero": {
+    "src": "versions/media/986ad20d9fa993b656116b35.webp",
+    "alt": "Sabaw ng kamatis na may manok, beans at avocado; malutong na tortilla sa tabi.",
+    "caption": "Sabaw ng kamatis na may manok, beans at avocado; malutong na tortilla sa tabi."
+   },
+   "nutrients": [
+    {
+     "value": "≈600",
+     "label": "kcal"
+    },
+    {
+     "value": "52g",
+     "label": "protein"
+    },
+    {
+     "value": "55g",
+     "label": "carbs"
+    },
+    {
+     "value": "15g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda at painitin ang oven",
+     "bullets": [
+      "Painitin ang oven sa 200°C conventional / 180°C fan. Hugasan ang gulay at herbs.",
+      "I-dice ang sibuyas at kamatis; tadtarin ang bawang. Hiwain ang tortilla sa maliliit na tatsulok. Ihiwalay ang hilaw na manok."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/63d238f36a60616670aeac5b.webp",
+      "alt": "Pinong kamatis at sibuyas, binanlawang beans at maliliit na tatsulok ng corn tortilla.",
+      "caption": "Pinong kamatis at sibuyas, binanlawang beans at maliliit na tatsulok ng corn tortilla."
+     }
+    },
+    {
+     "title": "Palutungin ang tortilla",
+     "bullets": [
+      "Ihalo ang mga piraso ng tortilla sa mantika para sa tortilla at asin nito; ikalat sa tray.",
+      "I-bake nang 7–10 minuto, baligtarin minsan, hanggang malutong at golden. Bantayan sa huling minuto."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Gawin ang sabaw",
+     "bullets": [
+      "Painitin ang mantika para sa sopas sa kaserola. Palambutin ang sibuyas nang 5 minuto. Idagdag ang bawang, cumin, paprika, chilli at oregano; haluin nang 30 segundo.",
+      "Idagdag ang kamatis at asin para sa sopas; lutuin nang 5 minuto hanggang lumapot. Ibuhos ang stock."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Lutuin at himayin ang manok",
+     "bullets": [
+      "Idagdag ang manok; pakuluin nang marahan, bahagyang may takip, nang 12–18 minuto hanggang 74°C ang gitna.",
+      "Ilipat ang manok sa malinis na sangkalan; himayin gamit ang dalawang tinidor. Ibalik kasama ang beans at mais; pakuluin nang marahan nang 3 minuto.",
+      "Dagdagan ng kaunting tubig kung kailangan upang manatiling masabaw."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/dae996b31b435f43fe53b22e.webp",
+      "alt": "Hinimay na manok, black beans at mais sa malabnaw na pulang sabaw ng kamatis.",
+      "caption": "Hinimay na manok, black beans at mais sa malabnaw na pulang sabaw ng kamatis."
+     }
+    },
+    {
+     "title": "Tapusin at ihain",
+     "bullets": [
+      "Patayin ang apoy; ihalo ang katas ng dayap at coriander.",
+      "Isalin sa mangkok. Lagyan ng diced na avocado; ihain sa tabi ang malutong na tortilla para idagdag habang kumakain."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/986ad20d9fa993b656116b35.webp",
+      "alt": "Sabaw ng kamatis na may manok, beans at avocado; malutong na tortilla sa tabi.",
+      "caption": "Sabaw ng kamatis na may manok, beans at avocado; malutong na tortilla sa tabi."
+     }
+    }
+   ],
+   "components": [],
+   "adjustment": "",
+   "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 20 g. Contains check stock and tortilla labels for allergens. Brands and cooking yields vary. Not kitchen-tested."
+  }
+ },
+ "revision": "v-84a5d26d5f958385"
+}

@@ -1,0 +1,498 @@
+{
+ "id": "win-sichuan",
+ "collection": "Recipe collection",
+ "title": "Sichuan Dry-Fried Chicken",
+ "subtitle": "Blistered beans · chilli & Sichuan pepper · garlic spinach",
+ "category": "Chicken",
+ "cuisine": "Sichuan",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Blistered beans · chilli & Sichuan pepper · garlic spinach.",
+ "macro": "≈770 kcal | 58g P | 74g C | 27g F | 9g fibre",
+ "ingredients": [
+  {
+   "group": "Chicken & beans",
+   "items": [
+    "200 g halal chicken breast, bite-sized cubes",
+    "150 g green beans, trimmed and cut short",
+    "12 g neutral oil, divided",
+    "8 g garlic, thinly sliced",
+    "10 g ginger, fine matchsticks",
+    "20 g spring onion, sliced",
+    "2 g Sichuan peppercorns, lightly crushed (about 1 tsp per serving)",
+    "2 g dried red chillies, halved; shake out seeds for less heat",
+    "15 g low-sodium soy sauce",
+    "5 g Chinese black vinegar, alcohol-free; or rice vinegar",
+    "2 g sugar",
+    "4 g toasted sesame oil, for finishing"
+   ]
+  },
+  {
+   "group": "Rice",
+   "items": [
+    "60 g jasmine rice, dry",
+    "108 ml water for rice; use packet ratio if different"
+   ]
+  },
+  {
+   "group": "Garlic spinach",
+   "items": [
+    "100 g baby spinach",
+    "4 g garlic, minced",
+    "4 g olive oil",
+    "0.5 g salt TOTAL; for spinach"
+   ]
+  }
+ ],
+ "steps": [
+  "Dry washed vegetables well. Shorten beans; slice garlic and scallion; shred ginger. Cube chicken on a separate board. Mix soy, vinegar and sugar.",
+  "Rinse rice. Add its water; bring to a boil. Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes. Use the packet water ratio and time if different.",
+  "Heat half the neutral oil over medium-high. Sear beans for 7–9 minutes, turning, until blistered and cooked with bite; lift out. Add remaining neutral oil. Sear chicken for 5–7 minutes, turning, until it reaches 74°C. Lower heat slightly. Add chillies, peppercorns, sliced garlic, ginger and scallion whites for 30 seconds. Return beans; add soy mixture and toss for 1 minute. Finish off heat with sesame oil and scallion greens.",
+  "Heat olive oil over medium. Add minced garlic for 20 seconds. Add spinach and its salt. Toss for 1–2 minutes until just wilted; let excess water evaporate.",
+  "Serve chicken and beans with rice and garlic spinach. Dried chillies flavour the dish; leave them aside if preferred."
+ ],
+ "tl": {
+  "description": "Blistered beans · chilli at Sichuan pepper · garlic spinach.",
+  "ingredients": [
+   {
+    "group": "Manok at beans",
+    "items": [
+     "200 g halal chicken breast, maliliit na cubes",
+     "150 g green beans, tinanggalan ng dulo at pinaikli",
+     "12 g neutral oil, paghatiin",
+     "8 g bawang, maninipis na hiwa",
+     "10 g luya, pinong matchsticks",
+     "20 g spring onion, hiniwa",
+     "2 g Sichuan peppercorns, bahagyang dinurog (mga 1 tsp bawat serving)",
+     "2 g dried red chillies, hinati; alisin ang buto para bawas anghang",
+     "15 g low-sodium soy sauce",
+     "5 g Chinese black vinegar, walang alcohol; o rice vinegar",
+     "2 g asukal",
+     "4 g toasted sesame oil, panghuli"
+    ]
+   },
+   {
+    "group": "Kanin",
+    "items": [
+     "60 g jasmine rice, timbang bago lutuin",
+     "108 ml tubig para sa kanin; sundin ang ratio sa pakete kung iba"
+    ]
+   },
+   {
+    "group": "Garlic spinach",
+    "items": [
+     "100 g baby spinach",
+     "4 g bawang, tinadtad",
+     "4 g olive oil",
+     "0.5 g asin SA KABUUAN; para sa spinach"
+    ]
+   }
+  ],
+  "steps": [
+   "Patuyuin ang hinugasang gulay. Paikliin ang beans; hiwain ang bawang at scallion; i-shred ang luya. I-cube ang manok sa hiwalay na sangkalan. Paghaluin ang soy, suka at asukal.",
+   "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan. Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto. Sundin ang ratio ng tubig at oras sa pakete kung iba.",
+   "Painitin ang kalahati ng neutral oil sa katamtaman hanggang malakas na apoy. I-sear ang beans nang 7–9 minuto, binabaligtad, hanggang browned at luto na may lutong; iahon. Idagdag ang natitirang neutral oil. I-sear ang manok nang 5–7 minuto, binabaligtad, hanggang 74°C. Hinaan nang kaunti. Idagdag ang chilli, peppercorns, hiniwang bawang, luya at puting scallion nang 30 segundo. Ibalik ang beans; idagdag ang soy mixture at haluin nang 1 minuto. Patayin ang apoy; idagdag ang sesame oil at berdeng scallion.",
+   "Painitin ang olive oil sa katamtamang apoy. Idagdag ang tinadtad na bawang nang 20 segundo. Idagdag ang spinach at asin nito. Haluin nang 1–2 minuto hanggang malanta; hayaang matuyo ang sobrang tubig.",
+   "Ihain ang manok at beans kasama ng kanin at garlic spinach. Pampalasa ang dried chilli; itabi kung ayaw kainin."
+  ]
+ },
+ "visual": {
+  "subtitle": "Blistered beans · chilli & Sichuan pepper · garlic spinach",
+  "number": "10",
+  "time": "35–40",
+  "hero": {
+   "src": "versions/media/c0b2bc4b35481e79bd8126c7.webp",
+   "alt": "Browned chicken and beans; garlic spinach alongside.",
+   "caption": "Browned chicken and beans; garlic spinach alongside."
+  },
+  "nutrients": [
+   {
+    "value": "≈770",
+    "label": "kcal"
+   },
+   {
+    "value": "58g",
+    "label": "protein"
+   },
+   {
+    "value": "74g",
+    "label": "carbs"
+   },
+   {
+    "value": "9g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep",
+    "bullets": [
+     "Dry washed vegetables well. Shorten beans; slice garlic and scallion; shred ginger.",
+     "Cube chicken on a separate board. Mix soy, vinegar and sugar."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/3c6bb42a4c7802f3defeac2a.webp",
+     "alt": "Short beans, fine ginger and bite-sized chicken.",
+     "caption": "Short beans, fine ginger and bite-sized chicken."
+    }
+   },
+   {
+    "title": "Cook the rice",
+    "bullets": [
+     "Rinse rice. Add its water; bring to a boil.",
+     "Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes.",
+     "Use the packet water ratio and time if different."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Blister & sear",
+    "bullets": [
+     "Heat half the neutral oil over medium-high. Sear beans for 7–9 minutes, turning, until blistered and cooked with bite; lift out.",
+     "Add remaining neutral oil. Sear chicken for 5–7 minutes, turning, until it reaches 74°C.",
+     "Lower heat slightly. Add chillies, peppercorns, sliced garlic, ginger and scallion whites for 30 seconds.",
+     "Return beans; add soy mixture and toss for 1 minute. Finish off heat with sesame oil and scallion greens."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/2be2d524d079ebf896ef44e4.webp",
+     "alt": "Blistered beans and browned chicken; a light glossy coating.",
+     "caption": "Blistered beans and browned chicken; a light glossy coating."
+    }
+   },
+   {
+    "title": "Sauté spinach",
+    "bullets": [
+     "Heat olive oil over medium. Add minced garlic for 20 seconds.",
+     "Add spinach and its salt. Toss for 1–2 minutes until just wilted; let excess water evaporate."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Serve",
+    "bullets": [
+     "Serve chicken and beans with rice and garlic spinach. Dried chillies flavour the dish; leave them aside if preferred."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/c0b2bc4b35481e79bd8126c7.webp",
+     "alt": "Browned chicken and beans; garlic spinach alongside.",
+     "caption": "Browned chicken and beans; garlic spinach alongside."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "The whole dinner",
+    "body": "Blistered beans · chilli & Sichuan pepper · garlic spinach"
+   }
+  ],
+  "adjustment": "",
+  "basis": "Rounded estimates for the whole dinner: all sauce, oil, sides and toppings included. Raw meat and vegetable weights; grains weighed dry unless stated. Generic USDA food data and labelled estimates for brand-dependent ingredients; actual brands and yields vary. About 27 g fat. Contains soy, wheat, sesame. Not yet kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Per 100 g: kcal, protein, carbohydrate, fat, fibre. Liquid estimates use 1 ml ≈ 1 g.",
+   "rows": [
+    [
+     "Chicken breast raw",
+     200,
+     [
+      120,
+      22.5,
+      0,
+      2.62,
+      0
+     ]
+    ],
+    [
+     "Green beans",
+     150,
+     [
+      31,
+      1.83,
+      6.97,
+      0.22,
+      2.7
+     ]
+    ],
+    [
+     "Neutral oil",
+     12,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Garlic",
+     8,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Ginger",
+     10,
+     [
+      80,
+      1.82,
+      17.77,
+      0.75,
+      2
+     ]
+    ],
+    [
+     "Scallion",
+     20,
+     [
+      32,
+      1.83,
+      7.34,
+      0.19,
+      2.6
+     ]
+    ],
+    [
+     "Mixed spices estimate",
+     2,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "Mixed spices estimate",
+     2,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "Soy sauce",
+     15,
+     [
+      57,
+      9.05,
+      5.59,
+      0.3,
+      0.7
+     ]
+    ],
+    [
+     "Rice vinegar",
+     5,
+     [
+      18,
+      0,
+      0.04,
+      0,
+      0
+     ]
+    ],
+    [
+     "Sugar",
+     2,
+     [
+      387,
+      0,
+      100,
+      0,
+      0
+     ]
+    ],
+    [
+     "Sesame oil",
+     4,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Dry white rice",
+     60,
+     [
+      365,
+      7.13,
+      80,
+      0.66,
+      1.3
+     ]
+    ],
+    [
+     "Water",
+     108,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Spinach",
+     100,
+     [
+      23,
+      2.86,
+      3.63,
+      0.39,
+      2.2
+     ]
+    ],
+    [
+     "Garlic",
+     4,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Olive oil",
+     4,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Salt",
+     0.5,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "totals": [
+    766.77,
+    58.0317,
+    74.1377,
+    27.054,
+    9.307
+   ]
+  },
+  "tl": {
+   "subtitle": "Blistered beans · chilli at Sichuan pepper · garlic spinach",
+   "hero": {
+    "src": "versions/media/c0b2bc4b35481e79bd8126c7.webp",
+    "alt": "Browned na manok at beans; garlic spinach sa tabi.",
+    "caption": "Browned na manok at beans; garlic spinach sa tabi."
+   },
+   "nutrients": [
+    {
+     "value": "≈770",
+     "label": "kcal"
+    },
+    {
+     "value": "58g",
+     "label": "protein"
+    },
+    {
+     "value": "74g",
+     "label": "carbs"
+    },
+    {
+     "value": "9g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda",
+     "bullets": [
+      "Patuyuin ang hinugasang gulay. Paikliin ang beans; hiwain ang bawang at scallion; i-shred ang luya.",
+      "I-cube ang manok sa hiwalay na sangkalan. Paghaluin ang soy, suka at asukal."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/3c6bb42a4c7802f3defeac2a.webp",
+      "alt": "Maiikling beans, pinong luya at maliliit na manok.",
+      "caption": "Maiikling beans, pinong luya at maliliit na manok."
+     }
+    },
+    {
+     "title": "Lutuin ang kanin",
+     "bullets": [
+      "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan.",
+      "Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto.",
+      "Sundin ang ratio ng tubig at oras sa pakete kung iba."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-blister at i-sear",
+     "bullets": [
+      "Painitin ang kalahati ng neutral oil sa katamtaman hanggang malakas na apoy. I-sear ang beans nang 7–9 minuto, binabaligtad, hanggang browned at luto na may lutong; iahon.",
+      "Idagdag ang natitirang neutral oil. I-sear ang manok nang 5–7 minuto, binabaligtad, hanggang 74°C.",
+      "Hinaan nang kaunti. Idagdag ang chilli, peppercorns, hiniwang bawang, luya at puting scallion nang 30 segundo.",
+      "Ibalik ang beans; idagdag ang soy mixture at haluin nang 1 minuto. Patayin ang apoy; idagdag ang sesame oil at berdeng scallion."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/2be2d524d079ebf896ef44e4.webp",
+      "alt": "Blistered beans at browned na manok; manipis at makintab na coating.",
+      "caption": "Blistered beans at browned na manok; manipis at makintab na coating."
+     }
+    },
+    {
+     "title": "Igisa ang spinach",
+     "bullets": [
+      "Painitin ang olive oil sa katamtamang apoy. Idagdag ang tinadtad na bawang nang 20 segundo.",
+      "Idagdag ang spinach at asin nito. Haluin nang 1–2 minuto hanggang malanta; hayaang matuyo ang sobrang tubig."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Ihain",
+     "bullets": [
+      "Ihain ang manok at beans kasama ng kanin at garlic spinach. Pampalasa ang dried chilli; itabi kung ayaw kainin."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/c0b2bc4b35481e79bd8126c7.webp",
+      "alt": "Browned na manok at beans; garlic spinach sa tabi.",
+      "caption": "Browned na manok at beans; garlic spinach sa tabi."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Buong hapunan",
+     "body": "Blistered beans · chilli at Sichuan pepper · garlic spinach"
+    }
+   ],
+   "adjustment": "",
+   "basis": "Tantiyang nutrisyon ng buong hapunan: kasama lahat ng sarsa, mantika, side at toppings. Hilaw ang timbang ng karne at gulay; tuyong timbang ng grains maliban kung may ibang nakasulat. Generic USDA data at tantiya para sa mga sangkap na depende sa brand; nag-iiba ang aktuwal na resulta. Mga 27 g fat. May soy, wheat, sesame. Hindi pa nasubukang lutuin at tikman."
+  }
+ },
+ "revision": "v-90da44110c467097"
+}

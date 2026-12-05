@@ -1,0 +1,539 @@
+{
+ "id": "win-teriyaki",
+ "collection": "Recipe collection",
+ "title": "Salmon Teriyaki Bowl",
+ "subtitle": "Miso-soy glaze · seared greens · edamame · pickled ginger",
+ "category": "Fish",
+ "cuisine": "Japanese",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Miso-soy glaze · seared greens · edamame · pickled ginger.",
+ "macro": "≈890 kcal | 58g P | 69g C | 43g F | 9g fibre",
+ "ingredients": [
+  {
+   "group": "Salmon & glaze",
+   "items": [
+    "200 g salmon, skinless, large bite-sized cubes",
+    "18 g halal alcohol-free white miso",
+    "12 g low-sodium soy sauce",
+    "5 g honey",
+    "8 g ginger, grated",
+    "3 g toasted sesame oil for glaze",
+    "50 ml water for glaze",
+    "3 g neutral oil for salmon"
+   ]
+  },
+  {
+   "group": "Rice",
+   "items": [
+    "50 g jasmine rice, dry",
+    "90 ml water for rice; use packet ratio if different"
+   ]
+  },
+  {
+   "group": "Greens & toppings",
+   "items": [
+    "100 g cabbage, finely shredded",
+    "50 g baby spinach",
+    "4 g garlic, thinly sliced",
+    "4 g neutral oil for greens",
+    "50 g shelled edamame, cooked weight; cook frozen beans per packet",
+    "20 g pickled ginger, drained",
+    "10 g spring onion, finely sliced",
+    "3 g toasted sesame seeds",
+    "1 g plain nori, finely shredded",
+    "5 g rice vinegar for rice",
+    "0.3 g salt TOTAL; for greens"
+   ]
+  }
+ ],
+ "steps": [
+  "Shred cabbage; slice garlic and scallion; grate ginger. Cube salmon on a separate board and pat dry. Whisk all glaze ingredients and water. Reserve half in a clean bowl before touching the fish.",
+  "Rinse rice. Add its water; bring to a boil. Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes. Use the packet water ratio and time if different.",
+  "Heat greens oil over medium-high. Sear cabbage for 4–5 minutes until browned with bite. Add garlic for 30 seconds, then spinach and salt. Toss for 1–2 minutes until wilted. Cook edamame according to its packet; use 50 g cooked beans per serving.",
+  "Heat salmon oil in a non-stick pan over medium-high. Sear salmon for 2 minutes; turn and cook 2 minutes more. Lower heat; add cooking half of glaze. Turn gently for 1–3 minutes until the thickest cube reaches 63°C. Keep glaze loose with a splash of water; do not let the sugars burn.",
+  "Fold rice vinegar into the rice. Add greens, salmon, all cooked glaze, edamame and pickled ginger. Finish with scallion, sesame and nori. Serve the clean reserved glaze alongside."
+ ],
+ "tl": {
+  "description": "Miso-soy glaze · seared greens · edamame · pickled ginger.",
+  "ingredients": [
+   {
+    "group": "Salmon at glaze",
+    "items": [
+     "200 g salmon, walang balat, malalaking bite-sized cubes",
+     "18 g halal alcohol-free white miso",
+     "12 g low-sodium soy sauce",
+     "5 g honey",
+     "8 g luya, gadgad",
+     "3 g toasted sesame oil para sa glaze",
+     "50 ml tubig para sa glaze",
+     "3 g neutral oil para sa salmon"
+    ]
+   },
+   {
+    "group": "Kanin",
+    "items": [
+     "50 g jasmine rice, timbang bago lutuin",
+     "90 ml tubig para sa kanin; sundin ang ratio sa pakete kung iba"
+    ]
+   },
+   {
+    "group": "Greens at toppings",
+    "items": [
+     "100 g repolyo, pinong shredded",
+     "50 g baby spinach",
+     "4 g bawang, maninipis na hiwa",
+     "4 g neutral oil para sa greens",
+     "50 g edamame na walang shell, timbang kapag luto; lutuin ang frozen beans ayon sa pakete",
+     "20 g pickled ginger, pinatulo",
+     "10 g spring onion, pinong hiniwa",
+     "3 g toasted sesame seeds",
+     "1 g plain nori, pinong shredded",
+     "5 g rice vinegar para sa kanin",
+     "0.3 g asin SA KABUUAN; para sa greens"
+    ]
+   }
+  ],
+  "steps": [
+   "I-shred ang repolyo; hiwain ang bawang at scallion; gadgarin ang luya. I-cube ang salmon sa hiwalay na sangkalan at patuyuin. Haluin lahat ng sangkap ng glaze at tubig. Itabi ang kalahati sa malinis na mangkok bago dumikit sa isda.",
+   "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan. Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto. Sundin ang ratio ng tubig at oras sa pakete kung iba.",
+   "Painitin ang mantika para sa greens sa katamtaman hanggang malakas na apoy. I-sear ang repolyo nang 4–5 minuto hanggang browned na may lutong. Idagdag ang bawang nang 30 segundo, saka spinach at asin. Haluin nang 1–2 minuto hanggang malanta. Lutuin ang edamame ayon sa pakete; gumamit ng 50 g lutong beans bawat serving.",
+   "Painitin ang mantika para sa salmon sa non-stick pan sa katamtaman hanggang malakas na apoy. I-sear ang salmon nang 2 minuto; baligtarin at lutuin pa nang 2 minuto. Hinaan ang apoy; idagdag ang kalahati ng glaze para sa pagluluto. Marahang baligtarin nang 1–3 minuto hanggang 63°C ang pinakamakapal na cube. Panatilihing malabnaw ang glaze gamit ang kaunting tubig; huwag hayaang masunog ang asukal.",
+   "Ihalo ang rice vinegar sa kanin. Idagdag ang greens, salmon, buong lutong glaze, edamame at pickled ginger. Tapusin sa scallion, sesame at nori. Ihain sa tabi ang malinis na tinabing glaze."
+  ]
+ },
+ "visual": {
+  "subtitle": "Miso-soy glaze · seared greens · edamame · pickled ginger",
+  "number": "14",
+  "time": "30–35",
+  "hero": {
+   "src": "versions/media/71ba87a6dc93407dd4c2e824.webp",
+   "alt": "Glazed salmon, textured greens and extra sauce alongside.",
+   "caption": "Glazed salmon, textured greens and extra sauce alongside."
+  },
+  "nutrients": [
+   {
+    "value": "≈890",
+    "label": "kcal"
+   },
+   {
+    "value": "58g",
+    "label": "protein"
+   },
+   {
+    "value": "69g",
+    "label": "carbs"
+   },
+   {
+    "value": "9g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep & split the glaze",
+    "bullets": [
+     "Shred cabbage; slice garlic and scallion; grate ginger. Cube salmon on a separate board and pat dry.",
+     "Whisk all glaze ingredients and water. Reserve half in a clean bowl before touching the fish."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/19187730119ed2726e37fc10.webp",
+     "alt": "Large salmon cubes, fine cabbage and sliced aromatics.",
+     "caption": "Large salmon cubes, fine cabbage and sliced aromatics."
+    }
+   },
+   {
+    "title": "Cook the rice",
+    "bullets": [
+     "Rinse rice. Add its water; bring to a boil.",
+     "Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes.",
+     "Use the packet water ratio and time if different."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Sear the greens",
+    "bullets": [
+     "Heat greens oil over medium-high. Sear cabbage for 4–5 minutes until browned with bite.",
+     "Add garlic for 30 seconds, then spinach and salt. Toss for 1–2 minutes until wilted.",
+     "Cook edamame according to its packet; use 50 g cooked beans per serving."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Sear & glaze salmon",
+    "bullets": [
+     "Heat salmon oil in a non-stick pan over medium-high. Sear salmon for 2 minutes; turn and cook 2 minutes more.",
+     "Lower heat; add cooking half of glaze. Turn gently for 1–3 minutes until the thickest cube reaches 63°C.",
+     "Keep glaze loose with a splash of water; do not let the sugars burn."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/5333553e5c5e6ac7d5de3ffa.webp",
+     "alt": "Caramelised salmon with a glossy, loose glaze.",
+     "caption": "Caramelised salmon with a glossy, loose glaze."
+    }
+   },
+   {
+    "title": "Serve",
+    "bullets": [
+     "Fold rice vinegar into the rice. Add greens, salmon, all cooked glaze, edamame and pickled ginger.",
+     "Finish with scallion, sesame and nori. Serve the clean reserved glaze alongside."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/71ba87a6dc93407dd4c2e824.webp",
+     "alt": "Glazed salmon, textured greens and extra sauce alongside.",
+     "caption": "Glazed salmon, textured greens and extra sauce alongside."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "The whole dinner",
+    "body": "Miso-soy glaze · seared greens · edamame · pickled ginger"
+   }
+  ],
+  "adjustment": "",
+  "basis": "Rounded estimates for the whole dinner: all sauce, oil, sides and toppings included. Raw meat and vegetable weights; grains weighed dry unless stated. Generic USDA food data and labelled estimates for brand-dependent ingredients; actual brands and yields vary. About 43 g fat. Contains fish, soy, wheat, sesame. Not yet kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Per 100 g: kcal, protein, carbohydrate, fat, fibre. Liquid estimates use 1 ml ≈ 1 g.",
+   "rows": [
+    [
+     "Salmon",
+     200,
+     [
+      208,
+      20.4,
+      0,
+      13.4,
+      0
+     ]
+    ],
+    [
+     "Miso",
+     18,
+     [
+      198,
+      12.8,
+      25.4,
+      6.01,
+      5.4
+     ]
+    ],
+    [
+     "Soy sauce",
+     12,
+     [
+      57,
+      9.05,
+      5.59,
+      0.3,
+      0.7
+     ]
+    ],
+    [
+     "Honey",
+     5,
+     [
+      304,
+      0.3,
+      82.4,
+      0,
+      0
+     ]
+    ],
+    [
+     "Ginger",
+     8,
+     [
+      80,
+      1.82,
+      17.77,
+      0.75,
+      2
+     ]
+    ],
+    [
+     "Sesame oil",
+     3,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Water",
+     50,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Neutral oil",
+     3,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Dry white rice",
+     50,
+     [
+      365,
+      7.13,
+      80,
+      0.66,
+      1.3
+     ]
+    ],
+    [
+     "Water",
+     90,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Cabbage",
+     100,
+     [
+      25,
+      1.28,
+      5.8,
+      0.1,
+      2.5
+     ]
+    ],
+    [
+     "Spinach",
+     50,
+     [
+      23,
+      2.86,
+      3.63,
+      0.39,
+      2.2
+     ]
+    ],
+    [
+     "Garlic",
+     4,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Neutral oil",
+     4,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Edamame",
+     50,
+     [
+      121,
+      11.9,
+      8.91,
+      5.2,
+      5.2
+     ]
+    ],
+    [
+     "Pickled ginger estimate",
+     20,
+     [
+      60,
+      0,
+      15,
+      0,
+      1
+     ]
+    ],
+    [
+     "Scallion",
+     10,
+     [
+      32,
+      1.83,
+      7.34,
+      0.19,
+      2.6
+     ]
+    ],
+    [
+     "Sesame seeds",
+     3,
+     [
+      573,
+      17.7,
+      23.4,
+      49.7,
+      11.8
+     ]
+    ],
+    [
+     "Nori estimate",
+     1,
+     [
+      300,
+      30,
+      40,
+      5,
+      30
+     ]
+    ],
+    [
+     "Rice vinegar",
+     5,
+     [
+      18,
+      0,
+      0.04,
+      0,
+      0
+     ]
+    ],
+    [
+     "Salt",
+     0.3,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "totals": [
+    890.23,
+    57.843999999999994,
+    69.0148,
+    42.7828,
+    9.264
+   ]
+  },
+  "tl": {
+   "subtitle": "Miso-soy glaze · seared greens · edamame · pickled ginger",
+   "hero": {
+    "src": "versions/media/71ba87a6dc93407dd4c2e824.webp",
+    "alt": "Glazed salmon, gulay na may texture at dagdag na sarsa sa tabi.",
+    "caption": "Glazed salmon, gulay na may texture at dagdag na sarsa sa tabi."
+   },
+   "nutrients": [
+    {
+     "value": "≈890",
+     "label": "kcal"
+    },
+    {
+     "value": "58g",
+     "label": "protein"
+    },
+    {
+     "value": "69g",
+     "label": "carbs"
+    },
+    {
+     "value": "9g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda at hatiin ang glaze",
+     "bullets": [
+      "I-shred ang repolyo; hiwain ang bawang at scallion; gadgarin ang luya. I-cube ang salmon sa hiwalay na sangkalan at patuyuin.",
+      "Haluin lahat ng sangkap ng glaze at tubig. Itabi ang kalahati sa malinis na mangkok bago dumikit sa isda."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/19187730119ed2726e37fc10.webp",
+      "alt": "Malalaking salmon cubes, pinong repolyo at hiniwang aromatics.",
+      "caption": "Malalaking salmon cubes, pinong repolyo at hiniwang aromatics."
+     }
+    },
+    {
+     "title": "Lutuin ang kanin",
+     "bullets": [
+      "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan.",
+      "Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto.",
+      "Sundin ang ratio ng tubig at oras sa pakete kung iba."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-sear ang greens",
+     "bullets": [
+      "Painitin ang mantika para sa greens sa katamtaman hanggang malakas na apoy. I-sear ang repolyo nang 4–5 minuto hanggang browned na may lutong.",
+      "Idagdag ang bawang nang 30 segundo, saka spinach at asin. Haluin nang 1–2 minuto hanggang malanta.",
+      "Lutuin ang edamame ayon sa pakete; gumamit ng 50 g lutong beans bawat serving."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-sear at i-glaze ang salmon",
+     "bullets": [
+      "Painitin ang mantika para sa salmon sa non-stick pan sa katamtaman hanggang malakas na apoy. I-sear ang salmon nang 2 minuto; baligtarin at lutuin pa nang 2 minuto.",
+      "Hinaan ang apoy; idagdag ang kalahati ng glaze para sa pagluluto. Marahang baligtarin nang 1–3 minuto hanggang 63°C ang pinakamakapal na cube.",
+      "Panatilihing malabnaw ang glaze gamit ang kaunting tubig; huwag hayaang masunog ang asukal."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/5333553e5c5e6ac7d5de3ffa.webp",
+      "alt": "Caramelised na salmon na may makintab at malabnaw na glaze.",
+      "caption": "Caramelised na salmon na may makintab at malabnaw na glaze."
+     }
+    },
+    {
+     "title": "Ihain",
+     "bullets": [
+      "Ihalo ang rice vinegar sa kanin. Idagdag ang greens, salmon, buong lutong glaze, edamame at pickled ginger.",
+      "Tapusin sa scallion, sesame at nori. Ihain sa tabi ang malinis na tinabing glaze."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/71ba87a6dc93407dd4c2e824.webp",
+      "alt": "Glazed salmon, gulay na may texture at dagdag na sarsa sa tabi.",
+      "caption": "Glazed salmon, gulay na may texture at dagdag na sarsa sa tabi."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Buong hapunan",
+     "body": "Miso-soy glaze · seared greens · edamame · pickled ginger"
+    }
+   ],
+   "adjustment": "",
+   "basis": "Tantiyang nutrisyon ng buong hapunan: kasama lahat ng sarsa, mantika, side at toppings. Hilaw ang timbang ng karne at gulay; tuyong timbang ng grains maliban kung may ibang nakasulat. Generic USDA data at tantiya para sa mga sangkap na depende sa brand; nag-iiba ang aktuwal na resulta. Mga 43 g fat. May fish, soy, wheat, sesame. Hindi pa nasubukang lutuin at tikman."
+  }
+ },
+ "revision": "v-6dfd34fede9a9739"
+}

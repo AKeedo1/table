@@ -1,0 +1,507 @@
+{
+ "id": "chicken-piccata",
+ "collection": "Recipe collection",
+ "title": "Chicken piccata",
+ "subtitle": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli",
+ "category": "Chicken",
+ "cuisine": "Italian-inspired",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli.",
+ "macro": "≈600 kcal | 48g P | 60g C | 19g F | 6g fibre",
+ "ingredients": [
+  {
+   "group": "Piccata & sauce",
+   "items": [
+    "170 g halal chicken breast, raw, sliced horizontally into 2 thin cutlets",
+    "6 g cornflour for a light dusting",
+    "4 g olive oil for pan",
+    "5 g olive oil for broccoli roasting",
+    "1 g olive oil for late garlic",
+    "4 g unsalted butter for sauce",
+    "100 ml low-sodium halal chicken stock",
+    "8 g capers, drained and rinsed",
+    "20 g lemon juice for sauce",
+    "5 g parsley, chopped",
+    "0.3 g black pepper",
+    "0.3 g salt for chicken",
+    "0.2 g salt for pasta seasoning",
+    "0.2 g salt for broccoli",
+    "0.1 g salt for sauce"
+   ]
+  },
+  {
+   "group": "Spaghetti",
+   "items": [
+    "50 g dry gluten-free corn and rice spaghetti"
+   ]
+  },
+  {
+   "group": "Charred broccoli",
+   "items": [
+    "160 g broccoli, small florets with flat cut faces",
+    "5 g garlic, finely minced",
+    "10 g lemon juice for broccoli"
+   ]
+  }
+ ],
+ "steps": [
+  "Heat oven to 230°C conventional / 210°C fan with a metal tray inside. Wash broccoli; dry thoroughly. Cut broccoli into small florets with flat faces. Mince garlic. On a separate board, slice chicken horizontally into thin cutlets; flatten thick areas to about 1 cm.",
+  "Toss broccoli with the broccoli-roasting oil and broccoli salt. Spread cut-side down on the hot tray, with space between pieces. Roast 15–20 minutes, turning once, until deeply browned with charred tips and tender stems. Mix garlic with the reserved garlic oil. Toss through for the final 2 minutes only. Finish with broccoli lemon juice after roasting.",
+  "While the broccoli roasts, bring a pot of water to a boil. Cook spaghetti to the packet’s al dente time, stirring early to separate the strands. Reserve a cup of cooking water before draining.",
+  "Season chicken with protein salt and pepper. Lightly dust with cornflour. Heat the pan oil over medium-high heat. Sear cutlets 3–4 minutes per side until golden and 74°C inside. Transfer to a warm plate.",
+  "Lower heat; add stock and rinsed capers. Scrape up golden pan juices and simmer 2–3 minutes. Add sauce lemon juice and sauce salt. Turn off heat; swirl in butter and parsley. Keep sauce loose and pourable.",
+  "Reserve a few spoonfuls of sauce for the chicken. Toss spaghetti in the remaining sauce with the pasta seasoning salt, adding reserved cooking water a spoonful at a time until glossy. Plate with chicken and the reserved sauce. Keep charred broccoli alongside, out of the sauce, so its edges stay crisp."
+ ],
+ "tl": {
+  "description": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon.",
+  "ingredients": [
+   {
+    "group": "Piccata at sarsa",
+    "items": [
+     "170 g halal chicken breast, hilaw, hinati pahalang sa 2 manipis na cutlet",
+     "6 g cornflour para sa manipis na balot",
+     "4 g olive oil para sa kawali",
+     "5 g olive oil para sa pag-roast ng broccoli",
+     "1 g olive oil para sa bawang sa huli",
+     "4 g unsalted butter para sa sarsa",
+     "100 ml low-sodium halal chicken stock",
+     "8 g capers, pinatulo at binanlawan",
+     "20 g lemon juice para sa sarsa",
+     "5 g parsley, tinadtad",
+     "0.3 g paminta",
+     "0.3 g asin para sa manok",
+     "0.2 g asin para sa pasta",
+     "0.2 g asin para sa broccoli",
+     "0.1 g asin para sa sarsa"
+    ]
+   },
+   {
+    "group": "Spaghetti",
+    "items": [
+     "50 g tuyong gluten-free spaghetti na gawa sa mais at bigas"
+    ]
+   },
+   {
+    "group": "Charred broccoli",
+    "items": [
+     "160 g broccoli, maliliit na florets na may patag na hiwa",
+     "5 g bawang, pinong tinadtad",
+     "10 g lemon juice para sa broccoli"
+    ]
+   }
+  ],
+  "steps": [
+   "Painitin ang oven sa 230°C conventional / 210°C fan na may metal tray sa loob. Hugasan ang broccoli; patuyuin nang mabuti. Hiwain ang broccoli sa maliliit na florets na may patag na hiwa. Tadtarin ang bawang. Sa hiwalay na sangkalan, hatiin pahalang ang manok sa maninipis na cutlet; pantayin ang makakapal na bahagi sa mga 1 cm.",
+   "Ihalo ang broccoli sa mantika para sa pag-roast ng broccoli at asin nito. Ikalat sa mainit na tray, patag na hiwa sa ilalim, na may pagitan. I-roast nang 15–20 minuto, baligtarin minsan, hanggang browned na may charred na dulo at malambot na tangkay. Ihalo ang bawang sa nakalaang mantika para sa bawang. Idagdag sa huling 2 minuto lamang. Lagyan ng lemon juice pagkatapos i-roast.",
+   "Habang nasa oven ang broccoli, magpakulo ng tubig. Lutuin ang spaghetti ayon sa oras na al dente sa pakete. Haluin sa simula. Magtabi ng isang tasa ng tubig na pinaglutuan bago salain.",
+   "Timplahan ang manok ng asin para sa protina at paminta. Balutan nang manipis ng cornflour. Painitin ang mantika para sa kawali sa katamtaman hanggang malakas na apoy. I-sear ang cutlet nang 3–4 minuto bawat panig hanggang golden at 74°C sa loob. Ilipat sa mainit na plato.",
+   "Hinaan ang apoy; idagdag ang stock at binanlawang capers. Kaskasin ang golden na latak at pakuluin nang marahan nang 2–3 minuto. Idagdag ang lemon juice at asin para sa sarsa. Patayin ang apoy; ihalo ang butter at parsley. Panatilihing madaling ibuhos ang sarsa.",
+   "Magtabi ng ilang kutsarang sarsa para sa manok. Ihalo ang spaghetti sa natitirang sarsa at asin para sa pasta. Magdagdag ng tubig na pinaglutuan nang pakutsara hanggang makintab. Ihain kasama ang manok at itinabing sarsa. Ilagay ang charred broccoli sa tabi, hiwalay sa sarsa, upang manatiling malutong ang mga gilid."
+  ]
+ },
+ "visual": {
+  "number": "19",
+  "time": "40–45",
+  "subtitle": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli",
+  "hero": {
+   "src": "versions/media/d55316b1b356fc3852e7db76.webp",
+   "alt": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli",
+   "caption": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli"
+  },
+  "nutrients": [
+   {
+    "value": "≈600",
+    "label": "kcal"
+   },
+   {
+    "value": "48g",
+    "label": "protein"
+   },
+   {
+    "value": "60g",
+    "label": "carbs"
+   },
+   {
+    "value": "6g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep & preheat",
+    "bullets": [
+     "Heat oven to 230°C conventional / 210°C fan with a metal tray inside. Wash broccoli; dry thoroughly.",
+     "Cut broccoli into small florets with flat faces. Mince garlic.",
+     "On a separate board, slice chicken horizontally into thin cutlets; flatten thick areas to about 1 cm."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Roast the broccoli",
+    "bullets": [
+     "Toss broccoli with the broccoli-roasting oil and broccoli salt. Spread cut-side down on the hot tray, with space between pieces.",
+     "Roast 15–20 minutes, turning once, until deeply browned with charred tips and tender stems.",
+     "Mix garlic with the reserved garlic oil. Toss through for the final 2 minutes only. Finish with broccoli lemon juice after roasting."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/74dc681ca59bac351d48840a.webp",
+     "alt": "Broccoli with browned flat faces, charred tips and golden garlic.",
+     "caption": "Broccoli with browned flat faces, charred tips and golden garlic."
+    }
+   },
+   {
+    "title": "Boil the spaghetti",
+    "bullets": [
+     "While the broccoli roasts, bring a pot of water to a boil. Cook spaghetti to the packet’s al dente time, stirring early to separate the strands. Reserve a cup of cooking water before draining."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Sear the chicken",
+    "bullets": [
+     "Season chicken with protein salt and pepper. Lightly dust with cornflour.",
+     "Heat the pan oil over medium-high heat. Sear cutlets 3–4 minutes per side until golden and 74°C inside. Transfer to a warm plate."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Make the lemon-caper sauce",
+    "bullets": [
+     "Lower heat; add stock and rinsed capers. Scrape up golden pan juices and simmer 2–3 minutes.",
+     "Add sauce lemon juice and sauce salt. Turn off heat; swirl in butter and parsley. Keep sauce loose and pourable."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Plate & serve",
+    "bullets": [
+     "Reserve a few spoonfuls of sauce for the chicken. Toss spaghetti in the remaining sauce with the pasta seasoning salt, adding reserved cooking water a spoonful at a time until glossy. Plate with chicken and the reserved sauce.",
+     "Keep charred broccoli alongside, out of the sauce, so its edges stay crisp."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/d55316b1b356fc3852e7db76.webp",
+     "alt": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli",
+     "caption": "Lemon-caper sauce · spaghetti · charred garlic-lemon broccoli"
+    }
+   }
+  ],
+  "components": [],
+  "adjustment": "",
+  "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 19 g. Contains milk. Brands and cooking yields vary. Not kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Generic estimates per100g: kcal, protein, carbohydrate, fat, fibre. All listed ingredients included; salt/water zero for these five metrics.",
+   "rows": [
+    [
+     "170 g halal chicken breast, raw, sliced horizontally into 2 thin cutlets",
+     170,
+     [
+      120,
+      22.5,
+      0,
+      2.62,
+      0
+     ]
+    ],
+    [
+     "6 g cornflour for a light dusting",
+     6,
+     [
+      381,
+      0.26,
+      91.27,
+      0.05,
+      0.9
+     ]
+    ],
+    [
+     "4 g olive oil for pan",
+     4,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "5 g olive oil for broccoli roasting",
+     5,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "1 g olive oil for late garlic",
+     1,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "4 g unsalted butter for sauce",
+     4,
+     [
+      717,
+      0.85,
+      0.06,
+      81.11,
+      0
+     ]
+    ],
+    [
+     "100 ml low-sodium halal chicken stock",
+     100,
+     [
+      5,
+      0.5,
+      0.3,
+      0.2,
+      0
+     ]
+    ],
+    [
+     "8 g capers, drained and rinsed",
+     8,
+     [
+      23,
+      2.36,
+      4.89,
+      0.86,
+      3.2
+     ]
+    ],
+    [
+     "20 g lemon juice for sauce",
+     20,
+     [
+      22,
+      0.35,
+      6.9,
+      0.24,
+      0.3
+     ]
+    ],
+    [
+     "5 g parsley, chopped",
+     5,
+     [
+      36,
+      2.97,
+      6.33,
+      0.79,
+      3.3
+     ]
+    ],
+    [
+     "0.3 g black pepper",
+     0.3,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "0.3 g salt for chicken",
+     0.3,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "0.2 g salt for pasta seasoning",
+     0.2,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "0.2 g salt for broccoli",
+     0.2,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "0.1 g salt for sauce",
+     0.1,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "50 g dry gluten-free corn and rice spaghetti",
+     50,
+     [
+      355,
+      7,
+      78,
+      1.5,
+      2
+     ]
+    ],
+    [
+     "160 g broccoli, small florets with flat cut faces",
+     160,
+     [
+      34,
+      2.82,
+      6.64,
+      0.37,
+      2.6
+     ]
+    ],
+    [
+     "5 g garlic, finely minced",
+     5,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "10 g lemon juice for broccoli",
+     10,
+     [
+      22,
+      0.35,
+      6.9,
+      0.24,
+      0.3
+     ]
+    ]
+   ],
+   "totals": [
+    599.43,
+    47.6079,
+    59.9833,
+    19.4847,
+    5.92
+   ]
+  },
+  "tl": {
+   "subtitle": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon",
+   "hero": {
+    "src": "versions/media/d55316b1b356fc3852e7db76.webp",
+    "alt": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon",
+    "caption": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon"
+   },
+   "nutrients": [
+    {
+     "value": "≈600",
+     "label": "kcal"
+    },
+    {
+     "value": "48g",
+     "label": "protein"
+    },
+    {
+     "value": "60g",
+     "label": "carbs"
+    },
+    {
+     "value": "6g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda at painitin ang oven",
+     "bullets": [
+      "Painitin ang oven sa 230°C conventional / 210°C fan na may metal tray sa loob. Hugasan ang broccoli; patuyuin nang mabuti.",
+      "Hiwain ang broccoli sa maliliit na florets na may patag na hiwa. Tadtarin ang bawang.",
+      "Sa hiwalay na sangkalan, hatiin pahalang ang manok sa maninipis na cutlet; pantayin ang makakapal na bahagi sa mga 1 cm."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-roast ang broccoli",
+     "bullets": [
+      "Ihalo ang broccoli sa mantika para sa pag-roast ng broccoli at asin nito. Ikalat sa mainit na tray, patag na hiwa sa ilalim, na may pagitan.",
+      "I-roast nang 15–20 minuto, baligtarin minsan, hanggang browned na may charred na dulo at malambot na tangkay.",
+      "Ihalo ang bawang sa nakalaang mantika para sa bawang. Idagdag sa huling 2 minuto lamang. Lagyan ng lemon juice pagkatapos i-roast."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/74dc681ca59bac351d48840a.webp",
+      "alt": "Broccoli na browned ang patag na ibabaw, charred ang dulo at golden ang bawang.",
+      "caption": "Broccoli na browned ang patag na ibabaw, charred ang dulo at golden ang bawang."
+     }
+    },
+    {
+     "title": "Lutuin ang spaghetti",
+     "bullets": [
+      "Habang nasa oven ang broccoli, magpakulo ng tubig. Lutuin ang spaghetti ayon sa oras na al dente sa pakete. Haluin sa simula. Magtabi ng isang tasa ng tubig na pinaglutuan bago salain."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-sear ang manok",
+     "bullets": [
+      "Timplahan ang manok ng asin para sa protina at paminta. Balutan nang manipis ng cornflour.",
+      "Painitin ang mantika para sa kawali sa katamtaman hanggang malakas na apoy. I-sear ang cutlet nang 3–4 minuto bawat panig hanggang golden at 74°C sa loob. Ilipat sa mainit na plato."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Gawin ang lemon-caper sauce",
+     "bullets": [
+      "Hinaan ang apoy; idagdag ang stock at binanlawang capers. Kaskasin ang golden na latak at pakuluin nang marahan nang 2–3 minuto.",
+      "Idagdag ang lemon juice at asin para sa sarsa. Patayin ang apoy; ihalo ang butter at parsley. Panatilihing madaling ibuhos ang sarsa."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Ihain",
+     "bullets": [
+      "Magtabi ng ilang kutsarang sarsa para sa manok. Ihalo ang spaghetti sa natitirang sarsa at asin para sa pasta. Magdagdag ng tubig na pinaglutuan nang pakutsara hanggang makintab. Ihain kasama ang manok at itinabing sarsa.",
+      "Ilagay ang charred broccoli sa tabi, hiwalay sa sarsa, upang manatiling malutong ang mga gilid."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/d55316b1b356fc3852e7db76.webp",
+      "alt": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon",
+      "caption": "Lemon-caper sauce · spaghetti · roasted broccoli na may bawang at lemon"
+     }
+    }
+   ],
+   "components": [],
+   "adjustment": "",
+   "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 19 g. Contains milk. Brands and cooking yields vary. Not kitchen-tested."
+  }
+ },
+ "revision": "v-1d44bf2a8ccbcab2"
+}

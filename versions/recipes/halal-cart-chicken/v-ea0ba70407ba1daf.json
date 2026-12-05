@@ -1,0 +1,589 @@
+{
+ "id": "halal-cart-chicken",
+ "collection": "Dinner trials",
+ "category": "Chicken",
+ "cuisine": "New York street food",
+ "title": "Halal-cart chicken & rice",
+ "subtitle": "Broth rice · punchy garlic sauce · crisp roasted side",
+ "serves": "1 Serving",
+ "macro": "≈610 kcal | 50g P | 57g C | 21g F | 8g fibre",
+ "description": "Spiced chicken over savoury broth rice, with finely chopped salad, garlic-herb yogurt sauce and crisp roasted chickpeas and carrots.",
+ "ingredients": [
+  {
+   "group": "Chicken",
+   "items": [
+    "150 g halal chicken breast, raw, bite-sized chunks",
+    "5 g olive oil",
+    "5 g lemon juice",
+    "3 g garlic, minced",
+    "½ tsp ground cumin",
+    "½ tsp ground coriander",
+    "¼ tsp sweet paprika",
+    "¼ tsp dried oregano",
+    "⅛ tsp black pepper",
+    "0.6 g fine salt for chicken"
+   ]
+  },
+  {
+   "group": "Broth-cooked yellow rice",
+   "items": [
+    "35 g basmati rice, dry",
+    "80 ml low-sodium halal chicken broth, no alcohol; follow rice packet ratio",
+    "2 g olive oil",
+    "⅛ tsp turmeric",
+    "⅛ tsp ground cumin",
+    "0.2 g fine salt for rice; omit if broth already tastes seasoned"
+   ]
+  },
+  {
+   "group": "Garlic-herb sauce — no mayo",
+   "items": [
+    "60 g plain 2% Greek yogurt",
+    "4 g olive oil",
+    "5 g lemon juice",
+    "5 g rice vinegar",
+    "3 g garlic, crushed to a paste",
+    "2 g parsley, finely chopped",
+    "1 g sugar",
+    "⅛ tsp ground cumin",
+    "⅛ tsp chilli flakes",
+    "0.3 g fine salt for sauce",
+    "10–15 ml cold water; add only enough to pour"
+   ]
+  },
+  {
+   "group": "Crisp chickpeas & browned carrots — small side",
+   "items": [
+    "30 g cooked chickpeas, drained, no added salt",
+    "50 g carrot, finely diced",
+    "2 g olive oil",
+    "¼ tsp smoked paprika",
+    "¼ tsp ground cumin",
+    "¼ tsp garlic powder",
+    "0.2 g fine salt for side",
+    "3 g lemon juice, for carrots after roasting",
+    "1 g parsley, finely chopped"
+   ]
+  },
+  {
+   "group": "Freshness",
+   "items": [
+    "100 g tomato, finely diced",
+    "40 g iceberg lettuce, finely shredded and shortened"
+   ]
+  }
+ ],
+ "steps": [
+  "Heat oven to 220°C / 200°C fan. Dry chickpeas very well; leave on a towel while prepping. Finely dice tomato and carrot. Finely shred and shorten lettuce. Mince garlic and parsley. On a separate board, cut chicken into small chunks. Mix with its oil, lemon, garlic, spices and chicken salt. Refrigerate chicken for 20–30 minutes while the side roasts.",
+  "Toss chickpeas and carrots with their oil and side salt. Spread in separate areas on a metal tray. Roast chickpeas for 25–30 minutes; shake halfway. Carrots need about 20–25 minutes; remove when browned. For the final 5 minutes, toss both with the side cumin, smoked paprika and garlic powder. Return to oven. Finish carrots with lemon and parsley. Add crisp chickpeas just before serving; keep uncovered.",
+  "Rinse rice and drain well. Heat rice oil over medium-low. Stir in rice, cumin and turmeric for 1 minute. Add broth; use the packet liquid ratio. Taste the broth; add only the listed rice salt if needed. Bring to a boil. Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes. Fluff.",
+  "Crush sauce garlic with its salt. Whisk in yogurt, oil, lemon, vinegar, sugar, cumin, chilli and parsley. Add cold water a little at a time, only until pourable. Do not use extra water to increase the volume. Chill for 15 minutes. Stir and taste: garlicky, bright and savoury, with a little heat.",
+  "Heat a non-stick pan over medium-high. Add chicken in one uncrowded layer. Leave for 2–3 minutes to brown. Turn; cook for another 4–6 minutes. Lower heat if spices scorch. Check the thickest chicken reaches 74°C. Rest for 3 minutes; keep the pan juices.",
+  "Taste one bite of chicken, rice, salad and sauce together before plating. Plate rice with chicken and its juices. Add the fresh tomato and lettuce beside them. Drizzle some sauce; serve the rest alongside. Serve the small crisp side separately."
+ ],
+ "tl": {
+  "description": "Manok na may spices sa kaning niluto sa broth, kasama ang pinong salad, garlic-herb yogurt sauce at malutong na roasted chickpeas at carrots.",
+  "ingredients": [
+   {
+    "group": "Manok",
+    "items": [
+     "150 g halal chicken breast, hilaw, maliliit na chunks",
+     "5 g olive oil",
+     "5 g lemon juice",
+     "3 g bawang, tinadtad",
+     "½ tsp ground cumin",
+     "½ tsp ground coriander",
+     "¼ tsp sweet paprika",
+     "¼ tsp dried oregano",
+     "⅛ tsp black pepper",
+     "0.6 g pinong asin para sa manok"
+    ]
+   },
+   {
+    "group": "Dilaw na kanin sa sabaw",
+    "items": [
+     "35 g basmati rice, tuyo",
+     "80 ml low-sodium halal chicken broth, walang alcohol; sundin ang ratio sa pakete ng bigas",
+     "2 g olive oil",
+     "⅛ tsp turmeric",
+     "⅛ tsp ground cumin",
+     "0.2 g pinong asin para sa kanin; huwag idagdag kung sapat na ang alat ng sabaw"
+    ]
+   },
+   {
+    "group": "Garlic-herb sauce — walang mayo",
+    "items": [
+     "60 g plain 2% Greek yogurt",
+     "4 g olive oil",
+     "5 g lemon juice",
+     "5 g rice vinegar",
+     "3 g bawang, dinurog na paste",
+     "2 g parsley, pinong tinadtad",
+     "1 g asukal",
+     "⅛ tsp ground cumin",
+     "⅛ tsp chilli flakes",
+     "0.3 g pinong asin para sa sarsa",
+     "10–15 ml malamig na tubig; sapat lamang para maibuhos"
+    ]
+   },
+   {
+    "group": "Crispy chickpeas at browned carrots — maliit na side",
+    "items": [
+     "30 g lutong chickpeas, pinatulo, walang dagdag na asin",
+     "50 g carrot, pinong diced",
+     "2 g olive oil",
+     "¼ tsp smoked paprika",
+     "¼ tsp ground cumin",
+     "¼ tsp garlic powder",
+     "0.2 g pinong asin para sa side",
+     "3 g lemon juice, para sa carrot matapos i-roast",
+     "1 g parsley, pinong tinadtad"
+    ]
+   },
+   {
+    "group": "Sariwang gulay",
+    "items": [
+     "100 g kamatis, pinong diced",
+     "40 g iceberg lettuce, pinong shredded at pinaikli"
+    ]
+   }
+  ],
+  "steps": [
+   "Painitin ang oven sa 220°C / 200°C fan. Patuyuing mabuti ang chickpeas; ilagay sa tuwalya habang naghahanda. Pinong i-dice ang kamatis at carrot. Pinong i-shred at paikliin ang lettuce. Tadtarin ang bawang at parsley. Sa hiwalay na sangkalan, hiwain ang manok sa maliliit na chunks. Ihalo ang nakalaang mantika, lemon, bawang, spices at asin para sa manok. Ilagay ang manok sa refrigerator nang 20–30 minuto habang nagro-roast ang side.",
+   "Ihalo ang chickpeas at carrot sa nakalaang mantika at asin. Ikalat sa magkahiwalay na bahagi ng metal tray. I-roast ang chickpeas nang 25–30 minuto; alugin sa kalagitnaan. Mga 20–25 minuto ang carrot; alisin kapag browned na. Sa huling 5 minuto, ihalo ang nakalaang cumin, smoked paprika at garlic powder. Ibalik sa oven. Lagyan ng lemon at parsley ang carrot. Idagdag ang crispy chickpeas bago ihain; huwag takpan.",
+   "Hugasan at patuluing mabuti ang bigas. Painitin ang mantika para sa kanin sa katamtaman hanggang mahinang apoy. Igisa ang bigas, cumin at turmeric nang 1 minuto. Idagdag ang sabaw; sundin ang ratio sa pakete. Tikman ang sabaw; idagdag lamang ang nakalaang asin kung kailangan. Pakuluan. Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto. Buhaghagin.",
+   "Durugin ang bawang kasama ang asin para sa sarsa. Ihalo ang yogurt, mantika, lemon, suka, asukal, cumin, chilli at parsley. Unti-unting lagyan ng malamig na tubig hanggang maibuhos. Huwag dagdagan ng tubig para lang dumami. Palamigin nang 15 minuto. Haluin at tikman: malasa ang bawang, may asim at kaunting anghang.",
+   "Painitin ang non-stick pan sa katamtaman hanggang malakas na apoy. Ilagay ang manok sa isang layer na hindi siksikan. Hayaang mag-brown nang 2–3 minuto. Baligtarin; lutuin pa nang 4–6 minuto. Hinaan kung nasusunog ang spices. Tiyaking 74°C ang pinakamakapal na manok. Ipahinga nang 3 minuto; itabi ang katas sa kawali.",
+   "Tikman nang sabay ang kaunting manok, kanin, salad at sarsa bago ihain. Ihain ang kanin kasama ang manok at katas nito. Ilagay sa tabi ang sariwang kamatis at lettuce. Lagyan ng kaunting sarsa; ihain ang natira sa tabi. Ihiwalay ang maliit na crispy side."
+  ]
+ },
+ "visual": {
+  "subtitle": "Broth rice · punchy garlic sauce · crisp roasted side",
+  "hero": {
+   "src": "versions/media/a19fa6461ca35c007c22f3df.webp",
+   "alt": "Spiced chicken, broth rice, chopped salad and garlic-herb sauce; roasted chickpeas and carrots alongside.",
+   "caption": "Spiced chicken, broth rice, chopped salad and garlic-herb sauce; roasted chickpeas and carrots alongside."
+  },
+  "nutrients": [
+   {
+    "value": "≈610",
+    "label": "kcal"
+   },
+   {
+    "value": "50g",
+    "label": "protein"
+   },
+   {
+    "value": "57g",
+    "label": "carbs"
+   },
+   {
+    "value": "8g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep & season",
+    "bullets": [
+     "Heat oven to 220°C / 200°C fan. Dry chickpeas very well; leave on a towel while prepping.",
+     "Finely dice tomato and carrot. Finely shred and shorten lettuce. Mince garlic and parsley.",
+     "On a separate board, cut chicken into small chunks. Mix with its oil, lemon, garlic, spices and chicken salt.",
+     "Refrigerate chicken for 20–30 minutes while the side roasts."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/740b0164feeffd67d91b4d02.webp",
+     "alt": "Very finely shredded, cross-chopped lettuce and finely diced tomato beside a tablespoon for scale, with a small pile of garlic.",
+     "caption": "Cut guide · match these cuts."
+    }
+   },
+   {
+    "title": "Roast the chickpeas & carrots",
+    "bullets": [
+     "Toss chickpeas and carrots with their oil and side salt. Spread in separate areas on a metal tray.",
+     "Roast chickpeas for 25–30 minutes; shake halfway. Carrots need about 20–25 minutes; remove when browned.",
+     "For the final 5 minutes, toss both with the side cumin, smoked paprika and garlic powder. Return to oven.",
+     "Finish carrots with lemon and parsley. Add crisp chickpeas just before serving; keep uncovered."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/cfe5107678743e317b4a16fb.webp",
+     "alt": "Dry roasted chickpeas with browned skins and finely diced carrots on a spaced metal tray.",
+     "caption": "Browning guide: dry chickpeas and golden carrot edges. Do not blacken the spices."
+    }
+   },
+   {
+    "title": "Toast & cook the rice",
+    "bullets": [
+     "Rinse rice and drain well. Heat rice oil over medium-low.",
+     "Stir in rice, cumin and turmeric for 1 minute. Add broth; use the packet liquid ratio.",
+     "Taste the broth; add only the listed rice salt if needed. Bring to a boil.",
+     "Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes. Fluff."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Mix the garlic-herb sauce",
+    "bullets": [
+     "Crush sauce garlic with its salt. Whisk in yogurt, oil, lemon, vinegar, sugar, cumin, chilli and parsley.",
+     "Add cold water a little at a time, only until pourable. Do not use extra water to increase the volume.",
+     "Chill for 15 minutes. Stir and taste: garlicky, bright and savoury, with a little heat."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Brown the chicken",
+    "bullets": [
+     "Heat a non-stick pan over medium-high. Add chicken in one uncrowded layer.",
+     "Leave for 2–3 minutes to brown. Turn; cook for another 4–6 minutes. Lower heat if spices scorch.",
+     "Check the thickest chicken reaches 74°C. Rest for 3 minutes; keep the pan juices."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/76841e07eef22ed0fe1a0a96.webp",
+     "alt": "Bite-sized seasoned chicken pieces with golden brown edges in a skillet.",
+     "caption": "Browning guide · golden edges, not blackened spices. A thermometer must read 74°C in the thickest pieces."
+    }
+   },
+   {
+    "title": "Bring the bowl together",
+    "bullets": [
+     "Taste one bite of chicken, rice, salad and sauce together before plating.",
+     "Plate rice with chicken and its juices. Add the fresh tomato and lettuce beside them.",
+     "Drizzle some sauce; serve the rest alongside. Serve the small crisp side separately."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/a19fa6461ca35c007c22f3df.webp",
+     "alt": "Spiced chicken, broth rice, chopped salad and garlic-herb sauce; roasted chickpeas and carrots alongside.",
+     "caption": "Spiced chicken, broth rice, chopped salad and garlic-herb sauce; roasted chickpeas and carrots alongside."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "A balanced bowl",
+    "body": "150 g raw chicken, 35 g dry rice, 100 g tomato and 40 g fine lettuce."
+   },
+   {
+    "title": "Flavour, not more volume",
+    "body": "About 90 g garlic-herb sauce, without mayo. Small crisp side: 30 g chickpeas and 50 g carrots."
+   }
+  ],
+  "adjustment": "Salt is listed beside each component: up to 1.3 g added salt TOTAL, including optional rice salt. Use low-sodium broth; do not add a stock cube. Taste the finished components together.",
+  "basis": "Whole dinner estimate including all sauce, oil and side; about 21 g fat. Raw chicken/vegetable weights; dry rice. Generic USDA data and spice estimates. Low-sodium broth reference: USDA 171609; actual brand and dilution vary. Added salt up to 1.3 g is about 510 mg sodium, before sodium naturally in food and broth. Contains milk; check broth allergens. Rebuilt after tasting feedback; this version still needs a taste test.",
+  "nutritionCalculation": {
+   "units": "Generic estimates per 100 g; kcal, protein, carbohydrate, fat, fibre",
+   "rows": [
+    [
+     "Chicken breast raw",
+     150,
+     [
+      120,
+      22.5,
+      0,
+      2.62,
+      0
+     ]
+    ],
+    [
+     "Dry white rice",
+     35,
+     [
+      365,
+      7.13,
+      80,
+      0.66,
+      1.3
+     ]
+    ],
+    [
+     "Plain Greek yogurt 2%",
+     60,
+     [
+      73,
+      9.95,
+      3.94,
+      1.92,
+      0
+     ]
+    ],
+    [
+     "Chickpeas cooked without salt",
+     30,
+     [
+      164,
+      8.86,
+      27.42,
+      2.59,
+      7.6
+     ]
+    ],
+    [
+     "Carrot",
+     50,
+     [
+      41,
+      0.93,
+      9.58,
+      0.24,
+      2.8
+     ]
+    ],
+    [
+     "Tomato",
+     100,
+     [
+      18,
+      0.88,
+      3.89,
+      0.2,
+      1.2
+     ]
+    ],
+    [
+     "Iceberg",
+     40,
+     [
+      14,
+      0.9,
+      2.97,
+      0.14,
+      1.2
+     ]
+    ],
+    [
+     "Olive oil",
+     13,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Lemon juice",
+     13,
+     [
+      22,
+      0.35,
+      6.9,
+      0.24,
+      0.3
+     ]
+    ],
+    [
+     "Garlic",
+     6,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Parsley",
+     3,
+     [
+      36,
+      2.97,
+      6.33,
+      0.79,
+      3.3
+     ]
+    ],
+    [
+     "Chicken stock estimate",
+     80,
+     [
+      16,
+      2,
+      1.2,
+      0.6,
+      0
+     ]
+    ],
+    [
+     "Rice vinegar",
+     5,
+     [
+      18,
+      0,
+      0.04,
+      0,
+      0
+     ]
+    ],
+    [
+     "Sugar",
+     1,
+     [
+      387,
+      0,
+      100,
+      0,
+      0
+     ]
+    ],
+    [
+     "Garlic powder",
+     0.8,
+     [
+      331,
+      16.6,
+      72.7,
+      0.73,
+      9
+     ]
+    ],
+    [
+     "Mixed spices estimate",
+     6,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ]
+   ],
+   "totals": [
+    610.868,
+    49.5475,
+    57.0721,
+    20.75674,
+    7.951
+   ]
+  },
+  "tl": {
+   "subtitle": "Kanin sa sabaw · malasang garlic sauce · crispy roasted side",
+   "hero": {
+    "src": "versions/media/a19fa6461ca35c007c22f3df.webp",
+    "alt": "Manok na may spices, kanin sa broth, pinong salad at garlic-herb sauce; roasted chickpeas at carrots sa tabi.",
+    "caption": "Manok na may spices, kanin sa broth, pinong salad at garlic-herb sauce; roasted chickpeas at carrots sa tabi."
+   },
+   "nutrients": [
+    {
+     "value": "≈610",
+     "label": "kcal"
+    },
+    {
+     "value": "50g",
+     "label": "protein"
+    },
+    {
+     "value": "57g",
+     "label": "carbs"
+    },
+    {
+     "value": "8g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda at timplahan",
+     "bullets": [
+      "Painitin ang oven sa 220°C / 200°C fan. Patuyuing mabuti ang chickpeas; ilagay sa tuwalya habang naghahanda.",
+      "Pinong i-dice ang kamatis at carrot. Pinong i-shred at paikliin ang lettuce. Tadtarin ang bawang at parsley.",
+      "Sa hiwalay na sangkalan, hiwain ang manok sa maliliit na chunks. Ihalo ang nakalaang mantika, lemon, bawang, spices at asin para sa manok.",
+      "Ilagay ang manok sa refrigerator nang 20–30 minuto habang nagro-roast ang side."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/740b0164feeffd67d91b4d02.webp",
+      "alt": "Gabay sa pinong hiwa.",
+      "caption": "Gabay sa pinong hiwa."
+     }
+    },
+    {
+     "title": "I-roast ang chickpeas at carrots",
+     "bullets": [
+      "Ihalo ang chickpeas at carrot sa nakalaang mantika at asin. Ikalat sa magkahiwalay na bahagi ng metal tray.",
+      "I-roast ang chickpeas nang 25–30 minuto; alugin sa kalagitnaan. Mga 20–25 minuto ang carrot; alisin kapag browned na.",
+      "Sa huling 5 minuto, ihalo ang nakalaang cumin, smoked paprika at garlic powder. Ibalik sa oven.",
+      "Lagyan ng lemon at parsley ang carrot. Idagdag ang crispy chickpeas bago ihain; huwag takpan."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/cfe5107678743e317b4a16fb.webp",
+      "alt": "Tuyong roasted chickpeas at golden na gilid ng carrot. Huwag sunugin ang spices.",
+      "caption": "Tuyong roasted chickpeas at golden na gilid ng carrot. Huwag sunugin ang spices."
+     }
+    },
+    {
+     "title": "Igisa at lutuin ang kanin",
+     "bullets": [
+      "Hugasan at patuluing mabuti ang bigas. Painitin ang mantika para sa kanin sa katamtaman hanggang mahinang apoy.",
+      "Igisa ang bigas, cumin at turmeric nang 1 minuto. Idagdag ang sabaw; sundin ang ratio sa pakete.",
+      "Tikman ang sabaw; idagdag lamang ang nakalaang asin kung kailangan. Pakuluan.",
+      "Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto. Buhaghagin."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Haluin ang garlic-herb sauce",
+     "bullets": [
+      "Durugin ang bawang kasama ang asin para sa sarsa. Ihalo ang yogurt, mantika, lemon, suka, asukal, cumin, chilli at parsley.",
+      "Unti-unting lagyan ng malamig na tubig hanggang maibuhos. Huwag dagdagan ng tubig para lang dumami.",
+      "Palamigin nang 15 minuto. Haluin at tikman: malasa ang bawang, may asim at kaunting anghang."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-brown ang manok",
+     "bullets": [
+      "Painitin ang non-stick pan sa katamtaman hanggang malakas na apoy. Ilagay ang manok sa isang layer na hindi siksikan.",
+      "Hayaang mag-brown nang 2–3 minuto. Baligtarin; lutuin pa nang 4–6 minuto. Hinaan kung nasusunog ang spices.",
+      "Tiyaking 74°C ang pinakamakapal na manok. Ipahinga nang 3 minuto; itabi ang katas sa kawali."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/76841e07eef22ed0fe1a0a96.webp",
+      "alt": "Golden na manok; tiyaking 74°C.",
+      "caption": "Golden na manok; tiyaking 74°C."
+     }
+    },
+    {
+     "title": "Buuin ang hapunan",
+     "bullets": [
+      "Tikman nang sabay ang kaunting manok, kanin, salad at sarsa bago ihain.",
+      "Ihain ang kanin kasama ang manok at katas nito. Ilagay sa tabi ang sariwang kamatis at lettuce.",
+      "Lagyan ng kaunting sarsa; ihain ang natira sa tabi. Ihiwalay ang maliit na crispy side."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/a19fa6461ca35c007c22f3df.webp",
+      "alt": "Manok na may spices, kanin sa broth, pinong salad at garlic-herb sauce; roasted chickpeas at carrots sa tabi.",
+      "caption": "Manok na may spices, kanin sa broth, pinong salad at garlic-herb sauce; roasted chickpeas at carrots sa tabi."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Balanseng bowl",
+     "body": "150 g hilaw na manok, 35 g tuyong bigas, 100 g kamatis at 40 g pinong lettuce."
+    },
+    {
+     "title": "Lasa, hindi sobrang dami",
+     "body": "Mga 90 g garlic-herb sauce, walang mayo. Maliit na crispy side: 30 g chickpeas at 50 g carrot."
+    }
+   ],
+   "adjustment": "Nakalista ang asin sa bawat bahagi: hanggang 1.3 g dagdag na asin SA KABUUAN, kasama ang opsyonal na asin sa kanin. Low-sodium broth; huwag magdagdag ng stock cube. Tikman nang magkakasama ang mga bahagi.",
+   "basis": "Tantiya ng buong hapunan kasama lahat ng sarsa, mantika at side; mga 21 g fat. Hilaw na manok/gulay; tuyong bigas. Generic USDA data at tantiyang spices. Low-sodium broth: USDA 171609; depende sa brand at dilution. Hanggang 1.3 g dagdag na asin ay mga 510 mg sodium, bukod pa sa pagkain at sabaw. May gatas; tingnan ang broth allergens. Binago matapos ang feedback; kailangan pang tikman ang bersyong ito.",
+   "time": "40–45"
+  },
+  "time": "40–45",
+  "number": "01"
+ },
+ "approved": false,
+ "portionRevision": "tasted-portions-1",
+ "tasteRevision": "tasted-portions-1",
+ "revision": "v-ea0ba70407ba1daf"
+}

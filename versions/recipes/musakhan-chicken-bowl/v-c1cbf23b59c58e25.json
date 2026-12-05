@@ -1,0 +1,603 @@
+{
+ "id": "musakhan-chicken-bowl",
+ "collection": "Recipe collection",
+ "title": "Musakhan chicken bowl & tabbouleh",
+ "subtitle": "Sumac chicken · lemon-tahini sauce · separate fresh tabbouleh",
+ "category": "Chicken",
+ "cuisine": "Palestinian-inspired",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Sumac chicken · lemon-tahini sauce · separate fresh tabbouleh.",
+ "macro": "≈610 kcal | 49g P | 60g C | 21g F | 9g fibre",
+ "ingredients": [
+  {
+   "group": "Sumac chicken & rice",
+   "items": [
+    "170 g halal chicken breast, raw, bite-sized pieces",
+    "60 g onion, thin half-moons",
+    "35 g basmati rice, dry",
+    "80 ml low-sodium halal chicken stock, or rice packet ratio",
+    "3 g olive oil for chicken",
+    "3 g olive oil for onion",
+    "2 g olive oil for tabbouleh",
+    "2 g sumac for chicken",
+    "1 g sumac for onion",
+    "0.5 g ground allspice",
+    "0.3 g black pepper",
+    "0.4 g salt for chicken",
+    "0.2 g salt for onion",
+    "0.1 g salt for rice",
+    "0.15 g salt for sauce",
+    "0.15 g salt for tabbouleh"
+   ]
+  },
+  {
+   "group": "Lemon-tahini sauce",
+   "items": [
+    "12 g tahini",
+    "3 g garlic, finely grated",
+    "15 g lemon juice for sauce",
+    "25 ml cold water, plus a splash to loosen"
+   ]
+  },
+  {
+   "group": "Tabbouleh — serve separately",
+   "items": [
+    "15 g fine bulgur, dry",
+    "30 ml boiling water for bulgur, or packet ratio",
+    "40 g flat-leaf parsley leaves and tender stems, finely chopped",
+    "5 g mint leaves, finely chopped",
+    "80 g tomato, finely diced",
+    "40 g cucumber, finely diced",
+    "15 g lemon juice for tabbouleh"
+   ]
+  }
+ ],
+ "steps": [
+  "Wash and dry herbs and vegetables. Finely chop tabbouleh ingredients; slice onion thinly. On a separate board, cut chicken into bite-sized pieces. Toss with the chicken oil and sumac, allspice, pepper and chicken salt.",
+  "Rinse rice. Add stock and rice salt; cover and simmer on low 10–12 minutes. Rest covered 10 minutes off heat. Cover fine bulgur with boiling water for 15 minutes, or follow packet directions. Drain any excess; cool.",
+  "Heat a wide pan over medium-high. Sear chicken 6–8 minutes, turning, until golden and 74°C inside. Transfer to a clean plate. Lower heat. Add the onion oil, onion and onion salt; soften 8–10 minutes. Add a splash of water if catching. Stir in onion sumac and chicken; warm through.",
+  "Whisk tahini, garlic, sauce lemon juice, sauce salt and cold water until pourable. Toss cooled bulgur with parsley, mint, tomato and cucumber. Add tabbouleh lemon juice, tabbouleh oil and its salt.",
+  "Spoon rice into a bowl. Add chicken and onions; drizzle with tahini sauce. Serve parsley-forward tabbouleh in a separate small bowl."
+ ],
+ "tl": {
+  "description": "Sumac chicken · lemon-tahini sauce · hiwalay na sariwang tabbouleh.",
+  "ingredients": [
+   {
+    "group": "Sumac chicken at kanin",
+    "items": [
+     "170 g halal chicken breast, hilaw, maliliit na piraso",
+     "60 g sibuyas, manipis na kalahating bilog",
+     "35 g basmati rice, tuyo",
+     "80 ml low-sodium halal chicken stock, o ratio sa pakete ng bigas",
+     "3 g olive oil para sa manok",
+     "3 g olive oil para sa sibuyas",
+     "2 g olive oil para sa tabbouleh",
+     "2 g sumac para sa manok",
+     "1 g sumac para sa sibuyas",
+     "0.5 g ground allspice",
+     "0.3 g paminta",
+     "0.4 g asin para sa manok",
+     "0.2 g asin para sa sibuyas",
+     "0.1 g asin para sa kanin",
+     "0.15 g asin para sa sarsa",
+     "0.15 g asin para sa tabbouleh"
+    ]
+   },
+   {
+    "group": "Lemon-tahini sauce",
+    "items": [
+     "12 g tahini",
+     "3 g bawang, pinong ginadgad",
+     "15 g lemon juice para sa sarsa",
+     "25 ml malamig na tubig, dagdagan kung kailangan"
+    ]
+   },
+   {
+    "group": "Tabbouleh — ihain nang hiwalay",
+    "items": [
+     "15 g pinong bulgur, tuyo",
+     "30 ml kumukulong tubig para sa bulgur, o ratio sa pakete",
+     "40 g flat-leaf parsley at malalambot na tangkay, pinong tinadtad",
+     "5 g dahon ng mint, pinong tinadtad",
+     "80 g kamatis, pinong diced",
+     "40 g pipino, pinong diced",
+     "15 g lemon juice para sa tabbouleh"
+    ]
+   }
+  ],
+  "steps": [
+   "Hugasan at patuyuin ang herbs at gulay. Pinong tadtarin ang sangkap ng tabbouleh; hiwain nang manipis ang sibuyas. Sa hiwalay na sangkalan, hiwain ang manok sa maliliit na piraso. Ihalo ang mantika at sumac para sa manok, allspice, paminta at asin para sa manok.",
+   "Hugasan ang bigas. Idagdag ang stock at asin para sa kanin; takpan at lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip nang 10 minuto. Ibabad ang pinong bulgur sa kumukulong tubig nang 15 minuto, o sundin ang pakete. Salain ang sobrang tubig; palamigin.",
+   "Painitin ang malapad na kawali sa katamtaman hanggang malakas na apoy. I-sear ang manok nang 6–8 minuto, binabaligtad, hanggang golden at 74°C sa loob. Ilipat sa malinis na plato. Hinaan ang apoy. Idagdag ang mantika para sa sibuyas, sibuyas at asin nito; palambutin nang 8–10 minuto. Dagdagan ng kaunting tubig kung dumidikit. Idagdag ang sumac para sa sibuyas at manok; painitin nang mabuti.",
+   "Haluin ang tahini, bawang, lemon juice at asin para sa sarsa at malamig na tubig hanggang madaling ibuhos. Ihalo ang malamig na bulgur sa parsley, mint, kamatis at pipino. Idagdag ang lemon juice para sa tabbouleh, mantika para sa tabbouleh at asin nito.",
+   "Ilagay ang kanin sa mangkok. Idagdag ang manok at sibuyas; lagyan ng tahini sauce. Ihain ang tabbouleh na maraming parsley sa hiwalay na maliit na mangkok."
+  ]
+ },
+ "visual": {
+  "number": "17",
+  "time": "35–40",
+  "subtitle": "Sumac chicken · lemon-tahini sauce · separate fresh tabbouleh",
+  "hero": {
+   "src": "versions/media/babbd3585684ed7b597446f0.webp",
+   "alt": "Sumac chicken and rice with tahini sauce; tabbouleh in a separate bowl.",
+   "caption": "Sumac chicken and rice with tahini sauce; tabbouleh in a separate bowl."
+  },
+  "nutrients": [
+   {
+    "value": "≈610",
+    "label": "kcal"
+   },
+   {
+    "value": "49g",
+    "label": "protein"
+   },
+   {
+    "value": "60g",
+    "label": "carbs"
+   },
+   {
+    "value": "9g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep",
+    "bullets": [
+     "Wash and dry herbs and vegetables. Finely chop tabbouleh ingredients; slice onion thinly.",
+     "On a separate board, cut chicken into bite-sized pieces. Toss with the chicken oil and sumac, allspice, pepper and chicken salt."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/c54b8f70e4ef005631be688e.webp",
+     "alt": "Fine herbs and diced salad vegetables; a modest portion of sliced onion.",
+     "caption": "Fine herbs and diced salad vegetables; a modest portion of sliced onion."
+    }
+   },
+   {
+    "title": "Start rice & bulgur",
+    "bullets": [
+     "Rinse rice. Add stock and rice salt; cover and simmer on low 10–12 minutes. Rest covered 10 minutes off heat.",
+     "Cover fine bulgur with boiling water for 15 minutes, or follow packet directions. Drain any excess; cool."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Cook chicken & onions",
+    "bullets": [
+     "Heat a wide pan over medium-high. Sear chicken 6–8 minutes, turning, until golden and 74°C inside. Transfer to a clean plate.",
+     "Lower heat. Add the onion oil, onion and onion salt; soften 8–10 minutes. Add a splash of water if catching.",
+     "Stir in onion sumac and chicken; warm through."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/afb4a6b1e8585ccf4c9d1c71.webp",
+     "alt": "Golden sumac chicken with soft onions lightly coating the pieces.",
+     "caption": "Golden sumac chicken with soft onions lightly coating the pieces."
+    }
+   },
+   {
+    "title": "Mix sauce & tabbouleh",
+    "bullets": [
+     "Whisk tahini, garlic, sauce lemon juice, sauce salt and cold water until pourable.",
+     "Toss cooled bulgur with parsley, mint, tomato and cucumber. Add tabbouleh lemon juice, tabbouleh oil and its salt."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Serve",
+    "bullets": [
+     "Spoon rice into a bowl. Add chicken and onions; drizzle with tahini sauce.",
+     "Serve parsley-forward tabbouleh in a separate small bowl."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/babbd3585684ed7b597446f0.webp",
+     "alt": "Sumac chicken and rice with tahini sauce; tabbouleh in a separate bowl.",
+     "caption": "Sumac chicken and rice with tahini sauce; tabbouleh in a separate bowl."
+    }
+   }
+  ],
+  "components": [],
+  "adjustment": "",
+  "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 21 g. Contains sesame and wheat (bulgur). Brands and cooking yields vary. Not kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Generic estimates per100g: kcal, protein, carbohydrate, fat, fibre. All listed ingredients included; salt/water zero for these five metrics.",
+   "rows": [
+    [
+     "170 g halal chicken breast, raw, bite-sized pieces",
+     170,
+     [
+      120,
+      22.5,
+      0,
+      2.62,
+      0
+     ]
+    ],
+    [
+     "60 g onion, thin half-moons",
+     60,
+     [
+      40,
+      1.1,
+      9.34,
+      0.1,
+      1.7
+     ]
+    ],
+    [
+     "35 g basmati rice, dry",
+     35,
+     [
+      365,
+      7.13,
+      80,
+      0.66,
+      1.3
+     ]
+    ],
+    [
+     "80 ml low-sodium halal chicken stock, or rice packet ratio",
+     80,
+     [
+      5,
+      0.5,
+      0.3,
+      0.2,
+      0
+     ]
+    ],
+    [
+     "3 g olive oil for chicken",
+     3,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "3 g olive oil for onion",
+     3,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "2 g olive oil for tabbouleh",
+     2,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "2 g sumac for chicken",
+     2,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "1 g sumac for onion",
+     1,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "0.5 g ground allspice",
+     0.5,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "0.3 g black pepper",
+     0.3,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "0.4 g salt for chicken",
+     0.4,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "0.2 g salt for onion",
+     0.2,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "0.1 g salt for rice",
+     0.1,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "0.15 g salt for sauce",
+     0.15,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "0.15 g salt for tabbouleh",
+     0.15,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "12 g tahini",
+     12,
+     [
+      595,
+      17,
+      21.2,
+      53.8,
+      9.3
+     ]
+    ],
+    [
+     "3 g garlic, finely grated",
+     3,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "15 g lemon juice for sauce",
+     15,
+     [
+      22,
+      0.35,
+      6.9,
+      0.24,
+      0.3
+     ]
+    ],
+    [
+     "25 ml cold water, plus a splash to loosen",
+     25,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "15 g fine bulgur, dry",
+     15,
+     [
+      342,
+      12.29,
+      75.87,
+      1.33,
+      18.3
+     ]
+    ],
+    [
+     "30 ml boiling water for bulgur, or packet ratio",
+     30,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "40 g flat-leaf parsley leaves and tender stems, finely chopped",
+     40,
+     [
+      36,
+      2.97,
+      6.33,
+      0.79,
+      3.3
+     ]
+    ],
+    [
+     "5 g mint leaves, finely chopped",
+     5,
+     [
+      44,
+      3.29,
+      8.41,
+      0.73,
+      6.8
+     ]
+    ],
+    [
+     "80 g tomato, finely diced",
+     80,
+     [
+      18,
+      0.88,
+      3.89,
+      0.2,
+      1.2
+     ]
+    ],
+    [
+     "40 g cucumber, finely diced",
+     40,
+     [
+      15,
+      0.65,
+      3.63,
+      0.11,
+      0.5
+     ]
+    ],
+    [
+     "15 g lemon juice for tabbouleh",
+     15,
+     [
+      22,
+      0.35,
+      6.9,
+      0.24,
+      0.3
+     ]
+    ]
+   ],
+   "totals": [
+    612.64,
+    48.7573,
+    60.2468,
+    20.66,
+    9.449
+   ]
+  },
+  "tl": {
+   "subtitle": "Sumac chicken · lemon-tahini sauce · hiwalay na sariwang tabbouleh",
+   "hero": {
+    "src": "versions/media/babbd3585684ed7b597446f0.webp",
+    "alt": "Sumac chicken at kanin na may tahini sauce; tabbouleh sa hiwalay na mangkok.",
+    "caption": "Sumac chicken at kanin na may tahini sauce; tabbouleh sa hiwalay na mangkok."
+   },
+   "nutrients": [
+    {
+     "value": "≈610",
+     "label": "kcal"
+    },
+    {
+     "value": "49g",
+     "label": "protein"
+    },
+    {
+     "value": "60g",
+     "label": "carbs"
+    },
+    {
+     "value": "9g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda",
+     "bullets": [
+      "Hugasan at patuyuin ang herbs at gulay. Pinong tadtarin ang sangkap ng tabbouleh; hiwain nang manipis ang sibuyas.",
+      "Sa hiwalay na sangkalan, hiwain ang manok sa maliliit na piraso. Ihalo ang mantika at sumac para sa manok, allspice, paminta at asin para sa manok."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/c54b8f70e4ef005631be688e.webp",
+      "alt": "Pinong herbs at diced na gulay; katamtamang dami ng hiniwang sibuyas.",
+      "caption": "Pinong herbs at diced na gulay; katamtamang dami ng hiniwang sibuyas."
+     }
+    },
+    {
+     "title": "Isalang ang kanin at bulgur",
+     "bullets": [
+      "Hugasan ang bigas. Idagdag ang stock at asin para sa kanin; takpan at lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip nang 10 minuto.",
+      "Ibabad ang pinong bulgur sa kumukulong tubig nang 15 minuto, o sundin ang pakete. Salain ang sobrang tubig; palamigin."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Lutuin ang manok at sibuyas",
+     "bullets": [
+      "Painitin ang malapad na kawali sa katamtaman hanggang malakas na apoy. I-sear ang manok nang 6–8 minuto, binabaligtad, hanggang golden at 74°C sa loob. Ilipat sa malinis na plato.",
+      "Hinaan ang apoy. Idagdag ang mantika para sa sibuyas, sibuyas at asin nito; palambutin nang 8–10 minuto. Dagdagan ng kaunting tubig kung dumidikit.",
+      "Idagdag ang sumac para sa sibuyas at manok; painitin nang mabuti."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/afb4a6b1e8585ccf4c9d1c71.webp",
+      "alt": "Golden na sumac chicken na may katamtamang dami ng malambot na sibuyas.",
+      "caption": "Golden na sumac chicken na may katamtamang dami ng malambot na sibuyas."
+     }
+    },
+    {
+     "title": "Gawin ang sarsa at tabbouleh",
+     "bullets": [
+      "Haluin ang tahini, bawang, lemon juice at asin para sa sarsa at malamig na tubig hanggang madaling ibuhos.",
+      "Ihalo ang malamig na bulgur sa parsley, mint, kamatis at pipino. Idagdag ang lemon juice para sa tabbouleh, mantika para sa tabbouleh at asin nito."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Ihain",
+     "bullets": [
+      "Ilagay ang kanin sa mangkok. Idagdag ang manok at sibuyas; lagyan ng tahini sauce.",
+      "Ihain ang tabbouleh na maraming parsley sa hiwalay na maliit na mangkok."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/babbd3585684ed7b597446f0.webp",
+      "alt": "Sumac chicken at kanin na may tahini sauce; tabbouleh sa hiwalay na mangkok.",
+      "caption": "Sumac chicken at kanin na may tahini sauce; tabbouleh sa hiwalay na mangkok."
+     }
+    }
+   ],
+   "components": [],
+   "adjustment": "",
+   "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 21 g. Contains sesame and wheat (bulgur). Brands and cooking yields vary. Not kitchen-tested."
+  }
+ },
+ "revision": "v-c1cbf23b59c58e25"
+}

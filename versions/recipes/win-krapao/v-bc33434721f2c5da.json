@@ -1,0 +1,512 @@
+{
+ "id": "win-krapao",
+ "collection": "Recipe collection",
+ "title": "Kra Pao Gai",
+ "subtitle": "Holy basil chicken · jasmine rice · crisp fried egg",
+ "category": "Chicken",
+ "cuisine": "Thai",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Holy basil chicken · jasmine rice · crisp fried egg.",
+ "macro": "≈730 kcal | 59g P | 69g C | 23g F | 3g fibre",
+ "ingredients": [
+  {
+   "group": "Chicken & aromatics",
+   "items": [
+    "200 g halal chicken breast, finely chopped by hand",
+    "8 g neutral oil for wok",
+    "12 g garlic, roughly minced",
+    "6 g bird’s-eye chilli, minced; use less for milder heat",
+    "30 g shallot, minced",
+    "15 g holy basil leaves; Italian basil if unavailable"
+   ]
+  },
+  {
+   "group": "Sauce",
+   "items": [
+    "15 g halal oyster sauce",
+    "5 g halal fish sauce",
+    "3 g low-sodium soy sauce",
+    "2 g sugar",
+    "40 ml water"
+   ]
+  },
+  {
+   "group": "Rice",
+   "items": [
+    "60 g jasmine rice, dry",
+    "108 ml water for rice; use packet ratio if different"
+   ]
+  },
+  {
+   "group": "Egg & fresh side",
+   "items": [
+    "50 g egg without shell (1 large per serving); pasteurised for a runny yolk",
+    "4 g neutral oil for egg",
+    "150 g cucumber, thinly sliced",
+    "10 g lime juice",
+    "0.3 g salt TOTAL; for cucumber"
+   ]
+  }
+ ],
+ "steps": [
+  "Hand-chop chicken finely on a separate board; keep the pieces distinct. Crush garlic, chilli and shallot together. Pick basil leaves. Slice cucumber. Mix sauce ingredients with their water.",
+  "Rinse rice. Add its water; bring to a boil. Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes. Use the packet water ratio and time if different.",
+  "Heat wok oil over high heat. Fry chilli-garlic-shallot paste for 20 seconds. Add chicken. Spread out; sear, then stir-fry for 4–6 minutes. Add sauce; toss for 1–2 minutes until chicken reaches 74°C. Keep a little sauce in the pan. Turn off heat. Fold in basil until just wilted.",
+  "Heat the egg oil in a small non-stick pan. Crack in the egg. Fry for 2–4 minutes until the white is set and edges crisp. Use a pasteurised egg for a runny yolk; otherwise cook the yolk firm.",
+  "Toss cucumber with lime and its salt. Plate rice, all the basil chicken and sauce, then the egg. Serve cucumber alongside."
+ ],
+ "tl": {
+  "description": "Holy basil na manok · jasmine rice · crispy fried egg.",
+  "ingredients": [
+   {
+    "group": "Manok at aromatics",
+    "items": [
+     "200 g halal chicken breast, pinong tinadtad gamit ang kutsilyo",
+     "8 g neutral oil para sa wok",
+     "12 g bawang, tinadtad",
+     "6 g bird’s-eye chilli, tinadtad; bawasan para hindi gaanong maanghang",
+     "30 g shallot, tinadtad",
+     "15 g dahon ng holy basil; Italian basil kung wala"
+    ]
+   },
+   {
+    "group": "Sarsa",
+    "items": [
+     "15 g halal oyster sauce",
+     "5 g halal fish sauce",
+     "3 g low-sodium soy sauce",
+     "2 g asukal",
+     "40 ml tubig"
+    ]
+   },
+   {
+    "group": "Kanin",
+    "items": [
+     "60 g jasmine rice, timbang bago lutuin",
+     "108 ml tubig para sa kanin; sundin ang ratio sa pakete kung iba"
+    ]
+   },
+   {
+    "group": "Itlog at sariwang side",
+    "items": [
+     "50 g itlog na walang shell (1 large bawat serving); pasteurised kung malabnaw ang yolk",
+     "4 g neutral oil para sa itlog",
+     "150 g pipino, maninipis na hiwa",
+     "10 g lime juice",
+     "0.3 g asin SA KABUUAN; para sa pipino"
+    ]
+   }
+  ],
+  "steps": [
+   "Pinong tadtarin ang manok sa hiwalay na sangkalan; huwag gawing paste. Durugin nang magkakasama ang bawang, chilli at shallot. Pitasin ang dahon ng basil. Hiwain ang pipino. Paghaluin ang mga sangkap ng sarsa at tubig nito.",
+   "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan. Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto. Sundin ang ratio ng tubig at oras sa pakete kung iba.",
+   "Painitin ang mantika sa malakas na apoy. Igisa ang chilli-garlic-shallot paste nang 20 segundo. Idagdag ang manok. Ikalat; i-sear, saka igisa nang 4–6 minuto. Idagdag ang sarsa; haluin nang 1–2 minuto hanggang 74°C ang manok. Magtira ng kaunting sarsa sa kawali. Patayin ang apoy. Ihalo ang basil hanggang bahagyang malanta.",
+   "Painitin ang mantika para sa itlog sa maliit na non-stick pan. Ilagay ang itlog. Iprito nang 2–4 minuto hanggang luto ang puti at crispy ang gilid. Pasteurised na itlog para sa malabnaw na yolk; kung hindi, lutuin pati yolk.",
+   "Ihalo ang pipino sa lime at asin nito. Ihain ang kanin, buong basil chicken at sarsa, saka itlog. Ilagay sa tabi ang pipino."
+  ]
+ },
+ "visual": {
+  "subtitle": "Holy basil chicken · jasmine rice · crisp fried egg",
+  "number": "07",
+  "time": "30–35",
+  "hero": {
+   "src": "versions/media/a4ce492002fd989db79cfdb5.webp",
+   "alt": "Crisp egg over saucy basil chicken; cucumber alongside.",
+   "caption": "Crisp egg over saucy basil chicken; cucumber alongside."
+  },
+  "nutrients": [
+   {
+    "value": "≈730",
+    "label": "kcal"
+   },
+   {
+    "value": "59g",
+    "label": "protein"
+   },
+   {
+    "value": "69g",
+    "label": "carbs"
+   },
+   {
+    "value": "3g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep",
+    "bullets": [
+     "Hand-chop chicken finely on a separate board; keep the pieces distinct.",
+     "Crush garlic, chilli and shallot together. Pick basil leaves. Slice cucumber.",
+     "Mix sauce ingredients with their water."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/cd8dfb8da79e4d07149a00f5.webp",
+     "alt": "Hand-chopped chicken; rough chilli-garlic paste.",
+     "caption": "Hand-chopped chicken; rough chilli-garlic paste."
+    }
+   },
+   {
+    "title": "Cook the rice",
+    "bullets": [
+     "Rinse rice. Add its water; bring to a boil.",
+     "Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes.",
+     "Use the packet water ratio and time if different."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Wok the chicken",
+    "bullets": [
+     "Heat wok oil over high heat. Fry chilli-garlic-shallot paste for 20 seconds.",
+     "Add chicken. Spread out; sear, then stir-fry for 4–6 minutes.",
+     "Add sauce; toss for 1–2 minutes until chicken reaches 74°C. Keep a little sauce in the pan.",
+     "Turn off heat. Fold in basil until just wilted."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/43e303c231e9d558eb149a3b.webp",
+     "alt": "Browned chicken pieces; basil folded in at the end.",
+     "caption": "Browned chicken pieces; basil folded in at the end."
+    }
+   },
+   {
+    "title": "Fry the egg",
+    "bullets": [
+     "Heat the egg oil in a small non-stick pan. Crack in the egg.",
+     "Fry for 2–4 minutes until the white is set and edges crisp. Use a pasteurised egg for a runny yolk; otherwise cook the yolk firm."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Serve",
+    "bullets": [
+     "Toss cucumber with lime and its salt.",
+     "Plate rice, all the basil chicken and sauce, then the egg. Serve cucumber alongside."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/a4ce492002fd989db79cfdb5.webp",
+     "alt": "Crisp egg over saucy basil chicken; cucumber alongside.",
+     "caption": "Crisp egg over saucy basil chicken; cucumber alongside."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "The whole dinner",
+    "body": "Holy basil chicken · jasmine rice · crisp fried egg"
+   }
+  ],
+  "adjustment": "",
+  "basis": "Rounded estimates for the whole dinner: all sauce, oil, sides and toppings included. Raw meat and vegetable weights; grains weighed dry unless stated. Generic USDA food data and labelled estimates for brand-dependent ingredients; actual brands and yields vary. About 23 g fat. Contains egg, soy, wheat, fish, molluscs. Not yet kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Per 100 g: kcal, protein, carbohydrate, fat, fibre. Liquid estimates use 1 ml ≈ 1 g.",
+   "rows": [
+    [
+     "Chicken breast raw",
+     200,
+     [
+      120,
+      22.5,
+      0,
+      2.62,
+      0
+     ]
+    ],
+    [
+     "Neutral oil",
+     8,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Garlic",
+     12,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Chilli",
+     6,
+     [
+      40,
+      1.87,
+      8.81,
+      0.44,
+      1.5
+     ]
+    ],
+    [
+     "Shallot",
+     30,
+     [
+      72,
+      2.5,
+      16.8,
+      0.1,
+      3.2
+     ]
+    ],
+    [
+     "Basil",
+     15,
+     [
+      23,
+      3.15,
+      2.65,
+      0.64,
+      1.6
+     ]
+    ],
+    [
+     "Oyster sauce",
+     15,
+     [
+      51,
+      1.35,
+      10.9,
+      0.25,
+      0.3
+     ]
+    ],
+    [
+     "Fish sauce",
+     5,
+     [
+      35,
+      5.06,
+      3.64,
+      0.01,
+      0
+     ]
+    ],
+    [
+     "Soy sauce",
+     3,
+     [
+      57,
+      9.05,
+      5.59,
+      0.3,
+      0.7
+     ]
+    ],
+    [
+     "Sugar",
+     2,
+     [
+      387,
+      0,
+      100,
+      0,
+      0
+     ]
+    ],
+    [
+     "Water",
+     40,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Dry white rice",
+     60,
+     [
+      365,
+      7.13,
+      80,
+      0.66,
+      1.3
+     ]
+    ],
+    [
+     "Water",
+     108,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Egg",
+     50,
+     [
+      143,
+      12.6,
+      0.72,
+      9.51,
+      0
+     ]
+    ],
+    [
+     "Neutral oil",
+     4,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Cucumber",
+     150,
+     [
+      15,
+      0.65,
+      3.63,
+      0.11,
+      0.5
+     ]
+    ],
+    [
+     "Lime juice",
+     10,
+     [
+      25,
+      0.42,
+      8.42,
+      0.07,
+      0.4
+     ]
+    ],
+    [
+     "Salt",
+     0.3,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "totals": [
+    725.76,
+    59.4199,
+    68.565,
+    22.822400000000002,
+    3.178
+   ]
+  },
+  "tl": {
+   "subtitle": "Holy basil na manok · jasmine rice · crispy fried egg",
+   "hero": {
+    "src": "versions/media/a4ce492002fd989db79cfdb5.webp",
+    "alt": "Crispy na itlog sa masarsang basil chicken; pipino sa tabi.",
+    "caption": "Crispy na itlog sa masarsang basil chicken; pipino sa tabi."
+   },
+   "nutrients": [
+    {
+     "value": "≈730",
+     "label": "kcal"
+    },
+    {
+     "value": "59g",
+     "label": "protein"
+    },
+    {
+     "value": "69g",
+     "label": "carbs"
+    },
+    {
+     "value": "3g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda",
+     "bullets": [
+      "Pinong tadtarin ang manok sa hiwalay na sangkalan; huwag gawing paste.",
+      "Durugin nang magkakasama ang bawang, chilli at shallot. Pitasin ang dahon ng basil. Hiwain ang pipino.",
+      "Paghaluin ang mga sangkap ng sarsa at tubig nito."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/cd8dfb8da79e4d07149a00f5.webp",
+      "alt": "Tinadtad na manok; magaspang na chilli-garlic paste.",
+      "caption": "Tinadtad na manok; magaspang na chilli-garlic paste."
+     }
+    },
+    {
+     "title": "Lutuin ang kanin",
+     "bullets": [
+      "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan.",
+      "Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto.",
+      "Sundin ang ratio ng tubig at oras sa pakete kung iba."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Igisa ang manok",
+     "bullets": [
+      "Painitin ang mantika sa malakas na apoy. Igisa ang chilli-garlic-shallot paste nang 20 segundo.",
+      "Idagdag ang manok. Ikalat; i-sear, saka igisa nang 4–6 minuto.",
+      "Idagdag ang sarsa; haluin nang 1–2 minuto hanggang 74°C ang manok. Magtira ng kaunting sarsa sa kawali.",
+      "Patayin ang apoy. Ihalo ang basil hanggang bahagyang malanta."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/43e303c231e9d558eb149a3b.webp",
+      "alt": "Browned na manok; basil sa huling bahagi.",
+      "caption": "Browned na manok; basil sa huling bahagi."
+     }
+    },
+    {
+     "title": "Iprito ang itlog",
+     "bullets": [
+      "Painitin ang mantika para sa itlog sa maliit na non-stick pan. Ilagay ang itlog.",
+      "Iprito nang 2–4 minuto hanggang luto ang puti at crispy ang gilid. Pasteurised na itlog para sa malabnaw na yolk; kung hindi, lutuin pati yolk."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Ihain",
+     "bullets": [
+      "Ihalo ang pipino sa lime at asin nito.",
+      "Ihain ang kanin, buong basil chicken at sarsa, saka itlog. Ilagay sa tabi ang pipino."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/a4ce492002fd989db79cfdb5.webp",
+      "alt": "Crispy na itlog sa masarsang basil chicken; pipino sa tabi.",
+      "caption": "Crispy na itlog sa masarsang basil chicken; pipino sa tabi."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Buong hapunan",
+     "body": "Holy basil na manok · jasmine rice · crispy fried egg"
+    }
+   ],
+   "adjustment": "",
+   "basis": "Tantiyang nutrisyon ng buong hapunan: kasama lahat ng sarsa, mantika, side at toppings. Hilaw ang timbang ng karne at gulay; tuyong timbang ng grains maliban kung may ibang nakasulat. Generic USDA data at tantiya para sa mga sangkap na depende sa brand; nag-iiba ang aktuwal na resulta. Mga 23 g fat. May egg, soy, wheat, fish, molluscs. Hindi pa nasubukang lutuin at tikman."
+  }
+ },
+ "revision": "v-bc33434721f2c5da"
+}

@@ -1,0 +1,551 @@
+{
+ "id": "win-bulgogi",
+ "collection": "Recipe collection",
+ "title": "Bulgogi Chicken Lettuce Wraps",
+ "subtitle": "Pear-soy chicken · crisp lettuce · pickled cucumber · chilli drizzle",
+ "category": "Chicken",
+ "cuisine": "Korean",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Pear-soy chicken · crisp lettuce · pickled cucumber · chilli drizzle.",
+ "macro": "≈670 kcal | 59g P | 71g C | 16g F | 5g fibre",
+ "ingredients": [
+  {
+   "group": "Chicken & marinade",
+   "items": [
+    "220 g halal chicken breast, short thin slices across the grain",
+    "20 g low-sodium soy sauce",
+    "4 g toasted sesame oil",
+    "5 g garlic, minced",
+    "5 g ginger, grated",
+    "7 g honey",
+    "30 g Asian pear, grated",
+    "4 g neutral oil for searing",
+    "30 ml water for the pan"
+   ]
+  },
+  {
+   "group": "Rice",
+   "items": [
+    "50 g jasmine rice, dry",
+    "90 ml water for rice; use packet ratio if different"
+   ]
+  },
+  {
+   "group": "Wraps & pickle",
+   "items": [
+    "100 g butter lettuce leaves, left whole",
+    "150 g cucumber, thin half-moons",
+    "15 g rice vinegar",
+    "2 g sugar",
+    "0.5 g salt TOTAL; for pickle",
+    "15 g spring onion, finely sliced",
+    "3 g toasted sesame seeds"
+   ]
+  },
+  {
+   "group": "Chilli drizzle",
+   "items": [
+    "12 g halal alcohol-free gochujang",
+    "5 g rice vinegar",
+    "20 ml water"
+   ]
+  }
+ ],
+ "steps": [
+  "Wash lettuce and cucumber; dry lettuce. Slice cucumber and spring onion. Slice chicken across the grain on a separate board. Mix with soy, sesame oil, garlic, ginger, honey and pear. Refrigerate for 20–60 minutes.",
+  "Rinse rice. Add its water; bring to a boil. Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes. Use the packet water ratio and time if different.",
+  "Toss cucumber with its vinegar, sugar and salt. Leave 10 minutes. Whisk gochujang with its vinegar and water until pourable.",
+  "Heat neutral oil over medium-high. Lift chicken from marinade; sear in 2 batches for 3–4 minutes each. Return all chicken. Add remaining marinade and the pan water; bring to a full simmer. Cook for 2–3 minutes until chicken reaches 74°C and the marinade is cooked through. Keep the glaze loose.",
+  "Fill lettuce leaves with rice, chicken and cucumber. Spoon over all cooked glaze. Add spring onion and sesame. Serve the chilli drizzle and extra cucumber alongside."
+ ],
+ "tl": {
+  "description": "Pear-soy na manok · malutong na lettuce · pickled cucumber · chilli drizzle.",
+  "ingredients": [
+   {
+    "group": "Manok at marinade",
+    "items": [
+     "220 g halal chicken breast, maiikli at manipis na hiwa pahalang sa hibla",
+     "20 g low-sodium soy sauce",
+     "4 g toasted sesame oil",
+     "5 g bawang, tinadtad",
+     "5 g luya, gadgad",
+     "7 g honey",
+     "30 g Asian pear, gadgad",
+     "4 g neutral oil para sa pag-sear",
+     "30 ml tubig para sa kawali"
+    ]
+   },
+   {
+    "group": "Kanin",
+    "items": [
+     "50 g jasmine rice, timbang bago lutuin",
+     "90 ml tubig para sa kanin; sundin ang ratio sa pakete kung iba"
+    ]
+   },
+   {
+    "group": "Wraps at pickle",
+    "items": [
+     "100 g dahon ng butter lettuce, buo",
+     "150 g pipino, maninipis na half-moon",
+     "15 g rice vinegar",
+     "2 g asukal",
+     "0.5 g asin SA KABUUAN; para sa pickle",
+     "15 g spring onion, pinong hiniwa",
+     "3 g toasted sesame seeds"
+    ]
+   },
+   {
+    "group": "Chilli drizzle",
+    "items": [
+     "12 g halal alcohol-free gochujang",
+     "5 g rice vinegar",
+     "20 ml tubig"
+    ]
+   }
+  ],
+  "steps": [
+   "Hugasan ang lettuce at pipino; patuyuin ang lettuce. Hiwain ang pipino at spring onion. Hiwain ang manok pahalang sa hibla sa hiwalay na sangkalan. Ihalo sa soy, sesame oil, bawang, luya, honey at peras. Ilagay sa refrigerator nang 20–60 minuto.",
+   "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan. Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto. Sundin ang ratio ng tubig at oras sa pakete kung iba.",
+   "Ihalo ang pipino sa suka, asukal at asin nito. Ibabad nang 10 minuto. Haluin ang gochujang, suka at tubig nito hanggang madaling ibuhos.",
+   "Painitin ang neutral oil sa katamtaman hanggang malakas na apoy. Iahon ang manok mula sa marinade; i-sear sa 2 batch nang 3–4 minuto bawat isa. Ibalik lahat ng manok. Idagdag ang natirang marinade at tubig para sa kawali; pakuluin nang tuloy-tuloy. Lutuin nang 2–3 minuto hanggang 74°C ang manok at luto ang marinade. Panatilihing malabnaw ang glaze.",
+   "Lagyan ang lettuce ng kanin, manok at pipino. Ibuhos ang buong lutong glaze. Idagdag ang spring onion at sesame. Ihain sa tabi ang chilli drizzle at sobrang pipino."
+  ]
+ },
+ "visual": {
+  "subtitle": "Pear-soy chicken · crisp lettuce · pickled cucumber · chilli drizzle",
+  "number": "08",
+  "time": "35–40",
+  "hero": {
+   "src": "versions/media/97b522f52a6956702ff6cd06.webp",
+   "alt": "Fresh lettuce cups, glazed chicken and a pourable chilli sauce.",
+   "caption": "Fresh lettuce cups, glazed chicken and a pourable chilli sauce."
+  },
+  "nutrients": [
+   {
+    "value": "≈670",
+    "label": "kcal"
+   },
+   {
+    "value": "59g",
+    "label": "protein"
+   },
+   {
+    "value": "71g",
+    "label": "carbs"
+   },
+   {
+    "value": "5g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep & marinate",
+    "bullets": [
+     "Wash lettuce and cucumber; dry lettuce. Slice cucumber and spring onion.",
+     "Slice chicken across the grain on a separate board. Mix with soy, sesame oil, garlic, ginger, honey and pear.",
+     "Refrigerate for 20–60 minutes."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/975547df54d87b8b51267e64.webp",
+     "alt": "Whole leaves for wrapping; chicken sliced short and thin.",
+     "caption": "Whole leaves for wrapping; chicken sliced short and thin."
+    }
+   },
+   {
+    "title": "Cook the rice",
+    "bullets": [
+     "Rinse rice. Add its water; bring to a boil.",
+     "Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes.",
+     "Use the packet water ratio and time if different."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Pickle & drizzle",
+    "bullets": [
+     "Toss cucumber with its vinegar, sugar and salt. Leave 10 minutes.",
+     "Whisk gochujang with its vinegar and water until pourable."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Sear the chicken",
+    "bullets": [
+     "Heat neutral oil over medium-high. Lift chicken from marinade; sear in 2 batches for 3–4 minutes each.",
+     "Return all chicken. Add remaining marinade and the pan water; bring to a full simmer.",
+     "Cook for 2–3 minutes until chicken reaches 74°C and the marinade is cooked through. Keep the glaze loose."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/2e80b885936db87b2e40ec76.webp",
+     "alt": "Caramelised edges with a glossy pear-soy coating.",
+     "caption": "Caramelised edges with a glossy pear-soy coating."
+    }
+   },
+   {
+    "title": "Build the wraps",
+    "bullets": [
+     "Fill lettuce leaves with rice, chicken and cucumber. Spoon over all cooked glaze.",
+     "Add spring onion and sesame. Serve the chilli drizzle and extra cucumber alongside."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/97b522f52a6956702ff6cd06.webp",
+     "alt": "Fresh lettuce cups, glazed chicken and a pourable chilli sauce.",
+     "caption": "Fresh lettuce cups, glazed chicken and a pourable chilli sauce."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "The whole dinner",
+    "body": "Pear-soy chicken · crisp lettuce · pickled cucumber · chilli drizzle"
+   }
+  ],
+  "adjustment": "",
+  "basis": "Rounded estimates for the whole dinner: all sauce, oil, sides and toppings included. Raw meat and vegetable weights; grains weighed dry unless stated. Generic USDA food data and labelled estimates for brand-dependent ingredients; actual brands and yields vary. About 16 g fat. Contains soy, wheat, sesame. Not yet kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Per 100 g: kcal, protein, carbohydrate, fat, fibre. Liquid estimates use 1 ml ≈ 1 g.",
+   "rows": [
+    [
+     "Chicken breast raw",
+     220,
+     [
+      120,
+      22.5,
+      0,
+      2.62,
+      0
+     ]
+    ],
+    [
+     "Soy sauce",
+     20,
+     [
+      57,
+      9.05,
+      5.59,
+      0.3,
+      0.7
+     ]
+    ],
+    [
+     "Sesame oil",
+     4,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Garlic",
+     5,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Ginger",
+     5,
+     [
+      80,
+      1.82,
+      17.77,
+      0.75,
+      2
+     ]
+    ],
+    [
+     "Honey",
+     7,
+     [
+      304,
+      0.3,
+      82.4,
+      0,
+      0
+     ]
+    ],
+    [
+     "Pear",
+     30,
+     [
+      57,
+      0.36,
+      15.23,
+      0.14,
+      3.1
+     ]
+    ],
+    [
+     "Neutral oil",
+     4,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Water",
+     30,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Dry white rice",
+     50,
+     [
+      365,
+      7.13,
+      80,
+      0.66,
+      1.3
+     ]
+    ],
+    [
+     "Water",
+     90,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Butter lettuce",
+     100,
+     [
+      13,
+      1.35,
+      2.23,
+      0.22,
+      1.1
+     ]
+    ],
+    [
+     "Cucumber",
+     150,
+     [
+      15,
+      0.65,
+      3.63,
+      0.11,
+      0.5
+     ]
+    ],
+    [
+     "Rice vinegar",
+     15,
+     [
+      18,
+      0,
+      0.04,
+      0,
+      0
+     ]
+    ],
+    [
+     "Sugar",
+     2,
+     [
+      387,
+      0,
+      100,
+      0,
+      0
+     ]
+    ],
+    [
+     "Salt",
+     0.5,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Scallion",
+     15,
+     [
+      32,
+      1.83,
+      7.34,
+      0.19,
+      2.6
+     ]
+    ],
+    [
+     "Sesame seeds",
+     3,
+     [
+      573,
+      17.7,
+      23.4,
+      49.7,
+      11.8
+     ]
+    ],
+    [
+     "Gochujang estimate",
+     12,
+     [
+      210,
+      4,
+      45,
+      2,
+      3
+     ]
+    ],
+    [
+     "Rice vinegar",
+     5,
+     [
+      18,
+      0,
+      0.04,
+      0,
+      0
+     ]
+    ],
+    [
+     "Water",
+     20,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "totals": [
+    672.48,
+    59.0235,
+    70.88250000000001,
+    16.403,
+    4.8790000000000004
+   ]
+  },
+  "tl": {
+   "subtitle": "Pear-soy na manok · malutong na lettuce · pickled cucumber · chilli drizzle",
+   "hero": {
+    "src": "versions/media/97b522f52a6956702ff6cd06.webp",
+    "alt": "Sariwang lettuce cups, glazed chicken at malabnaw na chilli sauce.",
+    "caption": "Sariwang lettuce cups, glazed chicken at malabnaw na chilli sauce."
+   },
+   "nutrients": [
+    {
+     "value": "≈670",
+     "label": "kcal"
+    },
+    {
+     "value": "59g",
+     "label": "protein"
+    },
+    {
+     "value": "71g",
+     "label": "carbs"
+    },
+    {
+     "value": "5g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda at i-marinate",
+     "bullets": [
+      "Hugasan ang lettuce at pipino; patuyuin ang lettuce. Hiwain ang pipino at spring onion.",
+      "Hiwain ang manok pahalang sa hibla sa hiwalay na sangkalan. Ihalo sa soy, sesame oil, bawang, luya, honey at peras.",
+      "Ilagay sa refrigerator nang 20–60 minuto."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/975547df54d87b8b51267e64.webp",
+      "alt": "Buong dahon para sa wraps; maiikli at manipis na hiwa ng manok.",
+      "caption": "Buong dahon para sa wraps; maiikli at manipis na hiwa ng manok."
+     }
+    },
+    {
+     "title": "Lutuin ang kanin",
+     "bullets": [
+      "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan.",
+      "Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto.",
+      "Sundin ang ratio ng tubig at oras sa pakete kung iba."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Gawin ang pickle at drizzle",
+     "bullets": [
+      "Ihalo ang pipino sa suka, asukal at asin nito. Ibabad nang 10 minuto.",
+      "Haluin ang gochujang, suka at tubig nito hanggang madaling ibuhos."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-sear ang manok",
+     "bullets": [
+      "Painitin ang neutral oil sa katamtaman hanggang malakas na apoy. Iahon ang manok mula sa marinade; i-sear sa 2 batch nang 3–4 minuto bawat isa.",
+      "Ibalik lahat ng manok. Idagdag ang natirang marinade at tubig para sa kawali; pakuluin nang tuloy-tuloy.",
+      "Lutuin nang 2–3 minuto hanggang 74°C ang manok at luto ang marinade. Panatilihing malabnaw ang glaze."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/2e80b885936db87b2e40ec76.webp",
+      "alt": "Caramelised na gilid na may makintab na pear-soy coating.",
+      "caption": "Caramelised na gilid na may makintab na pear-soy coating."
+     }
+    },
+    {
+     "title": "Buuin ang wraps",
+     "bullets": [
+      "Lagyan ang lettuce ng kanin, manok at pipino. Ibuhos ang buong lutong glaze.",
+      "Idagdag ang spring onion at sesame. Ihain sa tabi ang chilli drizzle at sobrang pipino."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/97b522f52a6956702ff6cd06.webp",
+      "alt": "Sariwang lettuce cups, glazed chicken at malabnaw na chilli sauce.",
+      "caption": "Sariwang lettuce cups, glazed chicken at malabnaw na chilli sauce."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Buong hapunan",
+     "body": "Pear-soy na manok · malutong na lettuce · pickled cucumber · chilli drizzle"
+    }
+   ],
+   "adjustment": "",
+   "basis": "Tantiyang nutrisyon ng buong hapunan: kasama lahat ng sarsa, mantika, side at toppings. Hilaw ang timbang ng karne at gulay; tuyong timbang ng grains maliban kung may ibang nakasulat. Generic USDA data at tantiya para sa mga sangkap na depende sa brand; nag-iiba ang aktuwal na resulta. Mga 16 g fat. May soy, wheat, sesame. Hindi pa nasubukang lutuin at tikman.",
+   "timeNote": "Dagdag na 20 min pag-marinate"
+  },
+  "timeNote": "Plus 20 min marinating"
+ },
+ "revision": "v-f759aaf102127654"
+}

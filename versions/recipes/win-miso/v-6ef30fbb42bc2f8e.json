@@ -1,0 +1,523 @@
+{
+ "id": "win-miso",
+ "collection": "Recipe collection",
+ "title": "Miso-Glazed Salmon",
+ "subtitle": "Caramelised miso · roasted broccolini · sesame cucumber · rice",
+ "category": "Fish",
+ "cuisine": "Japanese",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Caramelised miso · roasted broccolini · sesame cucumber · rice.",
+ "macro": "≈860 kcal | 54g P | 71g C | 41g F | 7g fibre",
+ "ingredients": [
+  {
+   "group": "Salmon & glaze",
+   "items": [
+    "200 g salmon fillet, skin on",
+    "20 g halal alcohol-free white miso",
+    "6 g honey",
+    "5 g low-sodium soy sauce",
+    "3 g toasted sesame oil for glaze",
+    "8 g ginger, grated",
+    "40 ml water for glaze"
+   ]
+  },
+  {
+   "group": "Roasted broccolini",
+   "items": [
+    "150 g broccolini, short pieces, thick stems split lengthways",
+    "5 g neutral oil",
+    "5 g low-sodium soy sauce for broccolini"
+   ]
+  },
+  {
+   "group": "Rice",
+   "items": [
+    "50 g jasmine rice, dry",
+    "90 ml water for rice; use packet ratio if different"
+   ]
+  },
+  {
+   "group": "Sesame cucumber",
+   "items": [
+    "180 g cucumber, thin half-moons",
+    "10 g rice vinegar",
+    "2 g toasted sesame oil for cucumber",
+    "3 g toasted sesame seeds",
+    "1 g sugar",
+    "10 g spring onion, finely sliced",
+    "0.3 g salt TOTAL; for cucumber"
+   ]
+  }
+ ],
+ "steps": [
+  "Heat oven to 220°C / 200°C fan. Dry broccolini; shorten it and split thick stems. Thinly slice cucumber and scallion; grate ginger. Whisk miso, honey, glaze soy, sesame oil, ginger and water. Reserve half in a clean bowl.",
+  "Rinse rice. Add its water; bring to a boil. Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes. Use the packet water ratio and time if different.",
+  "Toss broccolini with neutral oil. Spread on a tray; roast for 5 minutes. Place salmon skin-side down beside it. Brush flesh with cooking half of glaze. Roast for 10–14 minutes more, until salmon reaches 63°C. Remove broccolini earlier if already browned and tender. For more colour, grill/broil for 1 minute, watching closely. Toss broccolini with its soy after roasting.",
+  "Toss cucumber with its vinegar, sesame oil, sesame seeds, sugar, scallion and salt.",
+  "Plate salmon glaze-side up with rice and roasted broccolini. Cucumber goes alongside. Serve the clean reserved miso sauce in a small bowl; thin with water if needed."
+ ],
+ "tl": {
+  "description": "Caramelised miso · roasted broccolini · sesame cucumber · kanin.",
+  "ingredients": [
+   {
+    "group": "Salmon at glaze",
+    "items": [
+     "200 g salmon fillet, may balat",
+     "20 g halal alcohol-free white miso",
+     "6 g honey",
+     "5 g low-sodium soy sauce",
+     "3 g toasted sesame oil para sa glaze",
+     "8 g luya, gadgad",
+     "40 ml tubig para sa glaze"
+    ]
+   },
+   {
+    "group": "Roasted broccolini",
+    "items": [
+     "150 g broccolini, maiikling piraso, makakapal na tangkay hinati nang pahaba",
+     "5 g neutral oil",
+     "5 g low-sodium soy sauce para sa broccolini"
+    ]
+   },
+   {
+    "group": "Kanin",
+    "items": [
+     "50 g jasmine rice, timbang bago lutuin",
+     "90 ml tubig para sa kanin; sundin ang ratio sa pakete kung iba"
+    ]
+   },
+   {
+    "group": "Sesame cucumber",
+    "items": [
+     "180 g pipino, maninipis na half-moon",
+     "10 g rice vinegar",
+     "2 g toasted sesame oil para sa pipino",
+     "3 g toasted sesame seeds",
+     "1 g asukal",
+     "10 g spring onion, pinong hiniwa",
+     "0.3 g asin SA KABUUAN; para sa pipino"
+    ]
+   }
+  ],
+  "steps": [
+   "Painitin ang oven sa 220°C / 200°C fan. Patuyuin ang broccolini; paikliin at hatiin ang makapal na tangkay. Manipis na hiwain ang pipino at scallion; gadgarin ang luya. Haluin ang miso, honey, soy para sa glaze, sesame oil, luya at tubig. Itabi ang kalahati sa malinis na mangkok.",
+   "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan. Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto. Sundin ang ratio ng tubig at oras sa pakete kung iba.",
+   "Ihalo ang broccolini sa neutral oil. Ikalat sa tray; i-roast nang 5 minuto. Ilagay ang salmon sa tabi, balat sa ilalim. Pahiran ang laman ng kalahati ng glaze para sa pagluluto. I-roast pa nang 10–14 minuto hanggang 63°C ang salmon. Iahon nang mas maaga ang broccolini kung browned at malambot na. Para mas browned, i-grill/broil nang 1 minuto habang binabantayan. Ihalo ang broccolini sa soy nito pagkatapos i-roast.",
+   "Ihalo ang pipino sa suka, sesame oil, sesame seeds, asukal, scallion at asin nito.",
+   "Ihain ang salmon na glaze ang nasa ibabaw, kasama ng kanin at roasted broccolini. Ilagay sa tabi ang pipino. Ihain ang malinis na tinabing miso sauce sa maliit na mangkok; dagdagan ng tubig kung kailangan."
+  ]
+ },
+ "visual": {
+  "subtitle": "Caramelised miso · roasted broccolini · sesame cucumber · rice",
+  "number": "15",
+  "time": "35–40",
+  "hero": {
+   "src": "versions/media/07f64277d0df1678fc0745e9.webp",
+   "alt": "Caramelised salmon, browned broccolini and crisp cucumber.",
+   "caption": "Caramelised salmon, browned broccolini and crisp cucumber."
+  },
+  "nutrients": [
+   {
+    "value": "≈860",
+    "label": "kcal"
+   },
+   {
+    "value": "54g",
+    "label": "protein"
+   },
+   {
+    "value": "71g",
+    "label": "carbs"
+   },
+   {
+    "value": "7g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep & split the glaze",
+    "bullets": [
+     "Heat oven to 220°C / 200°C fan. Dry broccolini; shorten it and split thick stems.",
+     "Thinly slice cucumber and scallion; grate ginger.",
+     "Whisk miso, honey, glaze soy, sesame oil, ginger and water. Reserve half in a clean bowl."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/b088b21eab7cae084c00aad2.webp",
+     "alt": "Split stems roast evenly; thin cucumber stays crisp.",
+     "caption": "Split stems roast evenly; thin cucumber stays crisp."
+    }
+   },
+   {
+    "title": "Cook the rice",
+    "bullets": [
+     "Rinse rice. Add its water; bring to a boil.",
+     "Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes.",
+     "Use the packet water ratio and time if different."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Roast with colour",
+    "bullets": [
+     "Toss broccolini with neutral oil. Spread on a tray; roast for 5 minutes.",
+     "Place salmon skin-side down beside it. Brush flesh with cooking half of glaze.",
+     "Roast for 10–14 minutes more, until salmon reaches 63°C. Remove broccolini earlier if already browned and tender.",
+     "For more colour, grill/broil for 1 minute, watching closely. Toss broccolini with its soy after roasting."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/8775c807789f0140125c1693.webp",
+     "alt": "Glazed flesh faces up; broccolini has browned edges.",
+     "caption": "Glazed flesh faces up; broccolini has browned edges."
+    }
+   },
+   {
+    "title": "Dress the cucumber",
+    "bullets": [
+     "Toss cucumber with its vinegar, sesame oil, sesame seeds, sugar, scallion and salt."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Serve",
+    "bullets": [
+     "Plate salmon glaze-side up with rice and roasted broccolini. Cucumber goes alongside.",
+     "Serve the clean reserved miso sauce in a small bowl; thin with water if needed."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/07f64277d0df1678fc0745e9.webp",
+     "alt": "Caramelised salmon, browned broccolini and crisp cucumber.",
+     "caption": "Caramelised salmon, browned broccolini and crisp cucumber."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "The whole dinner",
+    "body": "Caramelised miso · roasted broccolini · sesame cucumber · rice"
+   }
+  ],
+  "adjustment": "",
+  "basis": "Rounded estimates for the whole dinner: all sauce, oil, sides and toppings included. Raw meat and vegetable weights; grains weighed dry unless stated. Generic USDA food data and labelled estimates for brand-dependent ingredients; actual brands and yields vary. About 41 g fat. Contains fish, soy, wheat, sesame. Not yet kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Per 100 g: kcal, protein, carbohydrate, fat, fibre. Liquid estimates use 1 ml ≈ 1 g.",
+   "rows": [
+    [
+     "Salmon",
+     200,
+     [
+      208,
+      20.4,
+      0,
+      13.4,
+      0
+     ]
+    ],
+    [
+     "Miso",
+     20,
+     [
+      198,
+      12.8,
+      25.4,
+      6.01,
+      5.4
+     ]
+    ],
+    [
+     "Honey",
+     6,
+     [
+      304,
+      0.3,
+      82.4,
+      0,
+      0
+     ]
+    ],
+    [
+     "Soy sauce",
+     5,
+     [
+      57,
+      9.05,
+      5.59,
+      0.3,
+      0.7
+     ]
+    ],
+    [
+     "Sesame oil",
+     3,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Ginger",
+     8,
+     [
+      80,
+      1.82,
+      17.77,
+      0.75,
+      2
+     ]
+    ],
+    [
+     "Water",
+     40,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Broccoli",
+     150,
+     [
+      34,
+      2.82,
+      6.64,
+      0.37,
+      2.6
+     ]
+    ],
+    [
+     "Neutral oil",
+     5,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Soy sauce",
+     5,
+     [
+      57,
+      9.05,
+      5.59,
+      0.3,
+      0.7
+     ]
+    ],
+    [
+     "Dry white rice",
+     50,
+     [
+      365,
+      7.13,
+      80,
+      0.66,
+      1.3
+     ]
+    ],
+    [
+     "Water",
+     90,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Cucumber",
+     180,
+     [
+      15,
+      0.65,
+      3.63,
+      0.11,
+      0.5
+     ]
+    ],
+    [
+     "Rice vinegar",
+     10,
+     [
+      18,
+      0,
+      0.04,
+      0,
+      0
+     ]
+    ],
+    [
+     "Sesame oil",
+     2,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Sesame seeds",
+     3,
+     [
+      573,
+      17.7,
+      23.4,
+      49.7,
+      11.8
+     ]
+    ],
+    [
+     "Sugar",
+     1,
+     [
+      387,
+      0,
+      100,
+      0,
+      0
+     ]
+    ],
+    [
+     "Scallion",
+     10,
+     [
+      32,
+      1.83,
+      7.34,
+      0.19,
+      2.6
+     ]
+    ],
+    [
+     "Salt",
+     0.3,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "totals": [
+    860.9,
+    54.1076,
+    70.9386,
+    40.685,
+    7.374
+   ]
+  },
+  "tl": {
+   "subtitle": "Caramelised miso · roasted broccolini · sesame cucumber · kanin",
+   "hero": {
+    "src": "versions/media/07f64277d0df1678fc0745e9.webp",
+    "alt": "Caramelised na salmon, browned na broccolini at malutong na pipino.",
+    "caption": "Caramelised na salmon, browned na broccolini at malutong na pipino."
+   },
+   "nutrients": [
+    {
+     "value": "≈860",
+     "label": "kcal"
+    },
+    {
+     "value": "54g",
+     "label": "protein"
+    },
+    {
+     "value": "71g",
+     "label": "carbs"
+    },
+    {
+     "value": "7g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda at hatiin ang glaze",
+     "bullets": [
+      "Painitin ang oven sa 220°C / 200°C fan. Patuyuin ang broccolini; paikliin at hatiin ang makapal na tangkay.",
+      "Manipis na hiwain ang pipino at scallion; gadgarin ang luya.",
+      "Haluin ang miso, honey, soy para sa glaze, sesame oil, luya at tubig. Itabi ang kalahati sa malinis na mangkok."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/b088b21eab7cae084c00aad2.webp",
+      "alt": "Pantay maluto ang hinating tangkay; malutong ang manipis na pipino.",
+      "caption": "Pantay maluto ang hinating tangkay; malutong ang manipis na pipino."
+     }
+    },
+    {
+     "title": "Lutuin ang kanin",
+     "bullets": [
+      "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan.",
+      "Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto.",
+      "Sundin ang ratio ng tubig at oras sa pakete kung iba."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-roast hanggang browned",
+     "bullets": [
+      "Ihalo ang broccolini sa neutral oil. Ikalat sa tray; i-roast nang 5 minuto.",
+      "Ilagay ang salmon sa tabi, balat sa ilalim. Pahiran ang laman ng kalahati ng glaze para sa pagluluto.",
+      "I-roast pa nang 10–14 minuto hanggang 63°C ang salmon. Iahon nang mas maaga ang broccolini kung browned at malambot na.",
+      "Para mas browned, i-grill/broil nang 1 minuto habang binabantayan. Ihalo ang broccolini sa soy nito pagkatapos i-roast."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/8775c807789f0140125c1693.webp",
+      "alt": "Glazed na laman sa itaas; browned ang gilid ng broccolini.",
+      "caption": "Glazed na laman sa itaas; browned ang gilid ng broccolini."
+     }
+    },
+    {
+     "title": "Timplahan ang pipino",
+     "bullets": [
+      "Ihalo ang pipino sa suka, sesame oil, sesame seeds, asukal, scallion at asin nito."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Ihain",
+     "bullets": [
+      "Ihain ang salmon na glaze ang nasa ibabaw, kasama ng kanin at roasted broccolini. Ilagay sa tabi ang pipino.",
+      "Ihain ang malinis na tinabing miso sauce sa maliit na mangkok; dagdagan ng tubig kung kailangan."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/07f64277d0df1678fc0745e9.webp",
+      "alt": "Caramelised na salmon, browned na broccolini at malutong na pipino.",
+      "caption": "Caramelised na salmon, browned na broccolini at malutong na pipino."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Buong hapunan",
+     "body": "Caramelised miso · roasted broccolini · sesame cucumber · kanin"
+    }
+   ],
+   "adjustment": "",
+   "basis": "Tantiyang nutrisyon ng buong hapunan: kasama lahat ng sarsa, mantika, side at toppings. Hilaw ang timbang ng karne at gulay; tuyong timbang ng grains maliban kung may ibang nakasulat. Generic USDA data at tantiya para sa mga sangkap na depende sa brand; nag-iiba ang aktuwal na resulta. Mga 41 g fat. May fish, soy, wheat, sesame. Hindi pa nasubukang lutuin at tikman."
+  }
+ },
+ "revision": "v-6ef30fbb42bc2f8e"
+}

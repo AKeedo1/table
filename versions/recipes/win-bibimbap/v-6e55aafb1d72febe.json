@@ -1,0 +1,688 @@
+{
+ "id": "win-bibimbap",
+ "collection": "Recipe collection",
+ "title": "Korean Beef Bibimbap",
+ "subtitle": "Bulgogi beef · seared vegetables · fried egg · gochujang sauce",
+ "category": "Beef",
+ "cuisine": "Korean",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Bulgogi beef · seared vegetables · fried egg · gochujang sauce.",
+ "macro": "≈950 kcal | 68g P | 92g C | 36g F | 10g fibre",
+ "ingredients": [
+  {
+   "group": "Bulgogi beef",
+   "items": [
+    "200 g halal lean sirloin, thin short slices across the grain",
+    "15 g low-sodium soy sauce for beef",
+    "3 g toasted sesame oil for marinade",
+    "4 g brown sugar",
+    "15 g Asian pear, grated",
+    "5 g garlic, grated, for beef",
+    "5 g ginger, grated",
+    "3 g neutral oil for beef",
+    "15 g spring onion, finely sliced"
+   ]
+  },
+  {
+   "group": "Rice",
+   "items": [
+    "60 g jasmine rice, dry",
+    "108 ml water for rice; use packet ratio if different"
+   ]
+  },
+  {
+   "group": "Vegetables",
+   "items": [
+    "100 g baby spinach",
+    "60 g carrot, fine matchsticks",
+    "80 g bean sprouts, washed",
+    "70 g mushrooms, thinly sliced",
+    "6 g neutral oil, divided across vegetables",
+    "2 g toasted sesame oil, to finish vegetables",
+    "3 g garlic, minced, for vegetables",
+    "5 g low-sodium soy sauce for vegetables",
+    "0.3 g salt TOTAL; for vegetables"
+   ]
+  },
+  {
+   "group": "Gochujang sauce & toppings",
+   "items": [
+    "20 g halal alcohol-free gochujang",
+    "10 g rice vinegar",
+    "5 g honey",
+    "2 g toasted sesame oil for sauce",
+    "25 ml water",
+    "50 g egg without shell (1 large per serving); pasteurised for a runny yolk",
+    "3 g neutral oil for egg",
+    "30 g halal alcohol-free kimchi",
+    "1 g plain nori, finely shredded",
+    "3 g toasted sesame seeds"
+   ]
+  }
+ ],
+ "steps": [
+  "Slice beef thinly across the grain. Toss with its soy, sesame oil, sugar, pear, garlic and ginger; chill for 20–60 minutes. Wash and dry vegetables. Shred carrot; slice mushrooms and scallion. Mix gochujang, vinegar, honey, sauce sesame oil and water until pourable.",
+  "Rinse rice. Add its water; bring to a boil. Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes. Use the packet water ratio and time if different.",
+  "Use the vegetable neutral oil in a hot non-stick pan, cooking each vegetable separately. Carrot: sear for 2–3 minutes. Mushrooms: brown for 4–5 minutes. Sprouts: stir-fry for 4–6 minutes until thoroughly cooked and piping hot. Spinach: toss for 1–2 minutes until wilted. Divide minced garlic across the vegetables for their last 30 seconds. Finish with vegetable soy, sesame oil and salt.",
+  "Heat beef oil over medium-high. Sear beef in 2 small batches, turning, for 3–5 minutes. Add remaining marinade and a splash of water; simmer until cooked through. Check the thickest beef reaches 63°C; rest for at least 3 minutes.",
+  "Heat the egg oil in a small non-stick pan. Crack in the egg. Fry for 2–4 minutes until the white is set and edges crisp. Use a pasteurised egg for a runny yolk; otherwise cook the yolk firm.",
+  "Arrange rice, beef and vegetables in the bowl; include the pan juices. Add egg, kimchi, nori, spring onion and sesame seeds. Drizzle generously with sauce; serve the rest alongside."
+ ],
+ "tl": {
+  "description": "Bulgogi beef · seared vegetables · fried egg · gochujang sauce.",
+  "ingredients": [
+   {
+    "group": "Bulgogi beef",
+    "items": [
+     "200 g halal lean sirloin, manipis at maiikling hiwa pahalang sa hibla",
+     "15 g low-sodium soy sauce para sa beef",
+     "3 g toasted sesame oil para sa marinade",
+     "4 g brown sugar",
+     "15 g Asian pear, gadgad",
+     "5 g bawang, gadgad, para sa beef",
+     "5 g luya, gadgad",
+     "3 g neutral oil para sa beef",
+     "15 g spring onion, pinong hiniwa"
+    ]
+   },
+   {
+    "group": "Kanin",
+    "items": [
+     "60 g jasmine rice, timbang bago lutuin",
+     "108 ml tubig para sa kanin; sundin ang ratio sa pakete kung iba"
+    ]
+   },
+   {
+    "group": "Gulay",
+    "items": [
+     "100 g baby spinach",
+     "60 g carrot, pinong matchsticks",
+     "80 g bean sprouts, hinugasan",
+     "70 g mushrooms, maninipis na hiwa",
+     "6 g neutral oil, paghatiin sa gulay",
+     "2 g toasted sesame oil, panghuli sa gulay",
+     "3 g bawang, tinadtad, para sa gulay",
+     "5 g low-sodium soy sauce para sa gulay",
+     "0.3 g asin SA KABUUAN; para sa gulay"
+    ]
+   },
+   {
+    "group": "Gochujang sauce at toppings",
+    "items": [
+     "20 g halal alcohol-free gochujang",
+     "10 g rice vinegar",
+     "5 g honey",
+     "2 g toasted sesame oil para sa sarsa",
+     "25 ml tubig",
+     "50 g itlog na walang shell (1 large bawat serving); pasteurised kung malabnaw ang yolk",
+     "3 g neutral oil para sa itlog",
+     "30 g halal alcohol-free kimchi",
+     "1 g plain nori, pinong shredded",
+     "3 g toasted sesame seeds"
+    ]
+   }
+  ],
+  "steps": [
+   "Manipis na hiwain ang beef pahalang sa hibla. Ihalo sa soy, sesame oil, asukal, peras, bawang at luya nito; palamigin nang 20–60 minuto. Hugasan at patuyuin ang gulay. I-shred ang carrot; hiwain ang mushrooms at scallion. Haluin ang gochujang, suka, honey, sesame oil para sa sarsa at tubig hanggang madaling ibuhos.",
+   "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan. Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto. Sundin ang ratio ng tubig at oras sa pakete kung iba.",
+   "Gamitin ang neutral oil para sa gulay sa mainit na non-stick pan; lutuin nang hiwalay ang bawat gulay. Carrot: i-sear nang 2–3 minuto. Mushrooms: i-brown nang 4–5 minuto. Sprouts: igisa nang 4–6 minuto hanggang lubusang luto at mainit na mainit. Spinach: haluin nang 1–2 minuto hanggang malanta. Paghatiin ang tinadtad na bawang sa mga gulay sa huling 30 segundo. Tapusin sa soy, sesame oil at asin para sa gulay.",
+   "Painitin ang mantika para sa beef sa katamtaman hanggang malakas na apoy. I-sear ang beef sa 2 maliit na batch, binabaligtad, nang 3–5 minuto. Idagdag ang natitirang marinade at kaunting tubig; pakuluin nang marahan hanggang luto. Tiyaking 63°C ang pinakamakapal na beef; ipahinga nang hindi bababa sa 3 minuto.",
+   "Painitin ang mantika para sa itlog sa maliit na non-stick pan. Ilagay ang itlog. Iprito nang 2–4 minuto hanggang luto ang puti at crispy ang gilid. Pasteurised na itlog para sa malabnaw na yolk; kung hindi, lutuin pati yolk.",
+   "Ayusin sa bowl ang kanin, beef at gulay; isama ang katas sa kawali. Idagdag ang itlog, kimchi, nori, spring onion at sesame seeds. Buhusan ng maraming sarsa; ihain sa tabi ang natitira."
+  ]
+ },
+ "visual": {
+  "subtitle": "Bulgogi beef · seared vegetables · fried egg · gochujang sauce",
+  "number": "13",
+  "time": "40–45",
+  "hero": {
+   "src": "versions/media/d834ee834365031ea4ec7871.webp",
+   "alt": "A full bowl with seared vegetables and plenty of chilli sauce.",
+   "caption": "A full bowl with seared vegetables and plenty of chilli sauce."
+  },
+  "nutrients": [
+   {
+    "value": "≈950",
+    "label": "kcal"
+   },
+   {
+    "value": "68g",
+    "label": "protein"
+   },
+   {
+    "value": "92g",
+    "label": "carbs"
+   },
+   {
+    "value": "10g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep & marinate",
+    "bullets": [
+     "Slice beef thinly across the grain. Toss with its soy, sesame oil, sugar, pear, garlic and ginger; chill for 20–60 minutes.",
+     "Wash and dry vegetables. Shred carrot; slice mushrooms and scallion.",
+     "Mix gochujang, vinegar, honey, sauce sesame oil and water until pourable."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/12ff4fe7fcf5201d6268b753.webp",
+     "alt": "Thin beef slices and fine vegetables; keep each separate.",
+     "caption": "Thin beef slices and fine vegetables; keep each separate."
+    }
+   },
+   {
+    "title": "Cook the rice",
+    "bullets": [
+     "Rinse rice. Add its water; bring to a boil.",
+     "Cover; simmer on low for 10–12 minutes. Rest off heat, covered, for 10 minutes.",
+     "Use the packet water ratio and time if different."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Sear the vegetables",
+    "bullets": [
+     "Use the vegetable neutral oil in a hot non-stick pan, cooking each vegetable separately.",
+     "Carrot: sear for 2–3 minutes. Mushrooms: brown for 4–5 minutes.",
+     "Sprouts: stir-fry for 4–6 minutes until thoroughly cooked and piping hot. Spinach: toss for 1–2 minutes until wilted.",
+     "Divide minced garlic across the vegetables for their last 30 seconds. Finish with vegetable soy, sesame oil and salt."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/bc00e36ac6b4c1474e105666.webp",
+     "alt": "Seared carrots and mushrooms, wilted spinach, fully cooked sprouts.",
+     "caption": "Seared carrots and mushrooms, wilted spinach, fully cooked sprouts."
+    }
+   },
+   {
+    "title": "Cook the beef",
+    "bullets": [
+     "Heat beef oil over medium-high. Sear beef in 2 small batches, turning, for 3–5 minutes.",
+     "Add remaining marinade and a splash of water; simmer until cooked through. Check the thickest beef reaches 63°C; rest for at least 3 minutes."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Fry the egg",
+    "bullets": [
+     "Heat the egg oil in a small non-stick pan. Crack in the egg.",
+     "Fry for 2–4 minutes until the white is set and edges crisp. Use a pasteurised egg for a runny yolk; otherwise cook the yolk firm."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Build the bowl",
+    "bullets": [
+     "Arrange rice, beef and vegetables in the bowl; include the pan juices.",
+     "Add egg, kimchi, nori, spring onion and sesame seeds. Drizzle generously with sauce; serve the rest alongside."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/d834ee834365031ea4ec7871.webp",
+     "alt": "A full bowl with seared vegetables and plenty of chilli sauce.",
+     "caption": "A full bowl with seared vegetables and plenty of chilli sauce."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "The whole dinner",
+    "body": "Bulgogi beef · seared vegetables · fried egg · gochujang sauce"
+   }
+  ],
+  "adjustment": "",
+  "basis": "Rounded estimates for the whole dinner: all sauce, oil, sides and toppings included. Raw meat and vegetable weights; grains weighed dry unless stated. Generic USDA food data and labelled estimates for brand-dependent ingredients; actual brands and yields vary. About 36 g fat. Contains egg, soy, wheat, sesame; kimchi may contain fish or shellfish. Not yet kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Per 100 g: kcal, protein, carbohydrate, fat, fibre. Liquid estimates use 1 ml ≈ 1 g.",
+   "rows": [
+    [
+     "Beef sirloin",
+     200,
+     [
+      131,
+      22.1,
+      0,
+      4.08,
+      0
+     ]
+    ],
+    [
+     "Soy sauce",
+     15,
+     [
+      57,
+      9.05,
+      5.59,
+      0.3,
+      0.7
+     ]
+    ],
+    [
+     "Sesame oil",
+     3,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Sugar",
+     4,
+     [
+      387,
+      0,
+      100,
+      0,
+      0
+     ]
+    ],
+    [
+     "Pear",
+     15,
+     [
+      57,
+      0.36,
+      15.23,
+      0.14,
+      3.1
+     ]
+    ],
+    [
+     "Garlic",
+     5,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Ginger",
+     5,
+     [
+      80,
+      1.82,
+      17.77,
+      0.75,
+      2
+     ]
+    ],
+    [
+     "Neutral oil",
+     3,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Scallion",
+     15,
+     [
+      32,
+      1.83,
+      7.34,
+      0.19,
+      2.6
+     ]
+    ],
+    [
+     "Dry white rice",
+     60,
+     [
+      365,
+      7.13,
+      80,
+      0.66,
+      1.3
+     ]
+    ],
+    [
+     "Water",
+     108,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Spinach",
+     100,
+     [
+      23,
+      2.86,
+      3.63,
+      0.39,
+      2.2
+     ]
+    ],
+    [
+     "Carrot",
+     60,
+     [
+      41,
+      0.93,
+      9.58,
+      0.24,
+      2.8
+     ]
+    ],
+    [
+     "Bean sprouts",
+     80,
+     [
+      30,
+      3.04,
+      5.94,
+      0.18,
+      1.8
+     ]
+    ],
+    [
+     "Mushroom",
+     70,
+     [
+      22,
+      3.09,
+      3.26,
+      0.34,
+      1
+     ]
+    ],
+    [
+     "Neutral oil",
+     6,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Sesame oil",
+     2,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Garlic",
+     3,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Soy sauce",
+     5,
+     [
+      57,
+      9.05,
+      5.59,
+      0.3,
+      0.7
+     ]
+    ],
+    [
+     "Salt",
+     0.3,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Gochujang estimate",
+     20,
+     [
+      210,
+      4,
+      45,
+      2,
+      3
+     ]
+    ],
+    [
+     "Rice vinegar",
+     10,
+     [
+      18,
+      0,
+      0.04,
+      0,
+      0
+     ]
+    ],
+    [
+     "Honey",
+     5,
+     [
+      304,
+      0.3,
+      82.4,
+      0,
+      0
+     ]
+    ],
+    [
+     "Sesame oil",
+     2,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Water",
+     25,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Egg",
+     50,
+     [
+      143,
+      12.6,
+      0.72,
+      9.51,
+      0
+     ]
+    ],
+    [
+     "Neutral oil",
+     3,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Kimchi",
+     30,
+     [
+      15,
+      1.1,
+      2.4,
+      0.5,
+      1.6
+     ]
+    ],
+    [
+     "Nori estimate",
+     1,
+     [
+      300,
+      30,
+      40,
+      5,
+      30
+     ]
+    ],
+    [
+     "Sesame seeds",
+     3,
+     [
+      573,
+      17.7,
+      23.4,
+      49.7,
+      11.8
+     ]
+    ]
+   ],
+   "totals": [
+    947.3,
+    67.5053,
+    91.7548,
+    35.505,
+    9.797
+   ]
+  },
+  "tl": {
+   "subtitle": "Bulgogi beef · seared vegetables · fried egg · gochujang sauce",
+   "hero": {
+    "src": "versions/media/d834ee834365031ea4ec7871.webp",
+    "alt": "Punong bowl na may seared vegetables at maraming chilli sauce.",
+    "caption": "Punong bowl na may seared vegetables at maraming chilli sauce."
+   },
+   "nutrients": [
+    {
+     "value": "≈950",
+     "label": "kcal"
+    },
+    {
+     "value": "68g",
+     "label": "protein"
+    },
+    {
+     "value": "92g",
+     "label": "carbs"
+    },
+    {
+     "value": "10g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda at i-marinate",
+     "bullets": [
+      "Manipis na hiwain ang beef pahalang sa hibla. Ihalo sa soy, sesame oil, asukal, peras, bawang at luya nito; palamigin nang 20–60 minuto.",
+      "Hugasan at patuyuin ang gulay. I-shred ang carrot; hiwain ang mushrooms at scallion.",
+      "Haluin ang gochujang, suka, honey, sesame oil para sa sarsa at tubig hanggang madaling ibuhos."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/12ff4fe7fcf5201d6268b753.webp",
+      "alt": "Manipis na beef at pinong gulay; panatilihing hiwalay.",
+      "caption": "Manipis na beef at pinong gulay; panatilihing hiwalay."
+     }
+    },
+    {
+     "title": "Lutuin ang kanin",
+     "bullets": [
+      "Hugasan ang bigas. Idagdag ang tubig nito; pakuluan.",
+      "Takpan; lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto.",
+      "Sundin ang ratio ng tubig at oras sa pakete kung iba."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-sear ang gulay",
+     "bullets": [
+      "Gamitin ang neutral oil para sa gulay sa mainit na non-stick pan; lutuin nang hiwalay ang bawat gulay.",
+      "Carrot: i-sear nang 2–3 minuto. Mushrooms: i-brown nang 4–5 minuto.",
+      "Sprouts: igisa nang 4–6 minuto hanggang lubusang luto at mainit na mainit. Spinach: haluin nang 1–2 minuto hanggang malanta.",
+      "Paghatiin ang tinadtad na bawang sa mga gulay sa huling 30 segundo. Tapusin sa soy, sesame oil at asin para sa gulay."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/bc00e36ac6b4c1474e105666.webp",
+      "alt": "Seared carrot at mushrooms, wilted spinach, lubusang lutong sprouts.",
+      "caption": "Seared carrot at mushrooms, wilted spinach, lubusang lutong sprouts."
+     }
+    },
+    {
+     "title": "Lutuin ang beef",
+     "bullets": [
+      "Painitin ang mantika para sa beef sa katamtaman hanggang malakas na apoy. I-sear ang beef sa 2 maliit na batch, binabaligtad, nang 3–5 minuto.",
+      "Idagdag ang natitirang marinade at kaunting tubig; pakuluin nang marahan hanggang luto. Tiyaking 63°C ang pinakamakapal na beef; ipahinga nang hindi bababa sa 3 minuto."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Iprito ang itlog",
+     "bullets": [
+      "Painitin ang mantika para sa itlog sa maliit na non-stick pan. Ilagay ang itlog.",
+      "Iprito nang 2–4 minuto hanggang luto ang puti at crispy ang gilid. Pasteurised na itlog para sa malabnaw na yolk; kung hindi, lutuin pati yolk."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Buuin ang bowl",
+     "bullets": [
+      "Ayusin sa bowl ang kanin, beef at gulay; isama ang katas sa kawali.",
+      "Idagdag ang itlog, kimchi, nori, spring onion at sesame seeds. Buhusan ng maraming sarsa; ihain sa tabi ang natitira."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/d834ee834365031ea4ec7871.webp",
+      "alt": "Punong bowl na may seared vegetables at maraming chilli sauce.",
+      "caption": "Punong bowl na may seared vegetables at maraming chilli sauce."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Buong hapunan",
+     "body": "Bulgogi beef · seared vegetables · fried egg · gochujang sauce"
+    }
+   ],
+   "adjustment": "",
+   "basis": "Tantiyang nutrisyon ng buong hapunan: kasama lahat ng sarsa, mantika, side at toppings. Hilaw ang timbang ng karne at gulay; tuyong timbang ng grains maliban kung may ibang nakasulat. Generic USDA data at tantiya para sa mga sangkap na depende sa brand; nag-iiba ang aktuwal na resulta. Mga 36 g fat. May egg, soy, wheat, sesame; kimchi may contain fish or shellfish. Hindi pa nasubukang lutuin at tikman.",
+   "timeNote": "Dagdag na 20 min pag-marinate"
+  },
+  "timeNote": "Plus 20 min marinating"
+ },
+ "revision": "v-6e55aafb1d72febe"
+}

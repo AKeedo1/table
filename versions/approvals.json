@@ -1,0 +1,156 @@
+[
+ {
+  "recipe_id": "halal-cart-chicken",
+  "revision": "v-ea0ba70407ba1daf",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "curry-chicken",
+  "revision": "v-3e5d6ff7c16db63b",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "kofta-tomato",
+  "revision": "v-7981abc517f86dd1",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "pesto-chicken",
+  "revision": "v-fa24f929a62c03e0",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "ajiaco-chicken",
+  "revision": "v-7092e20bb69497f7",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "chicken-stroganoff",
+  "revision": "v-6982b5ee0540b038",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "musakhan-chicken-bowl",
+  "revision": "v-c1cbf23b59c58e25",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "chicken-tortilla-soup",
+  "revision": "v-84a5d26d5f958385",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "chicken-piccata",
+  "revision": "v-1d44bf2a8ccbcab2",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "cod-piccata",
+  "revision": "v-60603526ab894d93",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "blackened-hammour-tacos",
+  "revision": "v-170d77dca7a55054",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "chicken-dhansak",
+  "revision": "v-dcc1439994f5c53e",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "week9-thu",
+  "revision": "v-a332d3d34e32bad7",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "win-krapao",
+  "revision": "v-bc33434721f2c5da",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "win-bulgogi",
+  "revision": "v-f759aaf102127654",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "win-braised",
+  "revision": "v-ac9dfd43573f9df7",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "win-sichuan",
+  "revision": "v-90da44110c467097",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "win-aji",
+  "revision": "v-91f28f6e65710f37",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "win-souvlaki",
+  "revision": "v-2eed4ecacca7543c",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "win-bibimbap",
+  "revision": "v-6e55aafb1d72febe",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "win-teriyaki",
+  "revision": "v-6dfd34fede9a9739",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ },
+ {
+  "recipe_id": "win-miso",
+  "revision": "v-6ef30fbb42bc2f8e",
+  "approved_by": "Abdulla",
+  "approved_at": "2026-12-05T17:49:04.908Z",
+  "basis": "published-before-versioning (live 2026-12-05)"
+ }
+]

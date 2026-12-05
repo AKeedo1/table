@@ -1,0 +1,436 @@
+{
+ "id": "blackened-hammour-tacos",
+ "collection": "Recipe collection",
+ "title": "Blackened hammour tacos",
+ "subtitle": "Lime-garlic crema, crunchy slaw and smoky black beans",
+ "category": "Fish",
+ "cuisine": "Mexican-inspired",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Lime-garlic crema, crunchy slaw and smoky black beans.",
+ "macro": "≈540 kcal | 55g P | 55g C | 12g F | 13g fibre",
+ "ingredients": [
+  {
+   "group": "Fish and tortillas",
+   "items": [
+    "190 g raw skinless hammour fillet, pin bones removed",
+    "60 g small corn tortillas",
+    "2 g smoked paprika",
+    "1 g ground cumin",
+    "0.3 g ground black pepper",
+    "0.7 g salt TOTAL for fish",
+    "6 g olive oil"
+   ]
+  },
+  {
+   "group": "Slaw and crema",
+   "items": [
+    "60 g cabbage, finely shredded",
+    "8 g lime juice for slaw",
+    "65 g plain lactose-free Greek yogurt, 2% fat",
+    "8 g lime juice for crema",
+    "3 g fresh garlic, finely grated",
+    "4 g fresh coriander, chopped"
+   ]
+  },
+  {
+   "group": "Smoky beans",
+   "items": [
+    "75 g cooked black beans, rinsed and drained",
+    "0.5 g smoked paprika for beans",
+    "30 g water for beans"
+   ]
+  }
+ ],
+ "steps": [
+  "Toss cabbage with its lime juice and half the coriander. Leave crunchy. Stir yogurt, grated garlic, remaining coriander and crema lime juice together. Let stand while the fish cooks.",
+  "Simmer beans with their paprika and water for 5–7 minutes. Mash a spoonful against the pan and stir until the liquid coats the beans. Cover to keep warm.",
+  "Pat fish dry. Coat with cumin, fish paprika, black pepper and salt. Heat oil in a heavy pan over medium-high heat. Sear undisturbed for about 3 minutes until deep rusty brown. Turn, lower heat and cook until the thickest part reaches 63°C. Lift out and break into large flakes.",
+  "Warm tortillas in a dry pan for 20–30 seconds per side and wrap in a clean towel. Fill just before eating with slaw, fish and crema. Serve beans and extra crema alongside."
+ ],
+ "tl": {
+  "description": "Lime-garlic crema, malutong na repolyo at black beans.",
+  "ingredients": [
+   {
+    "group": "Isda at tortillas",
+    "items": [
+     "190 g hilaw na hammour fillet, walang balat at tinik",
+     "60 g maliliit na corn tortilla",
+     "2 g smoked paprika",
+     "1 g giniling na cumin",
+     "0.3 g durog na paminta",
+     "0.7 g asin SA KABUUAN para sa isda",
+     "6 g olive oil"
+    ]
+   },
+   {
+    "group": "Repolyo at crema",
+    "items": [
+     "60 g repolyo, hiniwa nang manipis",
+     "8 g katas ng dayap para sa repolyo",
+     "65 g plain lactose-free Greek yogurt, 2% fat",
+     "8 g katas ng dayap para sa crema",
+     "3 g sariwang bawang, pinong kinayod",
+     "4 g sariwang wansoy, tinadtad"
+    ]
+   },
+   {
+    "group": "Black beans",
+    "items": [
+     "75 g lutong black beans, binanlawan at pinatulo",
+     "0.5 g smoked paprika para sa beans",
+     "30 g tubig para sa beans"
+    ]
+   }
+  ],
+  "steps": [
+   "Ihalo ang repolyo sa katas ng dayap nito at kalahati ng wansoy. Panatilihing malutong. Haluin ang yogurt, bawang, natitirang wansoy at katas ng dayap para sa crema. Itabi habang niluluto ang isda.",
+   "Pakuluin nang mahina ang beans, paprika nito at tubig nang 5–7 minuto. Durugin ang isang kutsarang beans sa gilid ng kawali at haluin hanggang kumapit ang sarsa. Takpan.",
+   "Patuyuin ang isda. Pahiran ng cumin, paprika para sa isda, paminta at asin. Painitin ang mantika sa makapal na kawali sa katamtamang lakas ng apoy. I-sear nang mga 3 minuto nang hindi ginagalaw hanggang matingkad na kayumanggi. Baligtarin, hinaan ang apoy at lutuin hanggang 63°C ang pinakamakapal na bahagi. Hanguin at hatiin sa malalaking piraso.",
+   "Painitin ang tortillas sa tuyong kawali nang 20–30 segundo bawat panig at balutin sa malinis na tuwalya. Lagyan ng repolyo, isda at crema bago kainin. Ihain sa tabi ang beans at natitirang crema."
+  ]
+ },
+ "visual": {
+  "number": "21",
+  "time": "30–35",
+  "subtitle": "Lime-garlic crema, crunchy slaw and smoky black beans",
+  "hero": {
+   "src": "versions/media/74015d38dc4d426a0c7a59e7.webp",
+   "alt": "Fill the warm tortillas and serve beans and extra crema alongside.",
+   "caption": "Fill the warm tortillas and serve beans and extra crema alongside."
+  },
+  "nutrients": [
+   {
+    "value": "≈540",
+    "label": "kcal"
+   },
+   {
+    "value": "55g",
+    "label": "protein"
+   },
+   {
+    "value": "55g",
+    "label": "carbs"
+   },
+   {
+    "value": "13g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Mix the cold toppings",
+    "bullets": [
+     "Toss cabbage with its lime juice and half the coriander. Leave crunchy.",
+     "Stir yogurt, grated garlic, remaining coriander and crema lime juice together. Let stand while the fish cooks."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/ea6057eabaee20a6d5e66362.webp",
+     "alt": "Finely shredded cabbage beside the crema ingredients.",
+     "caption": "Finely shredded cabbage beside the crema ingredients."
+    }
+   },
+   {
+    "title": "Simmer the beans",
+    "bullets": [
+     "Simmer beans with their paprika and water for 5–7 minutes. Mash a spoonful against the pan and stir until the liquid coats the beans. Cover to keep warm."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Blacken the hammour",
+    "bullets": [
+     "Pat fish dry. Coat with cumin, fish paprika, black pepper and salt. Heat oil in a heavy pan over medium-high heat.",
+     "Sear undisturbed for about 3 minutes until deep rusty brown. Turn, lower heat and cook until the thickest part reaches 63°C. Lift out and break into large flakes."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/e3d21c62309b668766456d01.webp",
+     "alt": "Deep rusty-brown spice crust on the hammour.",
+     "caption": "Deep rusty-brown spice crust on the hammour."
+    }
+   },
+   {
+    "title": "Warm and serve",
+    "bullets": [
+     "Warm tortillas in a dry pan for 20–30 seconds per side and wrap in a clean towel. Fill just before eating with slaw, fish and crema. Serve beans and extra crema alongside."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/74015d38dc4d426a0c7a59e7.webp",
+     "alt": "Fill the warm tortillas and serve beans and extra crema alongside.",
+     "caption": "Fill the warm tortillas and serve beans and extra crema alongside."
+    }
+   }
+  ],
+  "components": [],
+  "adjustment": "",
+  "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 12 g. Contains fish and milk. Brands and cooking yields vary. Not kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Generic estimates per100g: kcal, protein, carbohydrate, fat, fibre. All listed ingredients included; salt/water zero for these five metrics.",
+   "rows": [
+    [
+     "190 g raw skinless hammour fillet, pin bones removed",
+     190,
+     [
+      92,
+      19.38,
+      0,
+      1.02,
+      0
+     ]
+    ],
+    [
+     "60 g small corn tortillas",
+     60,
+     [
+      218,
+      5.7,
+      44.6,
+      2.85,
+      6.3
+     ]
+    ],
+    [
+     "2 g smoked paprika",
+     2,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "1 g ground cumin",
+     1,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "0.3 g ground black pepper",
+     0.3,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "0.7 g salt TOTAL for fish",
+     0.7,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "6 g olive oil",
+     6,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "60 g cabbage, finely shredded",
+     60,
+     [
+      25,
+      1.28,
+      5.8,
+      0.1,
+      2.5
+     ]
+    ],
+    [
+     "8 g lime juice for slaw",
+     8,
+     [
+      25,
+      0.42,
+      8.42,
+      0.07,
+      0.4
+     ]
+    ],
+    [
+     "65 g plain lactose-free Greek yogurt, 2% fat",
+     65,
+     [
+      73,
+      9.95,
+      3.94,
+      1.92,
+      0
+     ]
+    ],
+    [
+     "8 g lime juice for crema",
+     8,
+     [
+      25,
+      0.42,
+      8.42,
+      0.07,
+      0.4
+     ]
+    ],
+    [
+     "3 g fresh garlic, finely grated",
+     3,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "4 g fresh coriander, chopped",
+     4,
+     [
+      23,
+      2.13,
+      3.67,
+      0.52,
+      2.8
+     ]
+    ],
+    [
+     "75 g cooked black beans, rinsed and drained",
+     75,
+     [
+      132,
+      8.86,
+      23.71,
+      0.54,
+      8.7
+     ]
+    ],
+    [
+     "0.5 g smoked paprika for beans",
+     0.5,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "30 g water for beans",
+     30,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "totals": [
+    540.88,
+    54.921699999999994,
+    54.969300000000004,
+    11.864,
+    13.184
+   ]
+  },
+  "tl": {
+   "subtitle": "Lime-garlic crema, malutong na repolyo at black beans",
+   "hero": {
+    "src": "versions/media/74015d38dc4d426a0c7a59e7.webp",
+    "alt": "Lagyan ng palaman ang mainit na tortillas at ihain sa tabi ang beans at dagdag na crema.",
+    "caption": "Lagyan ng palaman ang mainit na tortillas at ihain sa tabi ang beans at dagdag na crema."
+   },
+   "nutrients": [
+    {
+     "value": "≈540",
+     "label": "kcal"
+    },
+    {
+     "value": "55g",
+     "label": "protein"
+    },
+    {
+     "value": "55g",
+     "label": "carbs"
+    },
+    {
+     "value": "13g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda ang mga topping",
+     "bullets": [
+      "Ihalo ang repolyo sa katas ng dayap nito at kalahati ng wansoy. Panatilihing malutong.",
+      "Haluin ang yogurt, bawang, natitirang wansoy at katas ng dayap para sa crema. Itabi habang niluluto ang isda."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/ea6057eabaee20a6d5e66362.webp",
+      "alt": "Pinong hiniwang repolyo at mga sangkap ng crema.",
+      "caption": "Pinong hiniwang repolyo at mga sangkap ng crema."
+     }
+    },
+    {
+     "title": "Lutuin ang beans",
+     "bullets": [
+      "Pakuluin nang mahina ang beans, paprika nito at tubig nang 5–7 minuto. Durugin ang isang kutsarang beans sa gilid ng kawali at haluin hanggang kumapit ang sarsa. Takpan."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-sear ang hammour",
+     "bullets": [
+      "Patuyuin ang isda. Pahiran ng cumin, paprika para sa isda, paminta at asin. Painitin ang mantika sa makapal na kawali sa katamtamang lakas ng apoy.",
+      "I-sear nang mga 3 minuto nang hindi ginagalaw hanggang matingkad na kayumanggi. Baligtarin, hinaan ang apoy at lutuin hanggang 63°C ang pinakamakapal na bahagi. Hanguin at hatiin sa malalaking piraso."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/e3d21c62309b668766456d01.webp",
+      "alt": "Mapulang kayumangging crust ng pampalasa sa hammour.",
+      "caption": "Mapulang kayumangging crust ng pampalasa sa hammour."
+     }
+    },
+    {
+     "title": "Painitin at ihain",
+     "bullets": [
+      "Painitin ang tortillas sa tuyong kawali nang 20–30 segundo bawat panig at balutin sa malinis na tuwalya. Lagyan ng repolyo, isda at crema bago kainin. Ihain sa tabi ang beans at natitirang crema."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/74015d38dc4d426a0c7a59e7.webp",
+      "alt": "Lagyan ng palaman ang mainit na tortillas at ihain sa tabi ang beans at dagdag na crema.",
+      "caption": "Lagyan ng palaman ang mainit na tortillas at ihain sa tabi ang beans at dagdag na crema."
+     }
+    }
+   ],
+   "components": [],
+   "adjustment": "",
+   "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 12 g. Contains fish and milk. Brands and cooking yields vary. Not kitchen-tested."
+  }
+ },
+ "revision": "v-170d77dca7a55054"
+}

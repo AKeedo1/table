@@ -1,0 +1,26 @@
+{
+ "recipes": {
+  "halal-cart-chicken": "v-ea0ba70407ba1daf",
+  "curry-chicken": "v-3e5d6ff7c16db63b",
+  "kofta-tomato": "v-7981abc517f86dd1",
+  "pesto-chicken": "v-fa24f929a62c03e0",
+  "ajiaco-chicken": "v-7092e20bb69497f7",
+  "chicken-stroganoff": "v-6982b5ee0540b038",
+  "musakhan-chicken-bowl": "v-c1cbf23b59c58e25",
+  "chicken-tortilla-soup": "v-84a5d26d5f958385",
+  "chicken-piccata": "v-1d44bf2a8ccbcab2",
+  "cod-piccata": "v-60603526ab894d93",
+  "blackened-hammour-tacos": "v-170d77dca7a55054",
+  "chicken-dhansak": "v-dcc1439994f5c53e",
+  "week9-thu": "v-a332d3d34e32bad7",
+  "win-krapao": "v-bc33434721f2c5da",
+  "win-bulgogi": "v-f759aaf102127654",
+  "win-braised": "v-ac9dfd43573f9df7",
+  "win-sichuan": "v-90da44110c467097",
+  "win-aji": "v-91f28f6e65710f37",
+  "win-souvlaki": "v-2eed4ecacca7543c",
+  "win-bibimbap": "v-6e55aafb1d72febe",
+  "win-teriyaki": "v-6dfd34fede9a9739",
+  "win-miso": "v-6ef30fbb42bc2f8e"
+ }
+}

@@ -1,0 +1,454 @@
+{
+ "id": "curry-chicken",
+ "collection": "Dinner trials",
+ "category": "Chicken",
+ "cuisine": "Indian",
+ "title": "Saucy chicken curry & rice",
+ "subtitle": "Tomato-ginger gravy · green beans in the curry",
+ "serves": "1 Serving",
+ "macro": "≈520 kcal | 46g P | 57g C | 12g F | 7g fibre",
+ "description": "Chicken and green beans in a fragrant tomato-ginger curry, finished with yogurt and lemon. Basmati rice alongside.",
+ "approved": false,
+ "ingredients": [
+  {
+   "group": "Chicken & vegetables",
+   "items": [
+    "150 g halal chicken breast, raw, skinless",
+    "112.5 g green beans, trimmed and cut short",
+    "112.5 g tomato, finely diced",
+    "60 g onion, finely diced",
+    "6 g ginger, finely minced",
+    "4.5 g garlic, finely minced"
+   ]
+  },
+  {
+   "group": "Gravy & seasoning",
+   "items": [
+    "6 g olive oil",
+    "45 g plain 2% Greek yogurt",
+    "150 ml water, plus a splash if needed",
+    "¾ tsp ground coriander",
+    "⅜ tsp ground cumin",
+    "⅜ tsp garam masala",
+    "scant ¼ tsp turmeric",
+    "scant ¼ tsp mild chilli powder",
+    "7.5 g lemon juice",
+    "3.75 g coriander leaves, chopped",
+    "0.75 g salt TOTAL, divided across curry and rice"
+   ]
+  },
+  {
+   "group": "Rice",
+   "items": [
+    "40 g basmati rice, dry weight",
+    "90 ml water, or packet ratio"
+   ]
+  }
+ ],
+ "steps": [
+  "Wash the vegetables. Finely dice onion and tomato. Trim and cut green beans short. Mince ginger and garlic. Cut chicken into bite-sized chunks on a separate board.",
+  "Rinse rice. Add its water and a little of the salt. Bring to a boil; cover and simmer on low for 10–12 minutes. Rest covered, off the heat, for 10 minutes. Follow packet ratios if different.",
+  "Heat oil over medium. Soften onion for 7–8 minutes. Add ginger and garlic; stir for 1 minute. Add cumin, coriander, turmeric and chilli; stir for 30 seconds. Add tomato and remaining salt. Cook 6–8 minutes until soft.",
+  "Add chicken, beans and the gravy water. Stir. Partly cover; simmer gently for 12–15 minutes. Check chicken reaches 74°C and beans are tender. Add a splash of water if needed: gravy should pour easily.",
+  "Turn heat off. Whisk a spoonful of warm gravy into the yogurt. Stir yogurt into the curry with garam masala and lemon. Do not boil. Add coriander. Serve all the curry and sauce with rice alongside."
+ ],
+ "tl": {
+  "description": "Manok at green beans sa mabangong tomato-ginger curry, tinapos sa yogurt at lemon. May basmati rice sa tabi.",
+  "ingredients": [
+   {
+    "group": "Manok at gulay",
+    "items": [
+     "150 g halal chicken breast, hilaw at walang balat",
+     "112.5 g green beans, tinanggalan ng dulo at hiniwa nang maikli",
+     "112.5 g kamatis, pinong diced",
+     "60 g sibuyas, pinong diced",
+     "6 g luya, pinong tinadtad",
+     "4.5 g bawang, pinong tinadtad"
+    ]
+   },
+   {
+    "group": "Gravy at pampalasa",
+    "items": [
+     "6 g olive oil",
+     "45 g plain 2% Greek yogurt",
+     "150 ml tubig, dagdagan nang kaunti kung kailangan",
+     "¾ tsp ground coriander",
+     "⅜ tsp ground cumin",
+     "⅜ tsp garam masala",
+     "kulang na ¼ tsp turmeric",
+     "kulang na ¼ tsp mild chilli powder",
+     "7.5 g lemon juice",
+     "3.75 g dahon ng coriander, tinadtad",
+     "0.75 g asin SA KABUUAN, paghatiin sa curry at kanin"
+    ]
+   },
+   {
+    "group": "Kanin",
+    "items": [
+     "40 g basmati rice, timbang bago lutuin",
+     "90 ml tubig, o ratio sa pakete"
+    ]
+   }
+  ],
+  "steps": [
+   "Hugasan ang gulay. Pinong i-dice ang sibuyas at kamatis. Putulin ang dulo at hiwain nang maikli ang green beans. Tadtarin ang luya at bawang. Hiwain ang manok sa maliliit na chunks sa hiwalay na sangkalan.",
+   "Hugasan ang bigas. Idagdag ang tubig nito at kaunting asin. Pakuluan; takpan at lutuin sa mahinang apoy nang 10–12 minuto. Ipahinga nang may takip, walang apoy, nang 10 minuto. Sundin ang ratio sa pakete kung iba.",
+   "Painitin ang mantika sa katamtamang apoy. Palambutin ang sibuyas nang 7–8 minuto. Idagdag ang luya at bawang; haluin nang 1 minuto. Idagdag ang cumin, coriander, turmeric at chilli; haluin nang 30 segundo. Idagdag ang kamatis at natitirang asin. Lutuin nang 6–8 minuto hanggang lumambot.",
+   "Idagdag ang manok, green beans at tubig para sa gravy. Haluin. Bahagyang takpan; pakuluin nang marahan nang 12–15 minuto. Tiyaking 74°C ang manok at malambot ang green beans. Dagdagan ng kaunting tubig kung kailangan: dapat madaling ibuhos ang gravy.",
+   "Patayin ang apoy. Haluin ang isang kutsarang mainit na gravy sa yogurt. Ihalo ang yogurt sa curry kasama ang garam masala at lemon. Huwag pakuluan. Idagdag ang coriander. Ihain ang buong curry at sarsa, katabi ang kanin."
+  ]
+ },
+ "visual": {
+  "subtitle": "Tomato-ginger gravy · green beans · basmati rice",
+  "time": "40–45",
+  "hero": {
+   "src": "versions/media/d39af67c00407df4626b78ce.webp",
+   "alt": "Saucy chicken and green beans, with basmati rice alongside.",
+   "caption": "Saucy chicken and green beans, with basmati rice alongside."
+  },
+  "nutrients": [
+   {
+    "value": "≈520",
+    "label": "kcal"
+   },
+   {
+    "value": "46g",
+    "label": "protein"
+   },
+   {
+    "value": "57g",
+    "label": "carbs"
+   },
+   {
+    "value": "7g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep",
+    "bullets": [
+     "Wash the vegetables. Finely dice onion and tomato.",
+     "Trim and cut green beans short. Mince ginger and garlic.",
+     "Cut chicken into bite-sized chunks on a separate board."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/4f8bff43b8d363230f3ae882.webp",
+     "alt": "Fine onion and tomato; short green beans.",
+     "caption": "Fine onion and tomato; short green beans."
+    }
+   },
+   {
+    "title": "Start the rice",
+    "bullets": [
+     "Rinse rice. Add its water and a little of the salt.",
+     "Bring to a boil; cover and simmer on low for 10–12 minutes.",
+     "Rest covered, off the heat, for 10 minutes. Follow packet ratios if different."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Build the gravy",
+    "bullets": [
+     "Heat oil over medium. Soften onion for 7–8 minutes.",
+     "Add ginger and garlic; stir for 1 minute.",
+     "Add cumin, coriander, turmeric and chilli; stir for 30 seconds.",
+     "Add tomato and remaining salt. Cook 6–8 minutes until soft."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Simmer the curry",
+    "bullets": [
+     "Add chicken, beans and the gravy water. Stir.",
+     "Partly cover; simmer gently for 12–15 minutes.",
+     "Check chicken reaches 74°C and beans are tender.",
+     "Add a splash of water if needed: gravy should pour easily."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/10a3eb114b0854f32fda8331.webp",
+     "alt": "Loose gravy, with beans inside.",
+     "caption": "Loose gravy, with beans inside."
+    }
+   },
+   {
+    "title": "Finish & serve",
+    "bullets": [
+     "Turn heat off. Whisk a spoonful of warm gravy into the yogurt.",
+     "Stir yogurt into the curry with garam masala and lemon. Do not boil.",
+     "Add coriander. Serve all the curry and sauce with rice alongside."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/d39af67c00407df4626b78ce.webp",
+     "alt": "Saucy chicken and green beans, with basmati rice alongside.",
+     "caption": "Saucy chicken and green beans, with basmati rice alongside."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "A smaller curry",
+    "body": "150 g chicken; 112.5 g each of beans and tomato. All gravy ingredients and spices are three-quarters of the previous amounts."
+   },
+   {
+    "title": "Rice unchanged",
+    "body": "40 g dry basmati; served alongside."
+   }
+  ],
+  "adjustment": "Same seasoning ratios and method. Use a smaller pan so the gravy does not reduce too quickly; add only a splash of water if needed.",
+  "basis": "Complete dinner estimate, including all gravy and oil; about 12 g fat. Generic USDA composition; raw meat/vegetables and dry rice. Contains milk. Original curry flavour was loved; the smaller serving has not yet been tasted. Keep the same cooking method and sauce consistency.",
+  "nutritionCalculation": {
+   "units": "Generic estimates per 100 g; kcal, protein, carbohydrate, fat, fibre",
+   "rows": [
+    [
+     "Chicken breast raw",
+     150,
+     [
+      120,
+      22.5,
+      0,
+      2.62,
+      0
+     ]
+    ],
+    [
+     "Green beans",
+     112.5,
+     [
+      31,
+      1.83,
+      6.97,
+      0.22,
+      2.7
+     ]
+    ],
+    [
+     "Tomato",
+     112.5,
+     [
+      18,
+      0.88,
+      3.89,
+      0.2,
+      1.2
+     ]
+    ],
+    [
+     "Onion",
+     60,
+     [
+      40,
+      1.1,
+      9.34,
+      0.1,
+      1.7
+     ]
+    ],
+    [
+     "Ginger",
+     6,
+     [
+      80,
+      1.82,
+      17.77,
+      0.75,
+      2
+     ]
+    ],
+    [
+     "Garlic",
+     4.5,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Olive oil",
+     6,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Plain Greek yogurt 2%",
+     45,
+     [
+      73,
+      9.95,
+      3.94,
+      1.92,
+      0
+     ]
+    ],
+    [
+     "Dry white rice",
+     40,
+     [
+      365,
+      7.13,
+      80,
+      0.66,
+      1.3
+     ]
+    ],
+    [
+     "Lemon juice",
+     7.5,
+     [
+      22,
+      0.35,
+      6.9,
+      0.24,
+      0.3
+     ]
+    ],
+    [
+     "Coriander leaves",
+     3.75,
+     [
+      23,
+      2.13,
+      3.67,
+      0.52,
+      2.8
+     ]
+    ],
+    [
+     "Mixed spices estimate",
+     3.75,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ]
+   ],
+   "totals": [
+    516.2825,
+    45.739775,
+    56.678525,
+    12.1455,
+    7.3945
+   ]
+  },
+  "tl": {
+   "subtitle": "Tomato-ginger gravy · green beans · basmati rice",
+   "hero": {
+    "src": "versions/media/d39af67c00407df4626b78ce.webp",
+    "alt": "Manok at green beans na maraming sarsa, may basmati rice sa tabi.",
+    "caption": "Manok at green beans na maraming sarsa, may basmati rice sa tabi."
+   },
+   "nutrients": [
+    {
+     "value": "≈520",
+     "label": "kcal"
+    },
+    {
+     "value": "46g",
+     "label": "protein"
+    },
+    {
+     "value": "57g",
+     "label": "carbs"
+    },
+    {
+     "value": "7g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda",
+     "bullets": [
+      "Hugasan ang gulay. Pinong i-dice ang sibuyas at kamatis.",
+      "Putulin ang dulo at hiwain nang maikli ang green beans. Tadtarin ang luya at bawang.",
+      "Hiwain ang manok sa maliliit na chunks sa hiwalay na sangkalan."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/4f8bff43b8d363230f3ae882.webp",
+      "alt": "Pinong sibuyas at kamatis; maiikling green beans.",
+      "caption": "Pinong sibuyas at kamatis; maiikling green beans."
+     }
+    },
+    {
+     "title": "Isalang ang kanin",
+     "bullets": [
+      "Hugasan ang bigas. Idagdag ang tubig nito at kaunting asin.",
+      "Pakuluan; takpan at lutuin sa mahinang apoy nang 10–12 minuto.",
+      "Ipahinga nang may takip, walang apoy, nang 10 minuto. Sundin ang ratio sa pakete kung iba."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Gawin ang gravy",
+     "bullets": [
+      "Painitin ang mantika sa katamtamang apoy. Palambutin ang sibuyas nang 7–8 minuto.",
+      "Idagdag ang luya at bawang; haluin nang 1 minuto.",
+      "Idagdag ang cumin, coriander, turmeric at chilli; haluin nang 30 segundo.",
+      "Idagdag ang kamatis at natitirang asin. Lutuin nang 6–8 minuto hanggang lumambot."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Pakuluin nang marahan",
+     "bullets": [
+      "Idagdag ang manok, green beans at tubig para sa gravy. Haluin.",
+      "Bahagyang takpan; pakuluin nang marahan nang 12–15 minuto.",
+      "Tiyaking 74°C ang manok at malambot ang green beans.",
+      "Dagdagan ng kaunting tubig kung kailangan: dapat madaling ibuhos ang gravy."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/10a3eb114b0854f32fda8331.webp",
+      "alt": "Malabnaw na gravy, kasama ang green beans.",
+      "caption": "Malabnaw na gravy, kasama ang green beans."
+     }
+    },
+    {
+     "title": "Tapusin at ihain",
+     "bullets": [
+      "Patayin ang apoy. Haluin ang isang kutsarang mainit na gravy sa yogurt.",
+      "Ihalo ang yogurt sa curry kasama ang garam masala at lemon. Huwag pakuluan.",
+      "Idagdag ang coriander. Ihain ang buong curry at sarsa, katabi ang kanin."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/d39af67c00407df4626b78ce.webp",
+      "alt": "Manok at green beans na maraming sarsa, may basmati rice sa tabi.",
+      "caption": "Manok at green beans na maraming sarsa, may basmati rice sa tabi."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Mas maliit na curry",
+     "body": "150 g manok; 112.5 g bawat isa ng beans at kamatis. Lahat ng gravy at spices ay ¾ ng dating dami."
+    },
+    {
+     "title": "Parehong kanin",
+     "body": "40 g tuyong basmati; ihain sa tabi."
+    }
+   ],
+   "adjustment": "Parehong timpla at paraan. Gumamit ng mas maliit na kawali para hindi mabilis matuyo ang gravy; dagdagan lamang ng kaunting tubig kung kailangan.",
+   "basis": "Tantiya ng buong hapunan, kasama lahat ng gravy at mantika; mga 12 g fat. Generic USDA data; hilaw na karne/gulay at tuyong bigas. May gatas. Nagustuhan ang dating timpla; hindi pa natitikman ang mas maliit na serving. Panatilihin ang paraan at lapot ng sarsa."
+  },
+  "number": "02"
+ },
+ "portionRevision": "tasted-portions-1",
+ "tasteRevision": "tasted-portions-1",
+ "revision": "v-3e5d6ff7c16db63b"
+}

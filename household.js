@@ -106,7 +106,7 @@ const WeekScreen = (() => {
       if ((!editor && !feedbackDraft) || !TableHousehold.user) sessionStorage.removeItem(draftKey);
       else sessionStorage.setItem(draftKey,JSON.stringify({
         user:TableHousehold.user,start, feedbackDraft,
-        editor:editor ? {...editor,touched:[...editor.touched]} : null
+        editor:editor ? {...editor,touched:[...editor.touched],upgrade:[...editor.upgrade]} : null
       }));
     } catch { /* Private-browsing storage may be disabled. */ }
   }
@@ -146,23 +146,37 @@ const WeekScreen = (() => {
       const value=editor.choices[day] || '';
       const missing=value && !rec(value) ? '<option selected value="'+esc(value)+'">'+esc(value)+'</option>' : '';
       return '<section class="week-row">'+dateTag+'<select aria-label="'+esc(label)+'" data-day="'+day+'" '+blocked()+'><option value="">'+tr('No dinner planned','Walang nakaplanong hapunan')+'</option>'+missing+
-       DATA.map(r=>'<option value="'+esc(r.id)+'" '+(value===r.id?'selected':'')+'>'+esc(r.title)+'</option>').join('')+'</select></section>';
+       DATA.map(r=>'<option value="'+esc(r.id)+'" '+(value===r.id?'selected':'')+'>'+esc(r.title)+'</option>').join('')+'</select>'+upgradeHTML(day,value)+'</section>';
     }
     if (!meal) return '<section class="week-row vacant">'+dateTag+'<p>'+tr('No dinner planned','Walang nakaplanong hapunan')+'</p></section>';
     const feedback=meal.feedback.map(item=>'<li><strong>'+esc(item.author==='cook'?tr('Cook','Tagaluto'):tr('Planner','Tagaplano'))+'</strong> '+esc(item.note)+'</li>').join('');
     const editNote=feedbackDraft?.day===day && feedbackDraft.recipe_id===meal.recipe_id && feedbackDraft.revision===meal.revision;
-    const mealTitle=recipe ? '<a href="#/r/'+encodeURIComponent(meal.recipe_id)+'">'+esc(title)+'</a>' : esc(title);
+    // Links carry the planned version, so a recipe published mid-week never changes tonight's instructions.
+    const planned=encodeURIComponent(meal.recipe_id)+(/^v-[0-9a-f]{16}$/.test(meal.revision)?'@'+meal.revision:'');
+    const viewable=!!recipe || /^v-[0-9a-f]{16}$/.test(meal.revision);
+    const mealTitle=viewable ? '<a data-view="opened_recipe" data-day="'+day+'" href="#/r/'+planned+'">'+esc(title)+'</a>' : esc(title);
     const actions=[];
-    const outdated=!!recipe && meal.revision!==(recipe.checkRevision || 'initial');
-    const revisionHint=outdated && !meal.cooked ? '<p>'+tr('Recipe updated. Ask the planner to save this week again before cooking.','May bagong bersyon ng recipe. Ipa-save muli ang linggo bago lutuin.')+'</p>' : '';
-    if (recipe && (!outdated || meal.cooked)) actions.push('<a href="#/cook/'+encodeURIComponent(recipe.id)+'">'+tr('Cook Mode','Paraan ng pagluluto')+'</a>');
-    if (canWrite() && !meal.cooked && !outdated) actions.push('<button data-cooked="'+day+'" '+blocked()+'>'+tr('Mark cooked','Markahang naluto')+'</button>');
-    if (canWrite() && (!outdated || meal.cooked) && !editNote && !editor) actions.push('<button data-note="'+day+'" '+blocked()+'>'+tr('Leave feedback','Magbigay ng puna')+'</button>');
+    const newer=!!recipe && VERSIONS[meal.recipe_id] && meal.revision!==VERSIONS[meal.recipe_id];
+    const revisionHint=newer ? '<p class="week-version">'+tr('A newer version of this recipe is published. This dinner keeps the planned version.','May mas bagong bersyon ang recipe. Ang nakaplanong bersyon pa rin ang gagamitin dito.')+'</p>' : '';
+    if (viewable) actions.push('<a data-view="opened_cook_mode" data-day="'+day+'" href="#/cook/'+planned+'">'+tr('Cook Mode','Paraan ng pagluluto')+'</a>');
+    if (canWrite() && !meal.cooked) actions.push('<button data-cooked="'+day+'" '+blocked()+'>'+tr('Mark cooked','Markahang naluto')+'</button>');
+    if (canWrite() && meal.cooked) actions.push('<button data-undo="'+day+'" '+blocked()+'>'+tr('Undo cooked','Bawiin ang naluto')+'</button>');
+    if (canWrite() && !editNote && !editor) actions.push('<button data-note="'+day+'" '+blocked()+'>'+tr('Leave feedback','Magbigay ng puna')+'</button>');
+    const cookedOn=meal.cooked_on ? dateLabel(meal.cooked_on,{weekday:'short',day:'numeric',month:'short'}) : '';
+    const cooked=!meal.cooked ? '' : canWrite()
+      ? '<label class="week-cooked">'+tr('Cooked on','Naluto noong')+' <input type="date" data-cooked-on="'+day+'" value="'+esc(meal.cooked_on||'')+'" max="'+qatarDate()+'" min="'+addWeekDays(day,-14)+'" '+blocked()+'></label>'
+      : '<span>'+tr('Cooked','Naluto')+(cookedOn?' · '+esc(cookedOn):'')+'</span>';
     return '<section class="week-row'+(today?' today':'')+'">'+dateTag+'<div class="week-meal"><h2>'+mealTitle+'</h2>'+
-      (meal.cooked?'<span>'+tr('Cooked','Naluto')+'</span>':'')+'</div>'+
+      cooked+'</div>'+
       revisionHint+(editor?'':'<div class="week-actions">'+actions.join('')+'</div>')+
       (feedback?'<ul class="week-comments">'+feedback+'</ul>':'')+
       (editNote?'<form id="week-note"><label>'+tr('Meal feedback','Puna tungkol sa hapunan')+'<textarea maxlength="2000" required '+blocked()+'>'+esc(feedbackDraft.text)+'</textarea></label><button class="primary-action" '+blocked()+'>'+tr('Save feedback','I-save ang puna')+'</button> <button type="button" data-cancel-note '+blocked()+'>'+tr('Cancel','Kanselahin')+'</button></form>':'')+'</section>';
+  }
+  function upgradeHTML(day,value) {
+    const m=mealOn(day);
+    if(!m || m.cooked || m.recipe_id!==value || !VERSIONS[value] || VERSIONS[value]===m.revision) return '';
+    return '<label class="week-upgrade"><input type="checkbox" data-upgrade="'+day+'" '+(editor.upgrade.has(day)?'checked':'')+' '+blocked()+'> '+
+      tr('Use the newest version of this recipe','Gamitin ang pinakabagong bersyon ng recipe')+'</label>';
   }
   let setupToken = '';
   function captureSetupLink() {
@@ -205,7 +219,7 @@ const WeekScreen = (() => {
       if (!quiet || banner || JSON.stringify(week)!==JSON.stringify(next)) {
         week=next;banner='';
         if (restoreDraft) {
-          if(restoreDraft.editor && week.role==='owner') editor={...restoreDraft.editor,touched:new Set(restoreDraft.editor.touched)};
+          if(restoreDraft.editor && week.role==='owner') editor={...restoreDraft.editor,touched:new Set(restoreDraft.editor.touched),upgrade:new Set(restoreDraft.editor.upgrade||[])};
           if(restoreDraft.feedbackDraft && canWrite()) {
             feedbackDraft=restoreDraft.feedbackDraft;
             const m=mealOn(feedbackDraft.day);
@@ -223,9 +237,16 @@ const WeekScreen = (() => {
       }
     } finally {if (seq===requestId && !quiet) {busy=false;redraw();}}
   }
+  // Activity logging is best-effort: a failed log never blocks cooking.
+  function record(action,meal={}) {
+    TableHousehold.rpc('table_record_view',{p_action:action,...meal}).catch(()=>{});
+  }
   function open() {
     captureSetupLink();wantWake=false;releaseWake();draw();
-    if (!setupToken && !changingLanguage && TableHousehold.enabled && TableHousehold.user) load(!!week);
+    if (!setupToken && !changingLanguage && TableHousehold.enabled && TableHousehold.user) {
+      load(!!week);
+      if (week?.role!=='reader') record('opened_week');
+    }
   }
   async function mutate(name,args) {
     if (busy) return;
@@ -268,7 +289,7 @@ const WeekScreen = (() => {
       busy=true;draw();
       try {
         await TableHousehold.pair(setupToken);
-        setupToken='';clearPrivate();draw();await load();
+        setupToken='';clearPrivate();draw();record('device_connected');await load();
       } catch(error) {
         busy=false;
         banner=[400,401,403,422].includes(error.status)
@@ -281,20 +302,37 @@ const WeekScreen = (() => {
     on('#week-retry','click',()=>load());
     app.querySelectorAll('[data-shift]').forEach(b=>b.onclick=()=>{start=addWeekDays(start,Number(b.dataset.shift));week=null;banner='';load();});
     on('#week-edit','click',()=>{
-      requestId++;banner='';editor={version:week.version,touched:new Set(),choices:Object.fromEntries(week.meals.map(m=>[m.day,m.recipe_id]))};draw();
+      requestId++;banner='';editor={version:week.version,touched:new Set(),upgrade:new Set(),choices:Object.fromEntries(week.meals.map(m=>[m.day,m.recipe_id]))};draw();
     });
-    app.querySelectorAll('select[data-day]').forEach(s=>s.onchange=()=>{editor.choices[s.dataset.day]=s.value;editor.touched.add(s.dataset.day);persistDraft();});
+    app.querySelectorAll('select[data-day]').forEach(s=>s.onchange=()=>{editor.choices[s.dataset.day]=s.value;editor.touched.add(s.dataset.day);persistDraft();draw();});
+    app.querySelectorAll('[data-upgrade]').forEach(c=>c.onchange=()=>{const d=c.dataset.upgrade;if(c.checked)editor.upgrade.add(d);else editor.upgrade.delete(d);editor.touched.add(d);persistDraft();});
     on('#week-cancel','click',()=>{editor=null;persistDraft();banner='';draw();load(true);});
     on('#week-save','click',()=>{
+      // An unchanged day keeps the version already planned; a newly chosen dinner gets the current one.
       const meals=Object.entries(editor.choices).filter(([,id])=>id).map(([day,id])=>{
         const existing=mealOn(day);
-        const historical=existing?.recipe_id===id && (existing.cooked || !rec(id));
-        const revision=historical ? existing.revision : rec(id)?.checkRevision || 'initial';
+        const keep=existing?.recipe_id===id && !(editor.upgrade.has(day) && !existing.cooked);
+        const revision=keep ? existing.revision : VERSIONS[id];
         return {day,recipe_id:id,revision};
       });
+      if(meals.some(m=>!m.revision)){
+        banner=tr('Recipe versions are still loading. Check your connection and save again.','Kinukuha pa ang mga bersyon ng recipe. Tingnan ang koneksyon at i-save muli.');
+        draw();return;
+      }
       mutate('table_save_week',{p_start:start,p_version:editor.version,p_meals:meals});
     });
-    app.querySelectorAll('[data-cooked]').forEach(b=>b.onclick=()=>{const m=mealOn(b.dataset.cooked);mutate('table_mark_cooked',{p_day:m.day,p_recipe_id:m.recipe_id,p_revision:m.revision});});
+    const ref=m=>({p_day:m.day,p_recipe_id:m.recipe_id,p_revision:m.revision});
+    app.querySelectorAll('[data-cooked]').forEach(b=>b.onclick=()=>mutate('table_mark_cooked',ref(mealOn(b.dataset.cooked))));
+    app.querySelectorAll('[data-undo]').forEach(b=>b.onclick=()=>mutate('table_undo_cooked',ref(mealOn(b.dataset.undo))));
+    app.querySelectorAll('[data-cooked-on]').forEach(input=>input.onchange=()=>{
+      const m=mealOn(input.dataset.cookedOn);
+      if(!input.value){input.value=m.cooked_on||'';return;}
+      mutate('table_mark_cooked',{...ref(m),p_cooked_on:input.value});
+    });
+    app.querySelectorAll('[data-view]').forEach(a=>a.addEventListener('click',()=>{
+      const m=mealOn(a.dataset.day);
+      if(m && canWrite()) record(a.dataset.view,ref(m));
+    }));
     app.querySelectorAll('[data-note]').forEach(b=>b.onclick=()=>{
       if(feedbackDraft && feedbackDraft.text.trim() && !confirm(tr('Discard your unsent feedback?','Itapon ang hindi naipadalang puna?')))return;
       const m=mealOn(b.dataset.note);requestId++;banner='';feedbackDraft={day:m.day,recipe_id:m.recipe_id,revision:m.revision,text:'',id:crypto.randomUUID()};draw();find('#week-note textarea').focus();

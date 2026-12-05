@@ -1,0 +1,473 @@
+{
+ "id": "win-braised",
+ "collection": "Recipe collection",
+ "title": "Braised Chicken Thighs",
+ "subtitle": "Preserved lemon & olives · saffron gravy · herbed bulgur",
+ "category": "Chicken",
+ "cuisine": "Moroccan",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Preserved lemon & olives · saffron gravy · herbed bulgur.",
+ "macro": "≈700 kcal | 61g P | 66g C | 23g F | 13g fibre",
+ "ingredients": [
+  {
+   "group": "Chicken & braise",
+   "items": [
+    "240 g halal boneless skinless chicken thighs",
+    "6 g olive oil",
+    "100 g onion, finely sliced",
+    "100 g carrot, thin half-moons",
+    "6 g garlic, minced",
+    "15 g preserved lemon rind, rinsed and finely chopped; no pulp",
+    "30 g pitted green olives, halved",
+    "200 ml low-sodium halal chicken stock, no alcohol",
+    "2 g spice mix per serving: ½ tsp cumin, ¼ tsp turmeric, ⅛ tsp each cinnamon and ginger",
+    "0.05 g saffron threads (a small pinch)",
+    "20 ml warm water for saffron",
+    "0.5 g salt TOTAL; divide between chicken and bulgur"
+   ]
+  },
+  {
+   "group": "Herbed bulgur",
+   "items": [
+    "50 g medium bulgur, dry",
+    "125 ml water",
+    "5 g parsley, chopped",
+    "5 g coriander, chopped",
+    "15 g lemon juice"
+   ]
+  }
+ ],
+ "steps": [
+  "Slice onion and carrot; mince garlic and preserved lemon rind. Halve olives. Steep saffron in its warm water for 5 minutes. Pat chicken dry; season with spices and some salt.",
+  "Heat olive oil over medium-high. Brown thighs for 4 minutes on one side, then 2 minutes on the other; lift out. Lower heat. Cook onion and carrot for 6–8 minutes; add garlic for 30 seconds. Add stock, saffron water, preserved lemon and olives. Scrape up the browned bits.",
+  "Return chicken. Cover; simmer very gently for 25–35 minutes. Chicken must reach 74°C; continue gently until fork-tender. Add water if the sauce reduces too far. Uncover for the last 3–5 minutes if watery; keep plenty of spoonable gravy.",
+  "Simmer bulgur with its water and remaining salt, covered, for 12–15 minutes; follow the packet if different. Rest off heat for 5 minutes. Fluff with parsley, coriander and lemon.",
+  "Serve thighs, carrots, olives and all gravy beside the herbed bulgur."
+ ],
+ "tl": {
+  "description": "Preserved lemon at olives · saffron gravy · herbed bulgur.",
+  "ingredients": [
+   {
+    "group": "Manok at braise",
+    "items": [
+     "240 g halal chicken thighs na walang buto at balat",
+     "6 g olive oil",
+     "100 g sibuyas, pinong hiniwa",
+     "100 g carrot, maninipis na half-moon",
+     "6 g bawang, tinadtad",
+     "15 g balat ng preserved lemon, binanlawan at pinong tinadtad; walang pulp",
+     "30 g green olives na walang buto, hinati",
+     "200 ml low-sodium halal chicken stock, walang alcohol",
+     "2 g spice mix bawat serving: ½ tsp cumin, ¼ tsp turmeric, ⅛ tsp bawat cinnamon at ginger",
+     "0.05 g saffron threads (kaunting kurot)",
+     "20 ml maligamgam na tubig para sa saffron",
+     "0.5 g asin SA KABUUAN; paghatiin sa manok at bulgur"
+    ]
+   },
+   {
+    "group": "Herbed bulgur",
+    "items": [
+     "50 g medium bulgur, tuyong timbang",
+     "125 ml tubig",
+     "5 g parsley, tinadtad",
+     "5 g coriander, tinadtad",
+     "15 g lemon juice"
+    ]
+   }
+  ],
+  "steps": [
+   "Hiwain ang sibuyas at carrot; tadtarin ang bawang at balat ng preserved lemon. Hatiin ang olives. Ibabad ang saffron sa maligamgam na tubig nito nang 5 minuto. Patuyuin ang manok; timplahan ng spices at kaunting asin.",
+   "Painitin ang olive oil sa katamtaman hanggang malakas na apoy. I-brown ang thighs nang 4 minuto sa isang panig, saka 2 minuto sa kabila; iahon. Hinaan ang apoy. Lutuin ang sibuyas at carrot nang 6–8 minuto; idagdag ang bawang nang 30 segundo. Idagdag ang stock, saffron water, preserved lemon at olives. Kaskasin ang browned na latak.",
+   "Ibalik ang manok. Takpan; lutuin sa napakahinang pagkulo nang 25–35 minuto. Dapat umabot sa 74°C ang manok; ipagpatuloy sa mahinang apoy hanggang madaling mahiwalay gamit ang tinidor. Dagdagan ng tubig kung kulang ang sarsa. Alisin ang takip sa huling 3–5 minuto kung masyadong matubig; magtira ng maraming gravy.",
+   "Pakuluin nang marahan ang bulgur, tubig nito at natitirang asin, may takip, nang 12–15 minuto; sundin ang pakete kung iba. Ipahinga nang walang apoy nang 5 minuto. Ihalo ang parsley, coriander at lemon.",
+   "Ihain ang thighs, carrot, olives at buong gravy sa tabi ng herbed bulgur."
+  ]
+ },
+ "visual": {
+  "subtitle": "Preserved lemon & olives · saffron gravy · herbed bulgur",
+  "number": "09",
+  "time": "50–60",
+  "hero": {
+   "src": "versions/media/08d327ba3d28ceb90c8e1aa1.webp",
+   "alt": "Golden thighs, generous gravy and herbed bulgur.",
+   "caption": "Golden thighs, generous gravy and herbed bulgur."
+  },
+  "nutrients": [
+   {
+    "value": "≈700",
+    "label": "kcal"
+   },
+   {
+    "value": "61g",
+    "label": "protein"
+   },
+   {
+    "value": "66g",
+    "label": "carbs"
+   },
+   {
+    "value": "13g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep",
+    "bullets": [
+     "Slice onion and carrot; mince garlic and preserved lemon rind. Halve olives.",
+     "Steep saffron in its warm water for 5 minutes. Pat chicken dry; season with spices and some salt."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/434773b535c51104db900638.webp",
+     "alt": "Thin carrots and onion; finely chopped lemon rind.",
+     "caption": "Thin carrots and onion; finely chopped lemon rind."
+    }
+   },
+   {
+    "title": "Brown & build",
+    "bullets": [
+     "Heat olive oil over medium-high. Brown thighs for 4 minutes on one side, then 2 minutes on the other; lift out.",
+     "Lower heat. Cook onion and carrot for 6–8 minutes; add garlic for 30 seconds.",
+     "Add stock, saffron water, preserved lemon and olives. Scrape up the browned bits."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Braise until tender",
+    "bullets": [
+     "Return chicken. Cover; simmer very gently for 25–35 minutes.",
+     "Chicken must reach 74°C; continue gently until fork-tender. Add water if the sauce reduces too far.",
+     "Uncover for the last 3–5 minutes if watery; keep plenty of spoonable gravy."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/0d09366cca71ee2b9493b8de.webp",
+     "alt": "Tender thighs in abundant saffron-onion gravy.",
+     "caption": "Tender thighs in abundant saffron-onion gravy."
+    }
+   },
+   {
+    "title": "Cook the bulgur",
+    "bullets": [
+     "Simmer bulgur with its water and remaining salt, covered, for 12–15 minutes; follow the packet if different.",
+     "Rest off heat for 5 minutes. Fluff with parsley, coriander and lemon."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Serve",
+    "bullets": [
+     "Serve thighs, carrots, olives and all gravy beside the herbed bulgur."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/08d327ba3d28ceb90c8e1aa1.webp",
+     "alt": "Golden thighs, generous gravy and herbed bulgur.",
+     "caption": "Golden thighs, generous gravy and herbed bulgur."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "The whole dinner",
+    "body": "Preserved lemon & olives · saffron gravy · herbed bulgur"
+   }
+  ],
+  "adjustment": "",
+  "basis": "Rounded estimates for the whole dinner: all sauce, oil, sides and toppings included. Raw meat and vegetable weights; grains weighed dry unless stated. Generic USDA food data and labelled estimates for brand-dependent ingredients; actual brands and yields vary. About 23 g fat. Contains wheat; check stock label. Not yet kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Per 100 g: kcal, protein, carbohydrate, fat, fibre. Liquid estimates use 1 ml ≈ 1 g.",
+   "rows": [
+    [
+     "Chicken thigh",
+     240,
+     [
+      121,
+      19.7,
+      0,
+      4.12,
+      0
+     ]
+    ],
+    [
+     "Olive oil",
+     6,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Onion",
+     100,
+     [
+      40,
+      1.1,
+      9.34,
+      0.1,
+      1.7
+     ]
+    ],
+    [
+     "Carrot",
+     100,
+     [
+      41,
+      0.93,
+      9.58,
+      0.24,
+      2.8
+     ]
+    ],
+    [
+     "Garlic",
+     6,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Preserved lemon estimate",
+     15,
+     [
+      30,
+      1,
+      9,
+      0.3,
+      3
+     ]
+    ],
+    [
+     "Green olives",
+     30,
+     [
+      145,
+      1.03,
+      3.84,
+      15.32,
+      3.3
+     ]
+    ],
+    [
+     "Chicken stock estimate",
+     200,
+     [
+      16,
+      2,
+      1.2,
+      0.6,
+      0
+     ]
+    ],
+    [
+     "Mixed spices estimate",
+     2,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "Dried herbs estimate",
+     0.05,
+     [
+      265,
+      9,
+      69,
+      4,
+      40
+     ]
+    ],
+    [
+     "Water",
+     20,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Salt",
+     0.5,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Bulgur",
+     50,
+     [
+      342,
+      12.3,
+      75.9,
+      1.33,
+      12.5
+     ]
+    ],
+    [
+     "Water",
+     125,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "Parsley",
+     5,
+     [
+      36,
+      2.97,
+      6.33,
+      0.79,
+      3.3
+     ]
+    ],
+    [
+     "Coriander leaves",
+     5,
+     [
+      23,
+      2.13,
+      3.67,
+      0.52,
+      2.8
+     ]
+    ],
+    [
+     "Lemon juice",
+     15,
+     [
+      22,
+      0.35,
+      6.9,
+      0.24,
+      0.3
+     ]
+    ]
+   ],
+   "totals": [
+    696.7624999999999,
+    60.8526,
+    66.3251,
+    23.1075,
+    13.286
+   ]
+  },
+  "tl": {
+   "subtitle": "Preserved lemon at olives · saffron gravy · herbed bulgur",
+   "hero": {
+    "src": "versions/media/08d327ba3d28ceb90c8e1aa1.webp",
+    "alt": "Golden na thighs, masaganang gravy at herbed bulgur.",
+    "caption": "Golden na thighs, masaganang gravy at herbed bulgur."
+   },
+   "nutrients": [
+    {
+     "value": "≈700",
+     "label": "kcal"
+    },
+    {
+     "value": "61g",
+     "label": "protein"
+    },
+    {
+     "value": "66g",
+     "label": "carbs"
+    },
+    {
+     "value": "13g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda",
+     "bullets": [
+      "Hiwain ang sibuyas at carrot; tadtarin ang bawang at balat ng preserved lemon. Hatiin ang olives.",
+      "Ibabad ang saffron sa maligamgam na tubig nito nang 5 minuto. Patuyuin ang manok; timplahan ng spices at kaunting asin."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/434773b535c51104db900638.webp",
+      "alt": "Manipis na carrot at sibuyas; pinong balat ng lemon.",
+      "caption": "Manipis na carrot at sibuyas; pinong balat ng lemon."
+     }
+    },
+    {
+     "title": "I-brown at ihanda ang sarsa",
+     "bullets": [
+      "Painitin ang olive oil sa katamtaman hanggang malakas na apoy. I-brown ang thighs nang 4 minuto sa isang panig, saka 2 minuto sa kabila; iahon.",
+      "Hinaan ang apoy. Lutuin ang sibuyas at carrot nang 6–8 minuto; idagdag ang bawang nang 30 segundo.",
+      "Idagdag ang stock, saffron water, preserved lemon at olives. Kaskasin ang browned na latak."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-braise hanggang malambot",
+     "bullets": [
+      "Ibalik ang manok. Takpan; lutuin sa napakahinang pagkulo nang 25–35 minuto.",
+      "Dapat umabot sa 74°C ang manok; ipagpatuloy sa mahinang apoy hanggang madaling mahiwalay gamit ang tinidor. Dagdagan ng tubig kung kulang ang sarsa.",
+      "Alisin ang takip sa huling 3–5 minuto kung masyadong matubig; magtira ng maraming gravy."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/0d09366cca71ee2b9493b8de.webp",
+      "alt": "Malambot na thighs sa masaganang saffron-onion gravy.",
+      "caption": "Malambot na thighs sa masaganang saffron-onion gravy."
+     }
+    },
+    {
+     "title": "Lutuin ang bulgur",
+     "bullets": [
+      "Pakuluin nang marahan ang bulgur, tubig nito at natitirang asin, may takip, nang 12–15 minuto; sundin ang pakete kung iba.",
+      "Ipahinga nang walang apoy nang 5 minuto. Ihalo ang parsley, coriander at lemon."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Ihain",
+     "bullets": [
+      "Ihain ang thighs, carrot, olives at buong gravy sa tabi ng herbed bulgur."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/08d327ba3d28ceb90c8e1aa1.webp",
+      "alt": "Golden na thighs, masaganang gravy at herbed bulgur.",
+      "caption": "Golden na thighs, masaganang gravy at herbed bulgur."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Buong hapunan",
+     "body": "Preserved lemon at olives · saffron gravy · herbed bulgur"
+    }
+   ],
+   "adjustment": "",
+   "basis": "Tantiyang nutrisyon ng buong hapunan: kasama lahat ng sarsa, mantika, side at toppings. Hilaw ang timbang ng karne at gulay; tuyong timbang ng grains maliban kung may ibang nakasulat. Generic USDA data at tantiya para sa mga sangkap na depende sa brand; nag-iiba ang aktuwal na resulta. Mga 23 g fat. May wheat; check stock label. Hindi pa nasubukang lutuin at tikman."
+  }
+ },
+ "revision": "v-ac9dfd43573f9df7"
+}

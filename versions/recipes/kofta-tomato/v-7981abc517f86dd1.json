@@ -1,0 +1,470 @@
+{
+ "id": "kofta-tomato",
+ "collection": "Dinner trials",
+ "category": "Beef",
+ "cuisine": "Middle Eastern",
+ "title": "Tender kofta & potatoes",
+ "subtitle": "Tomato-onion sauce · fresh chopped salad",
+ "serves": "1 Serving",
+ "macro": "≈660 kcal | 50g P | 74g C | 19g F | 13g fibre",
+ "description": "Soft, gently mixed beef kofta with golden potatoes and plenty of tomato-onion sauce. A fresh chopped salad on the side.",
+ "approved": false,
+ "ingredients": [
+  {
+   "group": "Kofta",
+   "items": [
+    "180 g halal lean beef mince, 5% fat, raw",
+    "30 g grated onion, weighed after gently squeezing",
+    "10 g fine rolled oats",
+    "20 ml water",
+    "5 g parsley, finely chopped",
+    "3 g garlic, minced",
+    "½ tsp ground cumin",
+    "½ tsp ground coriander",
+    "⅛ tsp black pepper"
+   ]
+  },
+  {
+   "group": "Potatoes & sauce",
+   "items": [
+    "250 g potato, small chunks, skin on",
+    "150 g tomato, finely diced",
+    "50 g onion, finely diced",
+    "3 g garlic, minced",
+    "4 g olive oil for potatoes",
+    "4 g olive oil for the pan",
+    "150 ml water",
+    "½ tsp sweet paprika",
+    "1 g salt TOTAL, divided across kofta, potatoes and sauce"
+   ]
+  },
+  {
+   "group": "Fresh salad",
+   "items": [
+    "100 g tomato, finely diced",
+    "60 g iceberg lettuce, finely shredded and cut short",
+    "10 g lemon juice"
+   ]
+  }
+ ],
+ "steps": [
+  "Heat oven to 210°C / 190°C fan. Wash vegetables. Cut potatoes small. Finely dice tomatoes and sauce onion. Finely shred and shorten lettuce. Mince garlic and parsley. Soak oats in their water for 5 minutes. Grate and gently squeeze kofta onion.",
+  "Toss potatoes with their oil, paprika and some salt. Spread on a lined tray. Roast 30–35 minutes, turning halfway. Cook until golden and tender.",
+  "Combine beef, soaked oats, squeezed onion, parsley, garlic and spices. Add a little of the salt. Fold just until combined; do not knead. Shape into five loose, short ovals per serving. Do not squeeze tight.",
+  "Heat pan oil over medium-high. Brown kofta for 2 minutes per side; lift out. Lower heat. Soften sauce onion for 5 minutes; add garlic for 30 seconds. Add sauce tomato and remaining salt. Cook 5 minutes, then add water.",
+  "Return kofta to sauce. Cover and simmer gently for 8–10 minutes. Check the centre of the kofta reaches 71°C. Loosen sauce with a splash of water if needed.",
+  "Dress salad tomato and lettuce with lemon. Serve kofta with all the sauce, potatoes alongside and salad in its own bowl."
+ ],
+ "tl": {
+  "description": "Malambot na beef kofta, marahang hinalo, may golden na patatas at maraming tomato-onion sauce. May sariwang chopped salad sa tabi.",
+  "ingredients": [
+   {
+    "group": "Kofta",
+    "items": [
+     "180 g halal lean beef mince, 5% fat, hilaw",
+     "30 g gadgad na sibuyas, timbang matapos pigain nang marahan",
+     "10 g pinong rolled oats",
+     "20 ml tubig",
+     "5 g parsley, pinong tinadtad",
+     "3 g bawang, tinadtad",
+     "½ tsp ground cumin",
+     "½ tsp ground coriander",
+     "⅛ tsp black pepper"
+    ]
+   },
+   {
+    "group": "Patatas at sarsa",
+    "items": [
+     "250 g patatas, maliliit na chunks, may balat",
+     "150 g kamatis, pinong diced",
+     "50 g sibuyas, pinong diced",
+     "3 g bawang, tinadtad",
+     "4 g olive oil para sa patatas",
+     "4 g olive oil para sa kawali",
+     "150 ml tubig",
+     "½ tsp sweet paprika",
+     "1 g asin SA KABUUAN, paghatiin sa kofta, patatas at sarsa"
+    ]
+   },
+   {
+    "group": "Sariwang salad",
+    "items": [
+     "100 g kamatis, pinong diced",
+     "60 g iceberg lettuce, pinong shredded at pinaikli",
+     "10 g lemon juice"
+    ]
+   }
+  ],
+  "steps": [
+   "Painitin ang oven sa 210°C / 190°C fan. Hugasan ang gulay. Hiwain nang maliit ang patatas. Pinong i-dice ang kamatis at sibuyas para sa sarsa. Pinong i-shred at paikliin ang lettuce. Tadtarin ang bawang at parsley. Ibabad ang oats sa tubig nito nang 5 minuto. Gadgarin at marahang pigain ang sibuyas para sa kofta.",
+   "Ihalo ang patatas sa mantika nito, paprika at kaunting asin. Ikalat sa tray na may liner. I-roast nang 30–35 minuto; baligtarin sa kalagitnaan. Lutuin hanggang golden at malambot.",
+   "Pagsamahin ang beef, binabad na oats, pinigang sibuyas, parsley, bawang at spices. Lagyan ng kaunting asin. Marahang ihalo hanggang magsama; huwag masahin. Hubugin sa limang maikling oval bawat serving. Huwag siksikin.",
+   "Painitin ang mantika sa katamtaman hanggang malakas na apoy. I-brown ang kofta nang 2 minuto bawat panig; iahon. Hinaan ang apoy. Palambutin ang sibuyas nang 5 minuto; idagdag ang bawang nang 30 segundo. Idagdag ang kamatis para sa sarsa at natitirang asin. Lutuin nang 5 minuto, saka idagdag ang tubig.",
+   "Ibalik ang kofta sa sarsa. Takpan at pakuluin nang marahan nang 8–10 minuto. Tiyaking 71°C ang gitna ng kofta. Dagdagan ng kaunting tubig kung kailangan para lumabnaw ang sarsa.",
+   "Lagyan ng lemon ang kamatis at lettuce para sa salad. Ihain ang kofta kasama ang buong sarsa, katabi ang patatas at hiwalay na mangkok ng salad."
+  ]
+ },
+ "visual": {
+  "subtitle": "Tomato-onion sauce · fresh chopped salad",
+  "time": "45–50",
+  "hero": {
+   "src": "versions/media/39ab4855826c5700a014c181.webp",
+   "alt": "Serve the chopped salad separately; keep all the sauce with the kofta.",
+   "caption": "Serve the chopped salad separately; keep all the sauce with the kofta."
+  },
+  "nutrients": [
+   {
+    "value": "≈660",
+    "label": "kcal"
+   },
+   {
+    "value": "50g",
+    "label": "protein"
+   },
+   {
+    "value": "74g",
+    "label": "carbs"
+   },
+   {
+    "value": "13g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep & soften the oats",
+    "bullets": [
+     "Heat oven to 210°C / 190°C fan. Wash vegetables.",
+     "Cut potatoes small. Finely dice tomatoes and sauce onion.",
+     "Finely shred and shorten lettuce. Mince garlic and parsley.",
+     "Soak oats in their water for 5 minutes. Grate and gently squeeze kofta onion."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Roast the potatoes",
+    "bullets": [
+     "Toss potatoes with their oil, paprika and some salt.",
+     "Spread on a lined tray. Roast 30–35 minutes, turning halfway.",
+     "Cook until golden and tender."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Shape gently",
+    "bullets": [
+     "Combine beef, soaked oats, squeezed onion, parsley, garlic and spices.",
+     "Add a little of the salt. Fold just until combined; do not knead.",
+     "Shape into five loose, short ovals per serving. Do not squeeze tight."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/d4fcd2234cf7557dd2e5e443.webp",
+     "alt": "Loose, lightly shaped kofta.",
+     "caption": "Loose, lightly shaped kofta."
+    }
+   },
+   {
+    "title": "Brown & make the sauce",
+    "bullets": [
+     "Heat pan oil over medium-high. Brown kofta for 2 minutes per side; lift out.",
+     "Lower heat. Soften sauce onion for 5 minutes; add garlic for 30 seconds.",
+     "Add sauce tomato and remaining salt. Cook 5 minutes, then add water."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Finish gently",
+    "bullets": [
+     "Return kofta to sauce. Cover and simmer gently for 8–10 minutes.",
+     "Check the centre of the kofta reaches 71°C.",
+     "Loosen sauce with a splash of water if needed."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/4a82d8a72f485e3acc4fea45.webp",
+     "alt": "Sauce surrounds the kofta; keep it spoonable.",
+     "caption": "Sauce surrounds the kofta; keep it spoonable."
+    }
+   },
+   {
+    "title": "Serve",
+    "bullets": [
+     "Dress salad tomato and lettuce with lemon.",
+     "Serve kofta with all the sauce, potatoes alongside and salad in its own bowl."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/39ab4855826c5700a014c181.webp",
+     "alt": "Kofta, golden potatoes and a separate fresh salad.",
+     "caption": "Kofta, golden potatoes and a separate fresh salad."
+    }
+   }
+  ],
+  "components": [
+   {
+    "title": "Tender kofta",
+    "body": "Gently mixed, then finished in tomato sauce."
+   },
+   {
+    "title": "Golden potatoes",
+    "body": "Small pieces with browned edges."
+   },
+   {
+    "title": "Freshness alongside",
+    "body": "Serve the chopped salad separately; keep all the sauce with the kofta."
+   }
+  ],
+  "adjustment": "",
+  "basis": "Rounded estimates for the complete serving, including every sauce, oil and side. Raw weights unless stated; rice and pasta weighed dry. Generic USDA food data, with estimated spice blends; brands and cooking yields vary. About 19 g fat. Photos guide cuts and plating; weigh ingredients for portions. Not yet kitchen-tested. Contains oats; check for gluten cross-contact.",
+  "nutritionCalculation": {
+   "units": "Generic estimates per 100 g; kcal, protein, carbohydrate, fat, fibre",
+   "rows": [
+    [
+     "Beef mince raw 5% fat",
+     180,
+     [
+      137,
+      21.4,
+      0,
+      5,
+      0
+     ]
+    ],
+    [
+     "Onion",
+     80,
+     [
+      40,
+      1.1,
+      9.34,
+      0.1,
+      1.7
+     ]
+    ],
+    [
+     "Oats",
+     10,
+     [
+      379,
+      13.15,
+      67.7,
+      6.52,
+      10.1
+     ]
+    ],
+    [
+     "Parsley",
+     5,
+     [
+      36,
+      2.97,
+      6.33,
+      0.79,
+      3.3
+     ]
+    ],
+    [
+     "Garlic",
+     6,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "Potato",
+     250,
+     [
+      77,
+      2.05,
+      17.49,
+      0.09,
+      2.1
+     ]
+    ],
+    [
+     "Tomato",
+     250,
+     [
+      18,
+      0.88,
+      3.89,
+      0.2,
+      1.2
+     ]
+    ],
+    [
+     "Olive oil",
+     8,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "Iceberg",
+     60,
+     [
+      14,
+      0.9,
+      2.97,
+      0.14,
+      1.2
+     ]
+    ],
+    [
+     "Lemon juice",
+     10,
+     [
+      22,
+      0.35,
+      6.9,
+      0.24,
+      0.3
+     ]
+    ],
+    [
+     "Mixed spices estimate",
+     4,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ]
+   ],
+   "totals": [
+    658.06,
+    49.625099999999996,
+    74.4641,
+    19.1145,
+    12.861
+   ]
+  },
+  "tl": {
+   "subtitle": "Tomato-onion sauce · sariwang chopped salad",
+   "hero": {
+    "src": "versions/media/39ab4855826c5700a014c181.webp",
+    "alt": "Ihiwalay ang chopped salad; kasama ng kofta ang buong sarsa.",
+    "caption": "Ihiwalay ang chopped salad; kasama ng kofta ang buong sarsa."
+   },
+   "nutrients": [
+    {
+     "value": "≈660",
+     "label": "kcal"
+    },
+    {
+     "value": "50g",
+     "label": "protein"
+    },
+    {
+     "value": "74g",
+     "label": "carbs"
+    },
+    {
+     "value": "13g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda at palambutin ang oats",
+     "bullets": [
+      "Painitin ang oven sa 210°C / 190°C fan. Hugasan ang gulay.",
+      "Hiwain nang maliit ang patatas. Pinong i-dice ang kamatis at sibuyas para sa sarsa.",
+      "Pinong i-shred at paikliin ang lettuce. Tadtarin ang bawang at parsley.",
+      "Ibabad ang oats sa tubig nito nang 5 minuto. Gadgarin at marahang pigain ang sibuyas para sa kofta."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "I-roast ang patatas",
+     "bullets": [
+      "Ihalo ang patatas sa mantika nito, paprika at kaunting asin.",
+      "Ikalat sa tray na may liner. I-roast nang 30–35 minuto; baligtarin sa kalagitnaan.",
+      "Lutuin hanggang golden at malambot."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Marahang hubugin",
+     "bullets": [
+      "Pagsamahin ang beef, binabad na oats, pinigang sibuyas, parsley, bawang at spices.",
+      "Lagyan ng kaunting asin. Marahang ihalo hanggang magsama; huwag masahin.",
+      "Hubugin sa limang maikling oval bawat serving. Huwag siksikin."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/d4fcd2234cf7557dd2e5e443.webp",
+      "alt": "Maluwag at marahang hinubog na kofta.",
+      "caption": "Maluwag at marahang hinubog na kofta."
+     }
+    },
+    {
+     "title": "I-brown at gawin ang sarsa",
+     "bullets": [
+      "Painitin ang mantika sa katamtaman hanggang malakas na apoy. I-brown ang kofta nang 2 minuto bawat panig; iahon.",
+      "Hinaan ang apoy. Palambutin ang sibuyas nang 5 minuto; idagdag ang bawang nang 30 segundo.",
+      "Idagdag ang kamatis para sa sarsa at natitirang asin. Lutuin nang 5 minuto, saka idagdag ang tubig."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Lutuin nang marahan",
+     "bullets": [
+      "Ibalik ang kofta sa sarsa. Takpan at pakuluin nang marahan nang 8–10 minuto.",
+      "Tiyaking 71°C ang gitna ng kofta.",
+      "Dagdagan ng kaunting tubig kung kailangan para lumabnaw ang sarsa."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/4a82d8a72f485e3acc4fea45.webp",
+      "alt": "Sarsa sa paligid ng kofta; dapat madaling sandukin.",
+      "caption": "Sarsa sa paligid ng kofta; dapat madaling sandukin."
+     }
+    },
+    {
+     "title": "Ihain",
+     "bullets": [
+      "Lagyan ng lemon ang kamatis at lettuce para sa salad.",
+      "Ihain ang kofta kasama ang buong sarsa, katabi ang patatas at hiwalay na mangkok ng salad."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/39ab4855826c5700a014c181.webp",
+      "alt": "Kofta, golden na patatas at hiwalay na sariwang salad.",
+      "caption": "Kofta, golden na patatas at hiwalay na sariwang salad."
+     }
+    }
+   ],
+   "components": [
+    {
+     "title": "Malambot na kofta",
+     "body": "Marahang hinalo, saka niluto sa tomato sauce."
+    },
+    {
+     "title": "Golden na patatas",
+     "body": "Maliliit na piraso na browned ang gilid."
+    },
+    {
+     "title": "Sariwang side",
+     "body": "Ihiwalay ang chopped salad; kasama ng kofta ang buong sarsa."
+    }
+   ],
+   "adjustment": "",
+   "basis": "Tantiyang nutrisyon sa buong serving, kasama lahat ng sarsa, mantika at side. Hilaw ang timbang maliban kung may ibang nakasulat; tuyo ang bigas at pasta. Generic USDA data at tantiyang spice mix; nag-iiba ayon sa brand at pagluluto. Mga 19 g fat. Gabay ang larawan; timbangin ang sangkap para sa tamang dami. Hindi pa nasubukang lutuin at tikman. May oats; tingnan kung may gluten cross-contact."
+  },
+  "number": "03"
+ },
+ "portionRevision": "main-meal-portions-1",
+ "revision": "v-7981abc517f86dd1"
+}

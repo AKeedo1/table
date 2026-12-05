@@ -31,6 +31,8 @@ const BRAND_FILTER = `<svg class="brand-filter" aria-hidden="true" width="0" hei
 
 /* ── state ──────────────────────────────────────────────────────── */
 let DATA = [];
+let VERSIONS = {};                          // recipe id → current published revision (versions/index.json)
+const SAVED_VERSIONS = new Map();           // 'id@revision' → saved recipe, fetched on demand
 let COLLECTIONS = ['Week 9','Winners'];   // 3.5 — overwritten from recipes.json
 let store = load();
 function load(){ try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}} }
@@ -111,8 +113,11 @@ function toast(msg){ try{ const el=document.createElement('div'); el.className='
 
 /* ── boot ───────────────────────────────────────────────────────── */
 function loadData(){
-  return Promise.all(['recipes.json','dinner-trials.json'].map(path=>fetch(path+'?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(path);return r.json();})))
-    .then(([j,trials])=>{
+  // A missing version index must not stop ordinary browsing; household saves check for it.
+  const versions=fetch('versions/index.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  return Promise.all([...['recipes.json','dinner-trials.json'].map(path=>fetch(path+'?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(path);return r.json();})),versions])
+    .then(([j,trials,index])=>{
+      if(index&&index.recipes)VERSIONS=index.recipes;
       DATA = [...trials.recipes,...j.recipes]; COLLECTIONS = ['Dinner trials',...(j.collections || COLLECTIONS)];
       TableCatalog.reconcileChecks(store,DATA);
       const sig = JSON.stringify(DATA); // Changes to instructions must refresh too, not just recipe count.
@@ -151,10 +156,36 @@ function route(){
   const h = location.hash.replace(/^#/,'');
   if(h==='/week' || h.startsWith('/setup/') || (!h && TableHousehold.enabled)){ WeekScreen.open(); return; }
   if(h==='/shop'){ renderShop(); return; }                       // 3.7
-  const m = h.match(/^\/(r|cook)\/(.+)$/);
-  if(m){ const rec = DATA.find(x=>x.id===m[2]);
+  const m = h.match(/^\/(r|cook)\/([^@]+?)(?:@(v-[0-9a-f]{16}))?$/);
+  if(m){
+    // A planned dinner opens the exact version that was planned, even after a newer one is published.
+    if(m[3] && VERSIONS[m[2]]!==m[3]){ openSavedVersion(m[1],m[2],m[3],h); return; }
+    const rec = DATA.find(x=>x.id===m[2]);
     if(rec){ m[1]==='cook' ? renderCook(rec) : renderDetail(rec); return; } }
   renderHome(h.startsWith('/saved')?'saved':'recipes');
+}
+function openSavedVersion(mode,id,revision,h){
+  const key=id+'@'+revision;
+  const show=rec=>{
+    if(location.hash.replace(/^#/,'')!==h)return;
+    mode==='cook' ? renderCook(rec) : renderDetail(rec);
+    const note=document.createElement('p');note.className='version-note';
+    note.textContent=store.lang==='tl'?'Ito ang bersyong nakaplano para sa hapunang ito. May mas bagong bersyon na.':'This is the version planned for this dinner. A newer version has since been published.';
+    (mode==='cook'?document.querySelector('.cook .cscroll'):app.querySelector('.detail, main, .visual-detail')||app).prepend(note);
+  };
+  if(SAVED_VERSIONS.has(key)){show(SAVED_VERSIONS.get(key));return;}
+  app.innerHTML=header()+'<main class="week-page"><p class="week-status" role="status">'+(store.lang==='tl'?'Kinukuha ang nakaplanong bersyon…':'Loading the planned version…')+'</p></main>';
+  fetch('versions/recipes/'+encodeURIComponent(id)+'/'+revision+'.json')
+    .then(r=>{if(!r.ok)throw new Error('version');return r.json();})
+    .then(saved=>{
+      // Separate id keeps this version's ticks and notes apart from the current recipe's.
+      const rec={...saved,id:key};SAVED_VERSIONS.set(key,rec);show(rec);
+    })
+    .catch(()=>{
+      if(location.hash.replace(/^#/,'')!==h)return;
+      app.innerHTML=header()+'<main class="week-page"><p class="week-status" role="status">'+(store.lang==='tl'?'Hindi makuha ang nakaplanong bersyon. Tingnan ang koneksyon.':'Could not load the planned version. Check your connection.')+'</p><button id="version-retry">'+(store.lang==='tl'?'Subukang muli':'Try again')+'</button></main>'+bottomNav('week');
+      app.querySelector('#version-retry').onclick=()=>route();
+    });
 }
 function go(hash){ location.hash = hash; }
 function nav(fn){ if(document.startViewTransition) document.startViewTransition(fn); else fn(); }

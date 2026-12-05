@@ -1,0 +1,501 @@
+{
+ "id": "chicken-stroganoff",
+ "collection": "Recipe collection",
+ "title": "Chicken stroganoff & rice",
+ "subtitle": "Golden mushrooms · creamy mustard sauce · spinach",
+ "category": "Chicken",
+ "cuisine": "European",
+ "serves": "1 Serving",
+ "approved": false,
+ "description": "Golden mushrooms · creamy mustard sauce · spinach.",
+ "macro": "≈580 kcal | 55g P | 52g C | 17g F | 5g fibre",
+ "ingredients": [
+  {
+   "group": "Chicken & vegetables",
+   "items": [
+    "170 g halal chicken breast, raw, cut into bite-sized pieces",
+    "120 g mushrooms, thickly sliced",
+    "40 g onion, finely diced",
+    "70 g spinach, roughly chopped",
+    "5 g garlic, minced"
+   ]
+  },
+  {
+   "group": "Sauce & seasoning",
+   "items": [
+    "4 g olive oil for chicken",
+    "6 g olive oil for mushrooms",
+    "150 ml low-sodium halal chicken stock for sauce",
+    "60 g plain 2% Greek yogurt",
+    "5 g alcohol-free Dijon-style mustard",
+    "4 g cornflour for slurry",
+    "15 ml cold water for cornflour slurry",
+    "1 g sweet paprika",
+    "0.3 g ground black pepper",
+    "0.4 g salt for chicken",
+    "0.4 g salt for sauce",
+    "0.2 g salt for rice"
+   ]
+  },
+  {
+   "group": "Rice",
+   "items": [
+    "40 g basmati rice, dry",
+    "90 ml low-sodium halal chicken stock for rice, or packet ratio"
+   ]
+  }
+ ],
+ "steps": [
+  "Wash vegetables. Slice mushrooms; dice onion and mince garlic. Cut chicken on a separate board. Season with paprika, pepper and its salt.",
+  "Rinse rice. Add its stock and salt; bring to a boil. Cover; simmer on low 10–12 minutes, then rest covered 10 minutes off heat. Follow packet ratio if different.",
+  "Heat the chicken oil in a wide pan. Sear chicken over medium-high heat 3–4 minutes; transfer to a clean plate. Add the mushroom oil and mushrooms. Cook 5–7 minutes until deeply golden, stirring only occasionally. Add onion; soften 3 minutes. Stir in garlic for 30 seconds.",
+  "Add sauce stock, mustard and sauce salt. Scrape up the golden pan juices. Return chicken and juices. Simmer gently 4–6 minutes, until chicken reaches 74°C. Mix cornflour with its cold water. Stir into the pan with spinach; simmer 1–2 minutes until lightly thickened.",
+  "Take pan off heat. Mix a spoonful of sauce into yogurt, then stir yogurt into the pan. Do not boil. Loosen with a splash of hot water if needed. Serve with rice alongside."
+ ],
+ "tl": {
+  "description": "Golden mushrooms · creamy mustard sauce · spinach.",
+  "ingredients": [
+   {
+    "group": "Manok at gulay",
+    "items": [
+     "170 g halal chicken breast, hilaw, hiniwa sa maliliit na piraso",
+     "120 g kabute, hiniwa nang makapal",
+     "40 g sibuyas, pinong diced",
+     "70 g spinach, tinadtad nang malalaki",
+     "5 g bawang, tinadtad"
+    ]
+   },
+   {
+    "group": "Sarsa at pampalasa",
+    "items": [
+     "4 g olive oil para sa manok",
+     "6 g olive oil para sa kabute",
+     "150 ml low-sodium halal chicken stock para sa sarsa",
+     "60 g plain 2% Greek yogurt",
+     "5 g Dijon-style mustard na walang alcohol",
+     "4 g cornflour para sa slurry",
+     "15 ml malamig na tubig para sa cornflour slurry",
+     "1 g sweet paprika",
+     "0.3 g dinurog na paminta",
+     "0.4 g asin para sa manok",
+     "0.4 g asin para sa sarsa",
+     "0.2 g asin para sa kanin"
+    ]
+   },
+   {
+    "group": "Kanin",
+    "items": [
+     "40 g basmati rice, tuyo",
+     "90 ml low-sodium halal chicken stock para sa kanin, o ratio sa pakete"
+    ]
+   }
+  ],
+  "steps": [
+   "Hugasan ang gulay. Hiwain ang kabute; i-dice ang sibuyas at tadtarin ang bawang. Hiwain ang manok sa hiwalay na sangkalan. Timplahan ng paprika, paminta at asin nito.",
+   "Hugasan ang bigas. Idagdag ang stock at asin nito; pakuluan. Takpan; lutuin sa mahinang apoy nang 10–12 minuto, saka ipahinga nang may takip nang 10 minuto. Sundin ang ratio sa pakete kung iba.",
+   "Painitin ang mantika para sa manok sa malapad na kawali. I-sear ang manok sa katamtaman hanggang malakas na apoy nang 3–4 minuto; ilipat sa malinis na plato. Idagdag ang mantika para sa kabute at kabute. Lutuin nang 5–7 minuto hanggang golden; haluin paminsan-minsan. Idagdag ang sibuyas; palambutin nang 3 minuto. Idagdag ang bawang at haluin nang 30 segundo.",
+   "Idagdag ang stock para sa sarsa, mustard at asin. Kaskasin ang golden na latak sa kawali. Ibalik ang manok at katas nito. Pakuluin nang marahan nang 4–6 minuto, hanggang umabot sa 74°C ang manok. Ihalo ang cornflour sa malamig na tubig nito. Idagdag sa kawali kasama ang spinach; pakuluin nang marahan nang 1–2 minuto hanggang bahagyang lumapot.",
+   "Patayin ang apoy. Haluin ang isang kutsarang sarsa sa yogurt, saka ihalo sa kawali. Huwag pakuluan. Dagdagan ng kaunting mainit na tubig kung kailangan. Ihain na may kanin sa tabi."
+  ]
+ },
+ "visual": {
+  "number": "16",
+  "time": "35–40",
+  "subtitle": "Golden mushrooms · creamy mustard sauce · spinach",
+  "hero": {
+   "src": "versions/media/a97bdbceaff8ef9b6d91d57c.webp",
+   "alt": "Chicken and mushrooms in a loose creamy sauce, rice alongside.",
+   "caption": "Chicken and mushrooms in a loose creamy sauce, rice alongside."
+  },
+  "nutrients": [
+   {
+    "value": "≈580",
+    "label": "kcal"
+   },
+   {
+    "value": "55g",
+    "label": "protein"
+   },
+   {
+    "value": "52g",
+    "label": "carbs"
+   },
+   {
+    "value": "5g",
+    "label": "fibre"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prep",
+    "bullets": [
+     "Wash vegetables. Slice mushrooms; dice onion and mince garlic.",
+     "Cut chicken on a separate board. Season with paprika, pepper and its salt."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/05caa9db4f33d98ccb4fd815.webp",
+     "alt": "Thick mushroom slices, fine onion and bite-sized chicken.",
+     "caption": "Thick mushroom slices, fine onion and bite-sized chicken."
+    }
+   },
+   {
+    "title": "Cook the rice",
+    "bullets": [
+     "Rinse rice. Add its stock and salt; bring to a boil.",
+     "Cover; simmer on low 10–12 minutes, then rest covered 10 minutes off heat. Follow packet ratio if different."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Brown chicken & mushrooms",
+    "bullets": [
+     "Heat the chicken oil in a wide pan. Sear chicken over medium-high heat 3–4 minutes; transfer to a clean plate.",
+     "Add the mushroom oil and mushrooms. Cook 5–7 minutes until deeply golden, stirring only occasionally.",
+     "Add onion; soften 3 minutes. Stir in garlic for 30 seconds."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/2facd340f544aecd3f6e4c8b.webp",
+     "alt": "Browned mushroom faces before adding the sauce.",
+     "caption": "Browned mushroom faces before adding the sauce."
+    }
+   },
+   {
+    "title": "Make the sauce",
+    "bullets": [
+     "Add sauce stock, mustard and sauce salt. Scrape up the golden pan juices.",
+     "Return chicken and juices. Simmer gently 4–6 minutes, until chicken reaches 74°C.",
+     "Mix cornflour with its cold water. Stir into the pan with spinach; simmer 1–2 minutes until lightly thickened."
+    ],
+    "cue": ""
+   },
+   {
+    "title": "Finish & serve",
+    "bullets": [
+     "Take pan off heat. Mix a spoonful of sauce into yogurt, then stir yogurt into the pan. Do not boil.",
+     "Loosen with a splash of hot water if needed. Serve with rice alongside."
+    ],
+    "cue": "",
+    "photo": {
+     "src": "versions/media/a97bdbceaff8ef9b6d91d57c.webp",
+     "alt": "Chicken and mushrooms in a loose creamy sauce, rice alongside.",
+     "caption": "Chicken and mushrooms in a loose creamy sauce, rice alongside."
+    }
+   }
+  ],
+  "components": [],
+  "adjustment": "",
+  "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 17 g. Contains milk and mustard. Brands and cooking yields vary. Not kitchen-tested.",
+  "nutritionCalculation": {
+   "units": "Generic estimates per100g: kcal, protein, carbohydrate, fat, fibre. All listed ingredients included; salt/water zero for these five metrics.",
+   "rows": [
+    [
+     "170 g halal chicken breast, raw, cut into bite-sized pieces",
+     170,
+     [
+      120,
+      22.5,
+      0,
+      2.62,
+      0
+     ]
+    ],
+    [
+     "120 g mushrooms, thickly sliced",
+     120,
+     [
+      22,
+      3.09,
+      3.26,
+      0.34,
+      1
+     ]
+    ],
+    [
+     "40 g onion, finely diced",
+     40,
+     [
+      40,
+      1.1,
+      9.34,
+      0.1,
+      1.7
+     ]
+    ],
+    [
+     "70 g spinach, roughly chopped",
+     70,
+     [
+      23,
+      2.86,
+      3.63,
+      0.39,
+      2.2
+     ]
+    ],
+    [
+     "5 g garlic, minced",
+     5,
+     [
+      149,
+      6.36,
+      33.06,
+      0.5,
+      2.1
+     ]
+    ],
+    [
+     "4 g olive oil for chicken",
+     4,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "6 g olive oil for mushrooms",
+     6,
+     [
+      884,
+      0,
+      0,
+      100,
+      0
+     ]
+    ],
+    [
+     "150 ml low-sodium halal chicken stock for sauce",
+     150,
+     [
+      5,
+      0.5,
+      0.3,
+      0.2,
+      0
+     ]
+    ],
+    [
+     "60 g plain 2% Greek yogurt",
+     60,
+     [
+      73,
+      9.95,
+      3.94,
+      1.92,
+      0
+     ]
+    ],
+    [
+     "5 g alcohol-free Dijon-style mustard",
+     5,
+     [
+      66,
+      4.4,
+      5.8,
+      4,
+      3.3
+     ]
+    ],
+    [
+     "4 g cornflour for slurry",
+     4,
+     [
+      381,
+      0.26,
+      91.27,
+      0.05,
+      0.9
+     ]
+    ],
+    [
+     "15 ml cold water for cornflour slurry",
+     15,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "1 g sweet paprika",
+     1,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "0.3 g ground black pepper",
+     0.3,
+     [
+      300,
+      12,
+      50,
+      12,
+      30
+     ]
+    ],
+    [
+     "0.4 g salt for chicken",
+     0.4,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "0.4 g salt for sauce",
+     0.4,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "0.2 g salt for rice",
+     0.2,
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "40 g basmati rice, dry",
+     40,
+     [
+      365,
+      7.13,
+      80,
+      0.66,
+      1.3
+     ]
+    ],
+    [
+     "90 ml low-sodium halal chicken stock for rice, or packet ratio",
+     90,
+     [
+      5,
+      0.5,
+      0.3,
+      0.2,
+      0
+     ]
+    ]
+   ],
+   "totals": [
+    582.59,
+    55.1264,
+    51.516799999999996,
+    17.454,
+    4.636
+   ]
+  },
+  "tl": {
+   "subtitle": "Golden mushrooms · creamy mustard sauce · spinach",
+   "hero": {
+    "src": "versions/media/a97bdbceaff8ef9b6d91d57c.webp",
+    "alt": "Manok at kabute sa creamy na sarsa, may kanin sa tabi.",
+    "caption": "Manok at kabute sa creamy na sarsa, may kanin sa tabi."
+   },
+   "nutrients": [
+    {
+     "value": "≈580",
+     "label": "kcal"
+    },
+    {
+     "value": "55g",
+     "label": "protein"
+    },
+    {
+     "value": "52g",
+     "label": "carbs"
+    },
+    {
+     "value": "5g",
+     "label": "fibre"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Ihanda",
+     "bullets": [
+      "Hugasan ang gulay. Hiwain ang kabute; i-dice ang sibuyas at tadtarin ang bawang.",
+      "Hiwain ang manok sa hiwalay na sangkalan. Timplahan ng paprika, paminta at asin nito."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/05caa9db4f33d98ccb4fd815.webp",
+      "alt": "Makakapal na hiwa ng kabute, pinong sibuyas at maliliit na piraso ng manok.",
+      "caption": "Makakapal na hiwa ng kabute, pinong sibuyas at maliliit na piraso ng manok."
+     }
+    },
+    {
+     "title": "Lutuin ang kanin",
+     "bullets": [
+      "Hugasan ang bigas. Idagdag ang stock at asin nito; pakuluan.",
+      "Takpan; lutuin sa mahinang apoy nang 10–12 minuto, saka ipahinga nang may takip nang 10 minuto. Sundin ang ratio sa pakete kung iba."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Papulahin ang manok at kabute",
+     "bullets": [
+      "Painitin ang mantika para sa manok sa malapad na kawali. I-sear ang manok sa katamtaman hanggang malakas na apoy nang 3–4 minuto; ilipat sa malinis na plato.",
+      "Idagdag ang mantika para sa kabute at kabute. Lutuin nang 5–7 minuto hanggang golden; haluin paminsan-minsan.",
+      "Idagdag ang sibuyas; palambutin nang 3 minuto. Idagdag ang bawang at haluin nang 30 segundo."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/2facd340f544aecd3f6e4c8b.webp",
+      "alt": "Golden na ibabaw ng kabute bago idagdag ang sarsa.",
+      "caption": "Golden na ibabaw ng kabute bago idagdag ang sarsa."
+     }
+    },
+    {
+     "title": "Gawin ang sarsa",
+     "bullets": [
+      "Idagdag ang stock para sa sarsa, mustard at asin. Kaskasin ang golden na latak sa kawali.",
+      "Ibalik ang manok at katas nito. Pakuluin nang marahan nang 4–6 minuto, hanggang umabot sa 74°C ang manok.",
+      "Ihalo ang cornflour sa malamig na tubig nito. Idagdag sa kawali kasama ang spinach; pakuluin nang marahan nang 1–2 minuto hanggang bahagyang lumapot."
+     ],
+     "cue": ""
+    },
+    {
+     "title": "Tapusin at ihain",
+     "bullets": [
+      "Patayin ang apoy. Haluin ang isang kutsarang sarsa sa yogurt, saka ihalo sa kawali. Huwag pakuluan.",
+      "Dagdagan ng kaunting mainit na tubig kung kailangan. Ihain na may kanin sa tabi."
+     ],
+     "cue": "",
+     "photo": {
+      "src": "versions/media/a97bdbceaff8ef9b6d91d57c.webp",
+      "alt": "Manok at kabute sa creamy na sarsa, may kanin sa tabi.",
+      "caption": "Manok at kabute sa creamy na sarsa, may kanin sa tabi."
+     }
+    }
+   ],
+   "components": [],
+   "adjustment": "",
+   "basis": "Whole-dinner estimates including all sauce, oil and sides. Generic per-100g composition; raw weights unless specified. Fat approximately 17 g. Contains milk and mustard. Brands and cooking yields vary. Not kitchen-tested."
+  }
+ },
+ "revision": "v-6982b5ee0540b038"
+}
