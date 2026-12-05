@@ -1,0 +1,2 @@
+# Saved recipe versions must stay byte-exact; versions.cjs refuses to rewrite them.
+versions/** -text
