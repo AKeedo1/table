@@ -185,9 +185,16 @@ const WeekScreen = (() => {
     setupToken = match[1];
     history.replaceState(null, '', location.pathname + location.search + '#/week');
   }
+  // iPhone Home Screen apps keep storage apart from Safari, so the app can connect itself from a pasted link.
+  const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const tokenFrom = text => (/(?:#\/setup\/)?([a-zA-Z0-9_-]{32,160})\s*$/.exec(String(text||'').trim()) || [])[1] || '';
   function loginHTML() {
-    if (setupToken) return '<button id="week-connect" class="primary-action" '+blocked()+'>'+tr('Connect this device','Ikonekta ang device na ito')+'</button>';
-    return '<p id="week-invite-help">'+tr('Open your private setup link on this device to see the household week.','Buksan ang pribadong setup link sa device na ito para makita ang plano ng linggo.')+'</p>';
+    if (setupToken) return '<button id="week-connect" class="primary-action" '+blocked()+'>'+tr('Connect this device','Ikonekta ang device na ito')+'</button>'+
+      (standalone() ? '' : '<p class="week-setup-tip">'+tr('Using Table from the Home Screen? Copy the link instead, then paste it in the Home Screen app.','Gagamitin ang Table mula sa Home Screen? Kopyahin ang link, saka i-paste sa app sa Home Screen.')+'</p>'+
+        '<button id="week-copy-link" '+blocked()+'>'+tr('Copy link for the Home Screen app','Kopyahin ang link para sa app sa Home Screen')+'</button>');
+    return '<p id="week-invite-help">'+tr('Open your private setup link on this device to see the household week.','Buksan ang pribadong setup link sa device na ito para makita ang plano ng linggo.')+'</p>'+
+      '<form id="week-paste"><label>'+tr('Or paste your setup link','O i-paste ang setup link')+'<input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="url" '+blocked()+'></label>'+
+      '<button class="primary-action" '+blocked()+'>'+tr('Connect this device','Ikonekta ang device na ito')+'</button></form>';
   }
   function weekHTML() {
     const inEdit=!!editor, disabled=busy||inEdit||!!feedbackDraft?'disabled':'';
@@ -297,6 +304,18 @@ const WeekScreen = (() => {
           : status(error);
         redraw();
       }
+    });
+    on('#week-copy-link','click',async ()=>{
+      const link=location.origin+location.pathname+'#/setup/'+setupToken;
+      try { await navigator.clipboard.writeText(link); banner=tr('Link copied. Open Table from your Home Screen and paste it there.','Nakopya ang link. Buksan ang Table mula sa Home Screen at i-paste doon.'); }
+      catch { banner=tr('Could not copy. Press and hold the address bar to copy the link instead.','Hindi makopya. Pindutin nang matagal ang address bar para kopyahin ang link.'); }
+      redraw();
+    });
+    on('#week-paste','submit',e=>{
+      e.preventDefault();
+      const token=tokenFrom(find('#week-paste input').value);
+      if(!token){banner=tr('That does not look like a setup link.','Hindi ito mukhang setup link.');redraw();return;}
+      setupToken=token;banner='';draw();find('#week-connect')?.click();
     });
     on('#week-logout','click',()=>{clearPrivate();TableHousehold.logout();draw();});
     on('#week-retry','click',()=>load());
